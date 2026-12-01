@@ -4,6 +4,18 @@
     "description": "Technical notes from YIYOL on NVR/VMS software, video security, and AI automation: development logs, integration guides, and calculators for NOX NVR.",
     "keywords": ["NVR", "VMS", "video security", "AI automation", "Agentic AI", "NOX NVR"]
   },
+  "onvif-camera-retain-nvr-swap": {
+    "title": "Keep Your IP Cameras and Replace Only the NVR: How to Make the Proposal",
+    "description": "Keep existing ONVIF cameras and replace only the NVR: camera checks, auto and IP discovery, channel and stream setup, client wording, and common fixes.",
+    "keywords": ["NVR replacement", "ONVIF camera", "reuse existing cameras", "camera discovery", "RTSP registration", "installer"],
+    "faq": [
+      ["Can I replace only the NVR without replacing the existing IP cameras?", "Cameras that support ONVIF Profile S and T are found and registered through ONVIF discovery, and cameras without ONVIF are registered by entering their RTSP address. Either way, the cameras stay in place and only the NVR is replaced."],
+      ["How do I find cameras beyond a router or on another subnet?", "Use IP discovery. There is range discovery with a start and end IP, and single discovery with one IP. Each run covers up to 254 addresses, one /24 subnet; split wider ranges by subnet and run them one after another."],
+      ["What should I do if discovery shows only 169.254.x.x addresses?", "That is a link-local address the camera picked because it did not get DHCP, and NOX does not register it. Set a static IP in the device network range, or switch the camera to DHCP, with the manufacturer's tool or web page, then run discovery again."],
+      ["Does IP discovery try camera accounts during the scan?", "No. IP discovery only sends ONVIF discovery requests to the IPs you specify and reads the name, manufacturer and model each camera announces. Only the username and password you enter at registration are used, and stream addresses in the results show the account masked."],
+      ["If a camera's IP changes and video stops, do I need to register it again?", "Do not re-register it. Deleting a camera permanently deletes its recordings. Change the IP address in the camera's edit screen instead, and on sites where IPs change often, give cameras static IPs or reserve their addresses on the DHCP server."]
+    ]
+  },
   "nox-remote-support": {
     "title": "Remote Support Without Handing Over the Admin Password — A Guide to NOX Remote Support",
     "description": "Get NVR remote support without sharing the admin password: a path that opens only on demand, a two-minute one-time code, read-only access, and an audit log.",
