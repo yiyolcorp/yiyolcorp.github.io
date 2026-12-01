@@ -945,6 +945,7 @@ body.yl .sv-band h2 { color: var(--color-on-dark); }
 }
 .nox-mobile-feats h3 { font-size: var(--text-md); }
 .nox-mobile-feats p { margin-top: var(--space-3xs); font-size: var(--text-base); line-height: 1.6; color: var(--color-ink-2); }
+.nox-mobile-stores { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin-top: var(--space-lg); }
 
 .nox-mobile-stage {
   display: flex;
