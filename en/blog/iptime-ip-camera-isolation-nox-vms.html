@@ -124,18 +124,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "I only used a P2P app (XMEye, Hik-Connect). If I block the camera, won't that app stop working?",
+          "name": "I've only viewed the cameras through P2P apps (XMEye, Hik-Connect). Won't blocking make those apps unusable?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, and that is the intended result. The app worked because the camera kept a two-way connection to the manufacturer's cloud at every moment, and this guide exists precisely to cut that connection. NOX VMS provides the same functions (remote viewing, alerts, recording) through a single authenticated, TLS-protected path."
+            "text": "Yes. That is the intended result. The app working well meant the camera was connected bidirectionally to the vendor cloud at every moment, and this guide exists precisely to cut that connection. NOX VMS provides the same functions (remote viewing, alerts, recording) over a single authenticated, TLS-protected path."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I come in over a VPN instead of port forwarding?",
+          "name": "Can I come in through a VPN instead of port forwarding?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That is the safer option. Connecting to NOX as if on the LAN through ipTime's VPN server or WireGuard reduces the attack surface compared with port forwarding. Consider the operational burden, though: every staff member must install and manage the VPN."
+            "text": "That is the safer option. Connecting through ipTime's VPN server feature or WireGuard and reaching NOX as if on the LAN reduces the attack surface compared with port forwarding. Bear in mind, though, the operational burden of having every staff member install and maintain a VPN."
           }
         },
         {
@@ -143,15 +143,15 @@
           "name": "Does this work on routers other than ipTime?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The principle is the same. ASUS, Netgear, TP-Link, and ISP-provided routers all offer a similar feature under names such as \"Access Control\" or \"Outbound Firewall\". Only the menu names differ; the action — block outbound traffic from this internal IP — is the same."
+            "text": "The principle is the same. ASUS, Netgear, TP-Link and ISP-supplied routers all offer similar features under names like \"Access Control\" or \"Outbound Firewall.\" Only the menu names differ; the behavior — \"block outbound traffic from this internal IP\" — is the same."
           }
         },
         {
           "@type": "Question",
-          "name": "If RTSP/ONVIF is blocked, won't NOX lose access to the cameras too?",
+          "name": "If RTSP/ONVIF is blocked, won't NOX also lose access to the cameras?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "NOX talks to the cameras inside the isolated network. The ipTime egress rule only blocks the camera-to-internet direction; NOX-to-camera traffic on the same LAN is not affected."
+            "text": "NOX communicates with the cameras from inside the isolated network. The ipTime egress rule blocks only the camera → external internet direction; NOX → camera traffic within the same LAN is unaffected."
           }
         }
       ]
