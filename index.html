@@ -97,7 +97,7 @@
     />
     <link rel="stylesheet" href="assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="assets/css/site.css?v=3" />
-    <link rel="stylesheet" href="assets/css/home.css?v=15" />
+    <link rel="stylesheet" href="assets/css/home.css?v=16" />
 
 <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -302,12 +302,38 @@
             <h2 class="en-only">NOX — where the video lives</h2>
           </div>
 
-          <ul class="yl-cards yl-cards--2">
+          <ul class="yl-cards yl-cards--3">
             <li class="sv-fade">
               <a class="yl-card" href="products/#software">
                 <figure class="yl-card-media yl-card-media--shot"><img src="img/nox/nl-search.jpeg" alt="NOX 사후 AI 검색 화면 — 자연어 질의에 맞는 장면을 유사도 순으로 찾아낸 결과" width="1800" height="1063" loading="lazy" /></figure>
                 <p class="yl-label">NVR · VMS · AI</p>
                 <h3 class="ko-only">NOX 소프트웨어</h3><h3 class="en-only">NOX software</h3>
+                <span class="yl-card-go"><span class="ko-only">자세히 보기</span><span class="en-only">Learn more</span><span aria-hidden="true">+</span></span>
+              </a>
+            </li>
+            <li class="sv-fade">
+              <a class="yl-card" href="products/#relay">
+                <figure class="yl-card-media yl-card-media--relay">
+                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX Relay Server 구성도 — 카메라에 직접 접속해 한 번씩 받은 라이브 영상을 브라우저·NOX Mobile·외부 VMS로 나눠 보낸다">
+                    <g class="rl-wire">
+                      <path d="M92 86 H150" /><path d="M92 150 H150" /><path d="M92 214 H150" />
+                      <path d="M250 150 C276 150 280 80 308 80" /><path d="M250 150 H308" /><path d="M250 150 C276 150 280 220 308 220" />
+                      <path d="M250 140 C280 140 284 68 308 68" /><path d="M250 160 C280 160 284 232 308 232" />
+                    </g>
+                    <g class="rl-node">
+                      <rect x="20" y="68" width="72" height="36" rx="4" /><rect x="20" y="132" width="72" height="36" rx="4" /><rect x="20" y="196" width="72" height="36" rx="4" />
+                      <rect x="308" y="58" width="72" height="44" rx="4" /><rect x="308" y="128" width="72" height="44" rx="4" /><rect x="308" y="198" width="72" height="44" rx="4" />
+                    </g>
+                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
+                    <g class="rl-text">
+                      <text x="56" y="86">CAM</text><text x="56" y="150">CAM</text><text x="56" y="214">CAM</text>
+                      <text x="344" y="80">WebRTC</text><text x="344" y="150">MOBILE</text><text x="344" y="220">RTSP</text>
+                    </g>
+                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">RELAY</text></g>
+                  </svg>
+                </figure>
+                <p class="yl-label">Media Relay Appliance</p>
+                <h3>NOX Relay Server</h3>
                 <span class="yl-card-go"><span class="ko-only">자세히 보기</span><span class="en-only">Learn more</span><span aria-hidden="true">+</span></span>
               </a>
             </li>
