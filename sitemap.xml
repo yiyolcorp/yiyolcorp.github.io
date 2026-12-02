@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://yiyol.com/en/blog/iptime-ip-camera-isolation-nox-vms.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/iptime-ip-camera-isolation-nox-vms.html"/>
@@ -223,6 +223,24 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/why-nvr-hardware-makers-need-software-partner.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/why-nvr-hardware-makers-need-software-partner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/why-nvr-hardware-makers-need-software-partner.html"/>
+  </url>
+  <url>
+    <loc>https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html"/>
+  </url>
+  <url>
+    <loc>https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html"/>
   </url>
   <url>
     <loc>https://yiyol.com/blog/onvif-camera-retain-nvr-swap.html</loc>
