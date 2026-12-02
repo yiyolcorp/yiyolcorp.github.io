@@ -1,0 +1,711 @@
+{
+  "_attrs": {
+    "YIYOL 위치 — 서울특별시 금천구 가산디지털1로 75-15 하우스디 와이즈타워": "YIYOL location — 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul",
+    "이전 슬라이드": "Previous slide",
+    "다음 슬라이드": "Next slide",
+    "자동 재생 정지": "Pause autoplay",
+    "NOX 사후 AI 검색 화면 — 자연어 질의에 맞는 장면을 유사도 순으로 찾아낸 결과": "NOX retrospective AI search — scenes matching a natural-language query, ranked by similarity",
+    "NOX 릴레이 서버 구성도 — 카메라에 직접 접속해 한 번씩 받은 라이브 영상을 브라우저·NOX 모바일·외부 VMS로 나눠 보낸다": "NOX Relay Server diagram — it connects to cameras directly, pulls each live stream once and passes it on to browsers, NOX Mobile and outside VMS",
+    "NOX 모바일 실시간 멀티뷰 화면": "NOX Mobile live multi-view screen",
+    "NOX 모바일 녹화 재생 화면": "NOX Mobile recording playback screen",
+    "서비스": "Services",
+    "바로가기": "Shortcuts",
+    "NOX 라인 크로싱 감지 라인 설정 화면. 카메라 영상 위에 감지 기준선을 그어 두고, 선 양쪽을 A와 B로 표시해 통과 방향을 지정한 모습": "NOX line-crossing setup. A detection line is drawn over the camera image, with sides A and B marked to set the crossing direction",
+    "NOX 사후 AI 검색 화면. 자연어 질의와 녹화 채널·시간 범위·검색 층 설정, 색인 진행 상태가 좌측에 있고, 유사도 순으로 정렬된 결과 썸네일이 우측에 표시되어 있다": "NOX retrospective AI search. The natural-language query, recorded channels, time range, search tier and indexing progress are on the left; result thumbnails ranked by similarity are on the right",
+    "NOX 페일오버 화면. Standby 모드가 활성된 대기 장비에서 128채널 운영 장비 1대를 보호 중이며, 마지막 heartbeat·스냅샷 시각과 인계·스냅샷 갱신 조작이 표시되어 있다": "NOX failover screen. A standby unit protects one 128-channel primary, showing the last heartbeat and snapshot times with takeover and snapshot refresh controls",
+    "NOX 영상 백업 다이얼로그 두 화면. 왼쪽 백업 탭에는 채널 선택과 시간 범위, NOXV·MP4 형식 선택과 비밀번호 입력이, 오른쪽 비식별화 탭에는 대상 객체와 마스킹 방식, 대상별 검출 민감도 슬라이더가 표시되어 있다": "Two views of the NOX video backup dialog. The backup tab on the left has channel selection, time range, NOXV or MP4 format and a password field; the redaction tab on the right has target objects, masking method and per-target detection sensitivity sliders",
+    "NOX NVR REST API 문서 화면. 디스크 목록 조회 엔드포인트의 응답 스키마와 필드 설명, 응답 예시 JSON이 표시되어 있다": "NOX NVR REST API documentation, showing the response schema, field descriptions and example JSON for the disk list endpoint",
+    "NOX VLM 서버 설정 — 사내에 설치한 VLM 서버 두 대의 엔드포인트와 모델을 등록한 목록": "NOX VLM server settings — two in-house VLM servers registered with their endpoints and models",
+    "NOX E-map 화면. 아파트 단지 도면 위에 카메라와 시야각이 배치되어 있고, 모션이 감지된 카메라의 라이브 영상이 도면 위에 팝업으로 열려 있다": "NOX E-map. Cameras and their fields of view are placed on an apartment complex plan, and live video from a camera that detected motion pops up over the plan",
+    "NOX 감사 로그 — 로그인·세션 종료·무결성 검증 기록이 카테고리·사용자·IP·성공 여부와 함께 나열된 화면": "NOX audit log — login, session end and integrity check records listed with category, user, IP and result",
+    "NOX 라이브 레이아웃 — 카메라 타일과 웹 페이지 타일을 한 화면에 섞어 배치한 모습": "NOX live layout — camera tiles and web page tiles mixed on one screen",
+    "NOX 멀티 모니터 운용 — 모니터 1에 대시보드, 모니터 2에 카메라 레이아웃을 띄운 모습": "NOX on multiple monitors — the dashboard on monitor 1 and a camera layout on monitor 2",
+    "NOX 대시보드 화면. 디스크 I/O와 온도, 서비스별 메모리 그래프에 이어 GPU 사용률·메모리·온도 패널과 저장소 사용률 게이지가 표시되어 있다": "NOX dashboard. Disk I/O and temperature, per-service memory graphs, GPU usage, memory and temperature panels, and storage usage gauges",
+    "NOX 카메라 추가 화면. ONVIF 검색·수동 RTSP·커스텀 드라이버·모바일 카메라 탭이 있고, 자동 검색으로 발견한 여러 제조사의 카메라가 IP 주소·제조사·모델과 함께 목록에 표시되어 있다": "NOX add camera screen, with ONVIF discovery, manual RTSP, custom driver and mobile camera tabs, listing cameras from several manufacturers found by auto discovery with IP address, manufacturer and model",
+    "NOX 릴레이 서버 어플라이언스 구성 — 위층은 NOX 릴레이 소프트웨어(웹 서버, 관리 서비스, 미디어 서버, 데이터베이스), 아래층은 출고 전에 준비하는 서버 하드웨어·운영체제·라이선스": "NOX Relay Server appliance stack — NOX Relay software on top (web server, management service, media server, database), with the server hardware, operating system and license prepared before shipping underneath",
+    "NOX 반출 서버 구성 — 위층은 기관 내부 서버 한 대에서 동작하는 기능(웹 화면, 검출·검수·가림, 증명서·관리대장, 암호화 반출), 아래층은 함께 제공하는 오프라인 설치 묶음·NOXV Player·매뉴얼": "NOX Export Server stack — functions running on one in-house server on top (web interface, detection, review and masking, certificate and access log, encrypted export), with the offline installation bundle, NOXV Player and manual provided underneath",
+    "NOX 모바일 실시간 멀티뷰 — 여러 카메라 라이브 화면": "NOX Mobile live multi-view — several cameras live",
+    "NOX 모바일 녹화 재생 — 채널별 타임라인 스크러버": "NOX Mobile playback — per-channel timeline scrubber",
+    "흐리게 처리한 NOX-A08 제품 사진": "Blurred photo of the NOX-A08",
+    "NOX VLM 서버 설정 — 사내에 설치한 VLM 서버의 엔드포인트와 모델을 등록한 목록": "NOX VLM server settings — in-house VLM servers registered with their endpoints and models",
+    "NOX NVR REST API 문서 화면 — 엔드포인트의 응답 스키마와 응답 예시 JSON": "NOX NVR REST API documentation — an endpoint's response schema and example JSON",
+    "NOX E-map 화면 — 단지 도면 위에 카메라와 시야각이 배치되고 라이브 영상이 팝업으로 열린 모습": "NOX E-map — cameras and fields of view on a site plan, with live video popping up",
+    "도입 전 — 관제센터의 NVR/VMS가 단지 카메라에 직접 접속해 녹화·관제를 하고, 경비 초소도 NVR/VMS에서 영상을 끌어가 NVR/VMS가 초소 송출까지 함께 감당한다": "Before — the control center's NVR/VMS connects to every camera for recording and monitoring, and the guard posts also pull video from it, so the NVR/VMS carries the post feeds too",
+    "도입 후 — 관제센터 안의 NVR/VMS와 NOX 릴레이 서버가 각각 단지 카메라에 직접 접속한다. NVR/VMS는 비디오 월과 관제 PC를, NOX 릴레이 서버는 경비 초소와 입주민 휴대폰(NOX 모바일)의 라이브 영상을 맡아 NVR/VMS의 초소 송출 부하가 빠진다": "After — the NVR/VMS and NOX Relay Server in the control center each connect to the cameras directly. The NVR/VMS serves the video wall and operator PCs, and the relay serves live video to the guard posts and residents' phones (NOX Mobile), taking the post feeds off the NVR/VMS",
+    "민원인 영상 요청 처리 예 — ① 올린 원본에는 민원인, 지나가던 사람, 다른 차량 번호판이 모두 보인다. ② 검수 화면에서 서버가 찾은 대상에 박스가 쳐지고, 민원인은 남김으로 바꾼다. ③ 결과 영상에서는 지나가던 사람의 얼굴과 번호판이 가려지고 민원인만 보인다. 결과는 비밀번호를 건 암호화 파일로 내보내고, 처리 증명서와 관리대장 기록이 함께 남는다": "Handling a requester's video request — ① the uploaded original shows the requester, a passer-by and another vehicle's license plate. ② On the review screen the server boxes the targets it found, and the requester is set to keep. ③ In the result, the passer-by's face and the plate are masked and only the requester is visible. The result is exported as a password-protected encrypted file, with a processing certificate and an access log entry."
+  },
+  "index.html": {
+    "title": "NOX NVR/VMS Software and AI Automation | YIYOL",
+    "description": "YIYOL builds two things: NOX NVR/VMS, software that records and manages video, and AI automation, system integration and site-specific features built on NOX. Video and data always stay on your own hardware (on-prem).",
+    "keywords": [
+      "NOX NVR/VMS",
+      "NVR software",
+      "VMS",
+      "video management system",
+      "on-premises NVR",
+      "AI automation",
+      "Agentic AI",
+      "process anomaly detection",
+      "sensor data analysis",
+      "ONVIF",
+      "YIYOL",
+      "NOX"
+    ],
+    "social_description": "NVR/VMS software that records and manages video, and AI automation that decides and acts on top of it. YIYOL builds both.",
+    "image_alt": "A control-room monitor showing the NOX screen with night-time parking garage video",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": "https://yiyol.com/#organization",
+        "name": "YIYOL",
+        "alternateName": "이욜",
+        "url": "https://yiyol.com",
+        "logo": "https://yiyol.com/assets/yiyol-logo.png",
+        "foundingDate": "2024-08-01",
+        "taxID": "186-34-01502",
+        "email": "yiyol@yiyol.com",
+        "description": "YIYOL builds NOX NVR/VMS, software that records and manages video, and develops the AI automation, system integration and site-specific features each customer needs on top of it: NVR/VMS software, process anomaly detection and response, sensor data analysis and decisions, and safety and security automation.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "yiyol@yiyol.com",
+          "contactType": "Business Inquiries",
+          "availableLanguage": [
+            "ko",
+            "en"
+          ]
+        },
+        "sameAs": [
+          "https://nox.yiyol.com",
+          "https://www.youtube.com/@YiyolNox",
+          "https://twitter.com/yiyolcorp",
+          "https://www.instagram.com/yiyolcorp"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "KR",
+          "addressRegion": "Seoul",
+          "streetAddress": "#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu"
+        },
+        "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "NOX NVR/VMS",
+              "description": "NVR/VMS software that records, searches and manages camera video on-premises. Supplied as software alone or installed on partner hardware."
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "NOX evaluation license",
+            "url": "https://yiyol.com/en/products/#trial",
+            "description": "A 30-day NOX evaluation license for businesses and agencies, issued for the channel count requested (up to 16 channels). The installer image (ISO) is a public download at nox.yiyol.com/install.",
+            "itemOffered": {
+              "@type": "SoftwareApplication",
+              "name": "NOX NVR/VMS",
+              "operatingSystem": "Ubuntu 24.04 LTS",
+              "applicationCategory": "BusinessApplication"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "NOX Standard monthly subscription (homes and shops)",
+            "url": "https://nox.yiyol.com/pricing",
+            "description": "Up to four cameras free; monthly subscriptions for 8 or 16 cameras. Pricing is listed on nox.yiyol.com.",
+            "itemOffered": {
+              "@type": "SoftwareApplication",
+              "name": "NOX NVR/VMS",
+              "applicationCategory": "BusinessApplication"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI process anomaly detection and automated response",
+              "description": "AI judges abnormal behavior in production processes and automatically runs the defined follow-up actions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Unstructured sensor data analysis and decisions",
+              "description": "Collects and normalizes sensor data of mixed formats, analyzes it with AI and selects the right action."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom AI automation on request",
+              "description": "Takes the problem a customer faces and designs and builds a collection, judgment and execution pipeline for the site."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "products/index.html": {
+    "title": "NOX Products — NVR/VMS Software and Appliances | YIYOL",
+    "description": "NOX delivers recording (NVR), unified monitoring (VMS) and AI video analytics in one piece of software, plus NOX Relay Server, Export Server and Mobile. Public installer download, four cameras free, 16-channel 30-day evaluation. Video stays on-prem.",
+    "keywords": [
+      "NOX NVR/VMS",
+      "NVR software",
+      "VMS",
+      "video management software",
+      "AI NVR",
+      "AI video analytics",
+      "natural-language video search",
+      "federation",
+      "failover",
+      "ONVIF",
+      "RTSP",
+      "WebRTC",
+      "on-premises",
+      "NOX Relay Server",
+      "media relay",
+      "RTSP relay",
+      "NOX Export Server",
+      "video redaction",
+      "face blurring",
+      "license plate masking",
+      "NOX Mobile",
+      "NVR free trial",
+      "NVR installer ISO",
+      "YIYOL"
+    ],
+    "social_description": "Recording, unified monitoring and AI video analytics in one piece of software, plus a relay appliance, a video redaction server and a mobile app. Download the installer and evaluate on up to 16 channels for 30 days.",
+    "image_alt": "NOX Control Center screen with a four-way live view and recording timeline",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://yiyol.com/en/products/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "YIYOL products",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "NOX NVR/VMS (NVR recording and storage, VMS unified monitoring, AI video analytics)",
+            "url": "https://yiyol.com/en/products/#software"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "NOX Relay Server (media relay appliance)",
+            "url": "https://yiyol.com/en/products/#relay"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "NOX Export Server (video redaction and encrypted export)",
+            "url": "https://yiyol.com/en/products/#redact"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "NOX Mobile (Android and iOS)",
+            "url": "https://yiyol.com/en/products/#mobile"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "NOX Relay Server",
+        "description": "A media relay server that connects to cameras directly and handles live video only. The NVR/VMS you already run stays on recording and monitoring, while viewers who only need live video, such as guard posts and residents' phones, are served by the relay, taking that outbound load off the NVR/VMS. It pulls each camera once and passes it on to browsers (WebRTC, LL-HLS), NOX Mobile and outside VMS (RTSP, RTSPS). Supplied as an appliance with software and license installed and verified on server hardware; it runs alongside any NVR/VMS and works on closed networks without internet access.",
+        "url": "https://yiyol.com/en/products/#relay",
+        "category": "Media relay appliance",
+        "brand": {
+          "@type": "Brand",
+          "name": "YIYOL"
+        },
+        "manufacturer": {
+          "@type": "Organization",
+          "name": "YIYOL",
+          "url": "https://yiyol.com/"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "NOX Export Server",
+        "description": "A video redaction server for showing or handing over CCTV video safely: it masks other people's faces and vehicle license plates before the video leaves. The server finds faces, people and plates, a staff member reviews and approves, and the masked video is exported only as an encrypted file (NOXV) with a password and viewing deadline. It issues a processing certificate (PDF) automatically and records the release in the personal video information access log. Installed on one in-house server without a NOX NVR, it works on closed networks without internet access.",
+        "url": "https://yiyol.com/en/products/#redact",
+        "applicationCategory": "SecurityApplication",
+        "applicationSubCategory": "Video redaction",
+        "operatingSystem": "x86-64 Linux (Docker)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "YIYOL",
+          "url": "https://yiyol.com/"
+        },
+        "potentialAction": {
+          "@type": "Action",
+          "name": "Talk to us about NOX Export Server",
+          "target": "https://yiyol.com/en/contact/?type=redact"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "NOX",
+        "alternateName": [
+          "NOX NVR/VMS",
+          "NOX software"
+        ],
+        "description": "On-premises video management software that delivers recording and storage (NVR), unified monitoring (VMS) and AI video analytics in one piece of software.",
+        "url": "https://yiyol.com/en/products/#software",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "NVR · VMS",
+        "operatingSystem": "Ubuntu 24.04 LTS (included in the installer image)",
+        "processorRequirements": "x86_64, 4 cores or more (8 or more recommended)",
+        "memoryRequirements": "8 GB or more (16 GB or more recommended)",
+        "storageRequirements": "SSD 100 GB or more (500 GB or more recommended)",
+        "downloadUrl": "https://nox.yiyol.com/install",
+        "publisher": {
+          "@type": "Organization",
+          "name": "YIYOL",
+          "url": "https://yiyol.com/"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free mode (4 camera channels, 30-day retention, no time limit)",
+            "price": "0",
+            "priceCurrency": "KRW",
+            "url": "https://nox.yiyol.com/install"
+          },
+          {
+            "@type": "Offer",
+            "name": "Standard monthly subscription (homes and shops; pricing on nox.yiyol.com)",
+            "url": "https://nox.yiyol.com/pricing"
+          },
+          {
+            "@type": "Offer",
+            "name": "Enterprise perpetual license (businesses, agencies, closed networks; quoted)",
+            "url": "https://yiyol.com/en/contact/"
+          }
+        ],
+        "potentialAction": {
+          "@type": "Action",
+          "name": "Request a NOX evaluation license (up to 16 channels, 30 days)",
+          "target": "https://yiyol.com/en/contact/?type=trial"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "Installing and evaluating NOX",
+        "inLanguage": "en",
+        "description": "Download the installer image, install it on a machine, and evaluate NOX at site scale with an evaluation license of up to 16 channels for 30 days.",
+        "supply": [
+          {
+            "@type": "HowToSupply",
+            "name": "x86_64 evaluation machine (4 CPU cores, 8 GB RAM, 100 GB SSD or more)"
+          },
+          {
+            "@type": "HowToSupply",
+            "name": "USB drive of 16 GB or more"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Download the installer image",
+            "text": "Download the installer image (ISO) from nox.yiyol.com/install. No sign-up or request is needed.",
+            "url": "https://nox.yiyol.com/install"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Install from USB",
+            "text": "Write the ISO to a USB drive of 16 GB or more and boot the machine from it; installation runs automatically. Existing data on the machine's disk is erased. NOX runs in Free mode (four channels) right after installation."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Request an evaluation license",
+            "text": "Request an evaluation license through the inquiry form and send the license-request.json from Settings > System > License. No card is needed.",
+            "url": "https://yiyol.com/en/contact/?type=trial"
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Register the license",
+            "text": "Upload the 30-day license file (.lic) you receive on the same screen, and NOX expands to the channel count you requested."
+          }
+        ]
+      },
+      "faq-from-body",
+      {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "NOX Mobile",
+        "description": "The mobile app for checking NOX video away from the site. It connects securely to your own NOX from outside networks, with live multi-view and timeline-based playback.",
+        "url": "https://yiyol.com/en/products/#mobile",
+        "operatingSystem": "Android, iOS",
+        "applicationCategory": "BusinessApplication",
+        "installUrl": [
+          "https://apps.apple.com/kr/app/nox-mobile/id6744322969",
+          "https://play.google.com/store/apps/details?id=com.yiyol.nox.mobile"
+        ],
+        "screenshot": [
+          "https://yiyol.com/img/nox-mobile-live.jpeg",
+          "https://yiyol.com/img/nox-mobile-playback.jpeg"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "YIYOL",
+          "url": "https://yiyol.com/"
+        }
+      }
+    ]
+  },
+  "services/index.html": {
+    "title": "Services — Custom Development on NOX | YIYOL",
+    "description": "We build what each site needs on top of NOX NVR/VMS: AI analytics and automation, integration with ERP, MES, PLC and other systems, site-specific UI and features, and OEM and white-label development.",
+    "keywords": [
+      "NOX development",
+      "NVR customization",
+      "custom VMS development",
+      "video system integration",
+      "ERP MES integration",
+      "PLC integration",
+      "AI video analytics development",
+      "OEM NVR",
+      "white-label VMS",
+      "YIYOL",
+      "NOX"
+    ],
+    "social_description": "Video capture, storage and monitoring are already in NOX. We develop only the part your site needs.",
+    "image_alt": "NOX NVR REST API documentation — the base for external system integration",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://yiyol.com/en/services/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "YIYOL services — custom development on NOX",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Service",
+              "name": "AI analytics and automation development",
+              "url": "https://yiyol.com/en/services/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Service",
+              "name": "External system integration",
+              "url": "https://yiyol.com/en/services/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Service",
+              "name": "Site-specific UI and feature customization",
+              "url": "https://yiyol.com/en/services/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Service",
+              "name": "OEM and white-label development",
+              "url": "https://yiyol.com/en/services/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "solutions/index.html": {
+    "title": "AI Solutions — Anomaly Detection to Automated Follow-up | YIYOL",
+    "description": "Process anomaly detection and response, unstructured sensor data analysis, video-based safety and security automation, and custom automation. AI judges and carries out follow-up actions on the video and data NOX NVR/VMS stores and manages.",
+    "keywords": [
+      "AI automation solutions",
+      "process anomaly detection",
+      "anomaly detection",
+      "sensor data analysis",
+      "predictive maintenance",
+      "smart factory",
+      "safety automation",
+      "PPE detection",
+      "restricted area",
+      "intrusion detection",
+      "Agentic AI",
+      "YIYOL",
+      "NOX"
+    ],
+    "social_description": "AI judges the video and data your NVR/VMS has collected and carries out the defined follow-up actions on its own.",
+    "image_alt": "NOX screen with the AI chat panel next to several camera views",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI Solutions",
+            "item": "https://yiyol.com/en/solutions/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "YIYOL AI solutions",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Service",
+              "name": "Process anomaly detection and automated response",
+              "url": "https://yiyol.com/en/solutions/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Service",
+              "name": "Unstructured sensor data analysis and decisions",
+              "url": "https://yiyol.com/en/solutions/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Service",
+              "name": "Video-based safety and security automation",
+              "url": "https://yiyol.com/en/solutions/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Service",
+              "name": "Custom automation on request",
+              "url": "https://yiyol.com/en/solutions/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "company/index.html": {
+    "title": "About YIYOL — NOX NVR/VMS and the AI Automation Built on It",
+    "description": "YIYOL builds two things: NOX NVR/VMS, which records and manages video, and automation solutions in which AI judges and carries out follow-up actions on top of it. We develop both ourselves, and data stays on the customer's hardware.",
+    "keywords": [
+      "YIYOL",
+      "about",
+      "mission",
+      "business areas",
+      "NOX NVR/VMS",
+      "NVR",
+      "VMS",
+      "video data management",
+      "AI automation",
+      "Agentic AI",
+      "on-premises",
+      "data sovereignty"
+    ],
+    "social_description": "NOX NVR/VMS that records and manages video, and AI automation that decides and acts on top of it — meet YIYOL, which builds both.",
+    "image_alt": "About YIYOL — NOX NVR/VMS and the AI automation built on it",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://yiyol.com/en/company/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "url": "https://yiyol.com/en/company/",
+        "name": "About YIYOL",
+        "inLanguage": "en",
+        "mainEntity": {
+          "@type": "Organization",
+          "@id": "https://yiyol.com/#organization",
+          "name": "YIYOL",
+          "alternateName": "이욜",
+          "url": "https://yiyol.com/",
+          "logo": "https://yiyol.com/assets/yiyol-logo.png",
+          "email": "yiyol@yiyol.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "KR",
+            "addressRegion": "Seoul",
+            "addressLocality": "Geumcheon-gu",
+            "streetAddress": "#326, 75-15 Gasan Digital 1-ro"
+          }
+        }
+      }
+    ]
+  },
+  "contact/index.html": {
+    "title": "Contact YIYOL — Product, Development and Partnership Inquiries",
+    "description": "Contact YIYOL about adopting NOX NVR/VMS and our other products, custom development on NOX, OEM and partnerships, or quotes and purchasing. Request a NOX evaluation license (up to 16 channels, 30 days) through this form as well.",
+    "keywords": [
+      "contact YIYOL",
+      "NOX inquiry",
+      "NOX evaluation license",
+      "NVR VMS inquiry",
+      "custom development",
+      "OEM partnership",
+      "quote request"
+    ],
+    "social_title": "Contact — Tell us the problem you want solved | YIYOL",
+    "social_description": "Products, custom development, partnerships — ask us anything.",
+    "image_alt": "Contact YIYOL — product, development and partnership inquiries",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://yiyol.com/en/contact/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "url": "https://yiyol.com/en/contact/",
+        "name": "Contact",
+        "inLanguage": "en",
+        "mainEntity": {
+          "@type": "Organization",
+          "@id": "https://yiyol.com/#organization",
+          "name": "YIYOL",
+          "alternateName": "이욜",
+          "url": "https://yiyol.com/",
+          "logo": "https://yiyol.com/assets/yiyol-logo.png",
+          "email": "yiyol@yiyol.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "KR",
+            "addressRegion": "Seoul",
+            "addressLocality": "Geumcheon-gu",
+            "streetAddress": "#326, 75-15 Gasan Digital 1-ro"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "yiyol@yiyol.com",
+            "contactType": "customer support",
+            "availableLanguage": [
+              "ko",
+              "en"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

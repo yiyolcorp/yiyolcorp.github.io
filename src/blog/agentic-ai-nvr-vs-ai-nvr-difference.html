@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang-fixed="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CKJ4GX2KHS');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex" data-src-only /><!-- 원본(src/): 직접 색인하지 않는다. make i18n 이 지운다 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agentic AI NVR이란? AI NVR과의 결정적 차이 - YIYOL Blog</title>
+
+  <meta name="description" content="AI NVR과 Agentic AI NVR은 무엇이 다른가? 단순 감지에서 자율 실행으로 — 영상감시 AI 진화의 3단계와 NOX NVR이 LLM 기반 Agent로 비정형 이벤트까지 인식·실행하는 방법을 설명합니다." />
+  <meta name="keywords" content="Agentic AI NVR,AI NVR 차이,영상감시 AI,자율 AI 보안,NOX NVR,WebHook NVR,Agentic AI 영상감시,VMS 자동화,LLM NVR,비정형 이벤트 감지,LLM 영상보안" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html" />
+  <meta property="og:title" content="Agentic AI NVR이란? AI NVR과의 결정적 차이 — YIYOL" />
+  <meta property="og:description" content="AI NVR과 Agentic AI NVR은 무엇이 다른가? 단순 감지에서 자율 실행으로 — 영상감시 AI 진화의 3단계와 NOX NVR이 LLM 기반 Agent로 비정형 이벤트까지 인식·실행하는 방법을 설명합니다." />
+  <meta property="og:image" content="https://yiyol.com/img/nox-ui-001.jpeg" />
+  <meta property="og:image:width" content="3456" />
+  <meta property="og:image:height" content="1916" />
+  <meta property="og:image:alt" content="Agentic AI NVR이란? AI NVR과의 결정적 차이 — YIYOL" />
+  <meta property="og:site_name" content="YIYOL" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="article:published_time" content="2026-04-14" />
+  <meta property="article:modified_time" content="2026-11-26" />
+  <meta property="article:publisher" content="https://yiyol.com/" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Agentic AI NVR이란? AI NVR과의 결정적 차이 — YIYOL" />
+  <meta name="twitter:description" content="AI NVR과 Agentic AI NVR은 무엇이 다른가? 단순 감지에서 자율 실행으로 — 영상감시 AI 진화의 3단계와 NOX NVR이 LLM 기반 Agent로 비정형 이벤트까지 인식·실행하는 방법을 설명합니다." />
+  <meta name="twitter:image" content="https://yiyol.com/img/nox-ui-001.jpeg" />
+
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html" />
+  <link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/agentic-ai-nvr-vs-ai-nvr-difference.html" />
+  <link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html" />
+  <!-- hreflang:end -->
+  <link rel="canonical" href="https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Agentic AI NVR이란? AI NVR과의 결정적 차이",
+    "description": "AI NVR과 Agentic AI NVR은 무엇이 다른가? 단순 감지에서 자율 실행으로 — 영상감시 AI 진화의 3단계와 NOX NVR이 LLM 기반 Agent로 비정형 이벤트까지 인식·실행하는 방법을 설명합니다.",
+    "url": "https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html",
+    "datePublished": "2026-04-14",
+    "dateModified": "2026-11-26",
+    "author": {
+      "@type": "Organization",
+      "name": "YIYOL",
+      "url": "https://yiyol.com/company/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "YIYOL",
+      "url": "https://yiyol.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://yiyol.com/assets/yiyol-logo.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "keywords": [
+      "Agentic AI NVR",
+      "AI NVR 차이",
+      "영상감시 AI",
+      "LLM NVR",
+      "NOX NVR",
+      "WebHook NVR",
+      "비정형 이벤트 감지"
+    ],
+    "inLanguage": "ko",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "YIYOL",
+        "item": "https://yiyol.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "블로그",
+        "item": "https://yiyol.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Agentic AI NVR이란? AI NVR과의 결정적 차이",
+        "item": "https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Agentic AI NVR이란 무엇인가?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Agentic AI NVR은 이벤트를 감지하고, 상황을 판단하고, 외부 시스템을 직접 실행하는 NVR이다. 번호판을 인식하면 화이트리스트를 확인하고 차단기 API를 호출한 뒤 주차 시스템 DB에 기록하고 관제센터에 알리는 과정을 사람의 개입 없이 처리한다. 보안 담당자는 예외 케이스만 처리하면 된다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "AI NVR과 Agentic AI NVR의 차이는 무엇인가?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AI NVR은 사람에게 보고하고, Agentic AI NVR은 스스로 처리한다. AI NVR은 사전 정의된 정형 이벤트를 감지·분류해 이메일이나 앱으로 알리는 수준이고, 대응은 사람이 수동으로 한다. Agentic AI NVR은 LLM으로 비정형 상황까지 인식하고 REST API와 WebHook을 실시간으로 호출해 워크플로우 전체를 자동화한다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "기존 AI NVR은 왜 비정형 이벤트를 감지하지 못하나?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "규칙 기반 AI는 미리 정의된 카테고리에 맞는 상황만 인식할 수 있기 때문이다. \"손님이 계산대 앞에서 오랫동안 서성이고 있다\", \"주차장에서 사람이 쓰러져 있는 것 같다\" 같은 상황은 정해진 카테고리에 들어가지 않는다. NOX NVR은 장면 분석 결과와 시간·장소 맥락을 LLM에 전달해 이런 상황을 자연어로 해석하고, 판단에 따라 알림이나 자동 대응을 실행한다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "NVR WebHook으로 무엇을 자동화할 수 있나?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AI가 이벤트를 감지하는 순간 NOX NVR이 사전 설정된 외부 URL로 HTTP POST 요청을 보내므로, 그 요청을 받는 시스템이라면 자동으로 움직이게 할 수 있다. 페이로드에는 감지 유형, 카메라 정보, 이벤트 시각, 크롭 이미지 URL이 담긴다. 주차장이라면 번호판 인식부터 화이트리스트 조회, 차단기 개방, DB 기록, 메신저 알림까지 1~2초 이내에 끝난다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Agentic AI NVR을 쓰려면 개발자가 필요한가?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "필요하지 않다. NOX NVR은 No-code WebHook으로 외부 시스템과 연동한다. 더 깊이 통합하고 싶다면 카메라 목록 조회, 이벤트 히스토리, 실시간 스냅샷, AI 엔진 설정 변경까지 모든 기능을 REST API로 제어할 수 있다."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/blog.css?v=4" />
+
+  </head>
+<body class="yl">
+  <!-- Header -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="/" class="site-nav-brand">
+          <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
+        </a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a></li>
+            <li><a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a></li>
+            <li><a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a></li>
+            <li><a href="/blog/" class="nav-active"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a></li>
+            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="ko-only">개인·매장용</span><span class="en-only">For home &amp; shop</span><span aria-hidden="true"> ↗</span></a></li>
+            <li><a href="/contact/" class="nav-cta"><span class="ko-only">문의</span><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">한국어</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+  <!-- Hero -->
+  <section class="post-hero">
+    <div class="post-hero-content">
+      <nav class="post-breadcrumb">
+        <a href="/">YIYOL</a><span>›</span><a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a><span>›</span> <span class="ko-only">현재 글</span><span class="en-only">Current post</span>
+      </nav>
+      <h1><span class="ko-only">Agentic AI NVR이란? AI NVR과의 결정적 차이</span><span class="en-only">What Is an Agentic AI NVR? The Decisive Difference from AI NVR</span></h1>
+      <div class="post-meta">
+        <span class="post-meta-date"> 2026.04.14</span>
+        <span class="post-meta-author"><span class="ko-only">글 </span><span class="en-only">By </span><a href="/company/">YIYOL</a></span>
+        <div class="post-tags">
+          <span class="post-tag">Agentic AI</span>
+          <span class="post-tag">NVR</span>
+          <span class="post-tag">VMS</span>
+          <span class="post-tag">AI NVR</span>
+          <span class="post-tag"><span class="ko-only">영상감시</span><span class="en-only">Video Surveillance</span></span>
+          <span class="post-tag"><span class="ko-only">보안솔루션</span><span class="en-only">Security Solutions</span></span>
+          <span class="post-tag">WebHook</span>
+          <span class="post-tag">LLM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="post-container">
+    <article class="post-article">
+      <div class="ko-only">
+
+      <aside class="post-summary" aria-label="핵심 요약">
+        <p class="post-summary-label">핵심 요약</p>
+        <ul>
+          <li>AI NVR은 객체를 감지·분류해 사람에게 알리는 데서 멈추고, Agentic AI NVR은 감지한 뒤 상황을 판단하고 외부 시스템을 직접 실행한다.</li>
+          <li>영상감시 AI는 모션 감지 NVR(1세대), 감지하고 알리는 AI NVR(2세대), 감지하고 실행하는 Agentic AI NVR(3세대)로 진화해 왔다.</li>
+          <li>NOX NVR은 WebHook과 REST API로 차단기·주차·출입통제 같은 외부 시스템을 자동 호출하고, LLM 기반 Agent로 사전 정의되지 않은 비정형 상황까지 판단한다.</li>
+          <li>NVR 하드웨어 제조사는 NOX를 탑재해 자기 브랜드의 Agentic AI NVR을 내놓을 수 있고, 30일 POC 프로그램으로 먼저 검증할 수 있다.</li>
+        </ul>
+      </aside>
+
+      <p>AI NVR을 도입했는데도 여전히 CCTV 영상을 사람이 확인하고 있다면, 그 AI는 진짜 AI가 아니다.</p>
+
+      <p>"AI NVR"이라는 이름이 붙은 제품은 이미 넘쳐난다. 번호판 인식, 침입 감지, 객체 분류 — 이 기능들을 모두 갖추고도 정작 보안 담당자는 여전히 모니터를 들여다보며 수동으로 대응한다. 왜일까?</p>
+
+      <p>그 이유는 기존 AI NVR이 <strong>"보는 AI"</strong>에 머물러 있기 때문이다. 무슨 일이 일어났는지는 알지만, 무엇을 해야 하는지는 사람에게 미룬다.</p>
+
+      <p><strong>Agentic AI NVR</strong>은 다르다. 감지하고, 판단하고, 직접 실행한다.</p>
+
+      <h2>영상감시 AI의 3단계 진화</h2>
+
+      <p>AI가 영상감시 시스템에 들어오는 과정은 단계별로 명확하게 구분된다.</p>
+
+      <h3>1세대: 모션 감지 NVR (2000년대)</h3>
+
+      <p>움직임을 감지해 녹화를 시작하거나 알림을 보낸다. 바람에 흔들리는 나뭇잎도, 지나가는 고양이도 동일하게 "움직임"으로 처리한다. 오탐이 많고, 실질적인 판단은 없다.</p>
+
+      <h3>2세대: AI NVR — 감지하고 알리는 AI (2015년대~현재)</h3>
+
+      <p>YOLOv8 같은 딥러닝 모델로 객체를 인식하고 분류한다. "사람이 침입했다", "번호판은 12가3456이다"까지는 정확하게 안다. 그러나 그 다음은 사람이 한다. 차단기를 열어야 하는지, 경보를 울려야 하는지, 관련 시스템에 데이터를 넣어야 하는지 — 모두 수동이다.</p>
+
+      <h3>3세대: Agentic AI NVR — 감지하고 실행하는 AI (2026년~)</h3>
+
+      <p>여기서부터가 진짜다.</p>
+
+      <p><strong>Agentic AI</strong>는 목표를 가지고 자율적으로 행동을 실행한다. 영상감시 맥락에서 이것은 다음을 의미한다:</p>
+
+      <pre><code>감지 → 상황 판단 → 외부 시스템 자동 실행 → 완결된 액션 루프</code></pre>
+
+      <p>번호판이 인식되면 → 화이트리스트를 확인하고 → 차단기 API를 호출하고 → 주차 시스템 DB에 기록하고 → 관제센터에 알림을 보낸다. 사람의 개입 없이.</p>
+
+      <h2>AI NVR vs Agentic AI NVR: 무엇이 다른가</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>구분</th>
+            <th>AI NVR (2세대)</th>
+            <th>Agentic AI NVR (3세대)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>AI의 역할</strong></td>
+            <td>감지 + 분류</td>
+            <td>감지 + 판단 + 실행</td>
+          </tr>
+          <tr>
+            <td><strong>이벤트 인식 범위</strong></td>
+            <td>사전 정의된 정형 이벤트</td>
+            <td>LLM으로 비정형 상황까지 인식</td>
+          </tr>
+          <tr>
+            <td><strong>외부 시스템 연동</strong></td>
+            <td>이메일/앱 알림 수준</td>
+            <td>REST API, WebHook 실시간 호출</td>
+          </tr>
+          <tr>
+            <td><strong>보안 담당자의 역할</strong></td>
+            <td>알림 확인 후 수동 대응</td>
+            <td>예외 케이스만 처리</td>
+          </tr>
+          <tr>
+            <td><strong>자동화 수준</strong></td>
+            <td>알림 자동화</td>
+            <td>워크플로우 자동화</td>
+          </tr>
+          <tr>
+            <td><strong>시스템 통합</strong></td>
+            <td>독립 운영</td>
+            <td>출입통제·주차·ERP 통합</td>
+          </tr>
+          <tr>
+            <td><strong>개발자 필요 여부</strong></td>
+            <td>불필요</td>
+            <td>No-code WebHook으로 불필요</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>차이를 한 문장으로 요약하면: <strong>AI NVR은 사람에게 보고하고, Agentic AI NVR은 스스로 처리한다.</strong></p>
+
+      <h2>NOX NVR이 Agentic AI를 구현하는 방법</h2>
+
+      <p>NOX NVR은 WebHook 기반의 이벤트 자동화 시스템으로 Agentic AI의 핵심 요소인 "자율 실행"을 실현한다.</p>
+
+      <h3>WebHook: Agentic 루프의 핵심</h3>
+
+      <p>AI가 이벤트를 감지하는 순간, NOX NVR은 사전 설정된 외부 URL에 HTTP POST 요청을 자동 전송한다. 이 WebHook 페이로드에는 감지 유형, 카메라 정보, 이벤트 시각, 크롭 이미지 URL 등이 포함된다.</p>
+
+      <p><strong>실제 활용 예시: 주차장 자동화</strong></p>
+
+      <pre><code>[NOX NVR]
+번호판 인식: 12가3456
+↓ WebHook POST → 주차 관리 서버
+↓ 화이트리스트 조회 → 등록 차량 확인
+↓ 차단기 API 호출 → 개방
+↓ DB 기록 → 입차 시각, 번호판, 카메라 ID
+↓ 슬랙/메신저 알림 → 관리자에게 실시간 보고</code></pre>
+
+      <p>전체 프로세스가 번호판이 카메라에 잡힌 후 <strong>1~2초 이내</strong>에 완료된다. 보안 담당자는 이상이 있을 때만 개입한다.</p>
+
+      <h3>REST API-First 아키텍처</h3>
+
+      <p>NOX NVR의 모든 기능은 REST API로 제어 가능하다. 카메라 목록 조회, 이벤트 히스토리, 실시간 스냅샷, AI 엔진 설정 변경 — 전부 외부에서 프로그래매틱하게 접근 가능하다.</p>
+
+      <p>이것이 왜 중요한가? <strong>기존 시스템에 NOX를 통합</strong>할 수 있기 때문이다. 건물 관리 시스템(BMS), 출입통제 시스템, ERP — NOX는 이 시스템들의 센서 데이터 소스가 된다.</p>
+
+      <p>중국산 NVR 벤더들이 폐쇄적인 생태계를 유지하는 이유가 여기 있다. API를 열면 교체하기 쉬워진다. NOX는 반대 방향을 선택했다. API를 열어서 통합을 쉽게 만들고, 고객이 떠나지 않는 이유를 통합 가치에서 찾는다.</p>
+
+      <h3>LLM Agent: 비정형 이벤트를 이해하는 AI</h3>
+
+      <p>기존 AI NVR은 <strong>정형 이벤트</strong>만 처리한다. "사람이 감지됨", "번호판 12가3456 인식", "라인 크로싱 발생" — 미리 정의된 카테고리에 맞는 상황만 인식할 수 있다.</p>
+
+      <p>현실의 보안 이벤트는 훨씬 복잡하다. "손님이 계산대 앞에서 오랫동안 서성이고 있다", "주차장에서 사람이 쓰러져 있는 것 같다", "야간에 특정 구역에 사람이 반복적으로 접근하고 있다" — 이런 <strong>비정형 상황</strong>은 규칙 기반 AI로는 감지가 불가능하다.</p>
+
+      <p>NOX NVR은 여기서 LLM(대형 언어 모델) 기반 Agent를 도입하고 있다.</p>
+
+      <p><strong>작동 방식:</strong></p>
+
+      <pre><code>[카메라 영상 프레임]
+       ↓
+[NOX Vision Agent]
+ - 장면 분석 (Object Detection + Scene Understanding)
+ - LLM에게 맥락 전달: "입구 카메라, 오후 11시, 후드 착용 남성이
+   15분째 출입구 주변을 배회 중, 3회 접근 시도"
+       ↓
+[LLM 상황 판단]
+ → "비정상적인 배회 패턴 — 보안 알림 발송 권장"
+       ↓
+[자동 액션 실행]
+ → 보안 담당자 긴급 알림 + 영상 클립 첨부 + 경비 호출</code></pre>
+
+      <p>LLM은 사전에 정의되지 않은 상황도 자연어로 해석하고, 그 판단에 따라 적절한 액션을 트리거한다. "규칙을 작성하지 않아도 이해하는 AI"가 영상감시 현장에 투입되는 것이다.</p>
+
+      <p><strong>NOX LLM Agent의 강점:</strong></p>
+      <ul>
+        <li><strong>오픈 감지 범위:</strong> 사전 정의 없이 새로운 상황 유형을 즉시 인식</li>
+        <li><strong>맥락 이해:</strong> 단순 객체 감지를 넘어 시간, 장소, 행동 패턴의 복합적 의미를 판단</li>
+        <li><strong>자연어 알림:</strong> "카메라 3번에서 침입자 감지" 대신 "남성 2명이 후문을 통해 무단 침입, 현재 창고 방향으로 이동 중"</li>
+        <li><strong>Agentic 실행:</strong> 판단 이후 WebHook, API 호출을 통한 자동 대응까지 연결</li>
+      </ul>
+
+      <p>이것이 NOX가 단순한 AI NVR이 아닌 <strong>Agentic AI NVR</strong>인 이유다. 정형 이벤트는 룰 기반으로 빠르게, 비정형 상황은 LLM Agent가 깊이 이해하고 실행한다.</p>
+
+      <h2>왜 지금인가 — 시장이 Agentic AI를 요구하는 이유</h2>
+
+      <p><strong>보안 인력 부족:</strong> 무인 점포, 원격 근무, 소규모 시설 관리 — 24시간 CCTV를 들여다볼 사람이 없다. Agentic AI가 자동화하지 않으면 보안의 공백이 생긴다.</p>
+
+      <p><strong>시스템 통합 수요:</strong> 영상감시만 독립적으로 운영하는 시대는 끝났다. 주차, 출입, 재고, 안전 — 모든 것이 연결된다. API-First가 아닌 NVR은 이 생태계에서 고립된다.</p>
+
+      <p><strong>공공기관 인증 의무화:</strong> 2024년 4월부터 NVR/VMS 공공기관 납품 시 국정원 보안요구사항 V3.0 인증이 의무다. 중국산 NVR의 공공시장 진입 장벽이 높아지는 지금이 국산 Agentic AI NVR의 기회다.</p>
+
+      <h2>자주 묻는 질문</h2>
+
+      <h3>Agentic AI NVR이란 무엇인가?</h3>
+      <p>Agentic AI NVR은 이벤트를 감지하고, 상황을 판단하고, 외부 시스템을 직접 실행하는 NVR이다. 번호판을 인식하면 화이트리스트를 확인하고 차단기 API를 호출한 뒤 주차 시스템 DB에 기록하고 관제센터에 알리는 과정을 사람의 개입 없이 처리한다. 보안 담당자는 예외 케이스만 처리하면 된다.</p>
+
+      <h3>AI NVR과 Agentic AI NVR의 차이는 무엇인가?</h3>
+      <p>AI NVR은 사람에게 보고하고, Agentic AI NVR은 스스로 처리한다. AI NVR은 사전 정의된 정형 이벤트를 감지·분류해 이메일이나 앱으로 알리는 수준이고, 대응은 사람이 수동으로 한다. Agentic AI NVR은 LLM으로 비정형 상황까지 인식하고 REST API와 WebHook을 실시간으로 호출해 워크플로우 전체를 자동화한다.</p>
+
+      <h3>기존 AI NVR은 왜 비정형 이벤트를 감지하지 못하나?</h3>
+      <p>규칙 기반 AI는 미리 정의된 카테고리에 맞는 상황만 인식할 수 있기 때문이다. "손님이 계산대 앞에서 오랫동안 서성이고 있다", "주차장에서 사람이 쓰러져 있는 것 같다" 같은 상황은 정해진 카테고리에 들어가지 않는다. NOX NVR은 장면 분석 결과와 시간·장소 맥락을 LLM에 전달해 이런 상황을 자연어로 해석하고, 판단에 따라 알림이나 자동 대응을 실행한다.</p>
+
+      <h3>NVR WebHook으로 무엇을 자동화할 수 있나?</h3>
+      <p>AI가 이벤트를 감지하는 순간 NOX NVR이 사전 설정된 외부 URL로 HTTP POST 요청을 보내므로, 그 요청을 받는 시스템이라면 자동으로 움직이게 할 수 있다. 페이로드에는 감지 유형, 카메라 정보, 이벤트 시각, 크롭 이미지 URL이 담긴다. 주차장이라면 번호판 인식부터 화이트리스트 조회, 차단기 개방, DB 기록, 메신저 알림까지 1~2초 이내에 끝난다.</p>
+
+      <h3>Agentic AI NVR을 쓰려면 개발자가 필요한가?</h3>
+      <p>필요하지 않다. NOX NVR은 No-code WebHook으로 외부 시스템과 연동한다. 더 깊이 통합하고 싶다면 카메라 목록 조회, 이벤트 히스토리, 실시간 스냅샷, AI 엔진 설정 변경까지 모든 기능을 REST API로 제어할 수 있다.</p>
+
+      <h2>NOX NVR과 함께하는 Agentic AI NVR 파트너십</h2>
+
+      <p>NOX NVR은 소프트웨어 플랫폼이다. NVR 하드웨어 제조사가 NOX를 탑재하면, 자신의 브랜드로 Agentic AI NVR을 즉시 시장에 내놓을 수 있다.</p>
+
+      <p>자체 소프트웨어 개발에 4~5년, 5~10억 이상을 투자하는 대신, <strong>30일 POC 프로그램</strong>으로 먼저 검증하고 결정할 수 있다.</p>
+
+      <p><strong>"보는 AI"에서 "행동하는 AI"로.</strong> Agentic AI NVR이 영상감시 산업을 바꾸고 있다. NOX NVR은 그 전환의 파트너가 되고자 한다.</p>
+
+      <hr />
+
+      <p>👉 <strong><a href="https://yiyol.com/#showroom" target="_blank" rel="noopener">NOX Vision AI 쇼룸에서 실제 동작 데모 보기</a></strong> — AI 영상 분석부터 완전 자동화 관제까지</p>
+
+      <p><em>NOX NVR Agentic AI 파트너십 프로그램 문의: <a href="https://yiyolcorp.github.io" target="_blank" rel="noopener">yiyolcorp.github.io</a></em></p>
+
+      <hr />
+
+      <h2>관련 글</h2>
+      <ul>
+        <li><a href="/blog/webhook-agentic-ai-parking-automation-guide.html">WebHook으로 구현하는 Agentic AI: 주차장 자동화 완전 구축 가이드</a> — NOX NVR WebHook으로 번호판 인식부터 차단기 자동 제어까지 실전 코드로 구현하는 방법</li>
+        <li><a href="/blog/why-nvr-hardware-makers-need-software-partner.html">NVR 하드웨어 제조사가 소프트웨어 파트너를 선택해야 하는 이유</a> — 자체 개발 없이 Agentic AI NVR 시장에 진입하는 파트너십 전략</li>
+      </ul>
+
+      </div>
+      <div class="en-only">
+
+      <aside class="post-summary" aria-label="Key takeaways">
+        <p class="post-summary-label">Key takeaways</p>
+        <ul>
+          <li>An AI NVR stops at detecting and classifying objects and notifying people; an Agentic AI NVR detects, assesses the situation, and triggers external systems itself.</li>
+          <li>Video surveillance AI has evolved from motion-detection NVRs (generation 1) to AI NVRs that detect and notify (generation 2) to Agentic AI NVRs that detect and act (generation 3).</li>
+          <li>NOX NVR calls external systems such as gates, parking, and access control automatically through WebHooks and a REST API, and uses an LLM-based Agent to assess unstructured situations that were never defined in advance.</li>
+          <li>NVR hardware manufacturers can ship NOX to bring an Agentic AI NVR to market under their own brand, and validate it first with a 30-day POC program.</li>
+        </ul>
+      </aside>
+
+      <p>If people are still checking CCTV footage by hand after you deployed an AI NVR, that AI is not really doing the job.</p>
+
+      <p>Products labeled "AI NVR" are everywhere. License plate recognition, intrusion detection, object classification — even with all of these features, security staff still stare at monitors and respond manually. Why?</p>
+
+      <p>Because conventional AI NVRs stop at being <strong>"AI that sees."</strong> They know what happened, but leave what to do about it to people.</p>
+
+      <p>An <strong>Agentic AI NVR</strong> is different. It detects, decides, and acts on its own.</p>
+
+      <h2>Three Generations of Video Surveillance AI</h2>
+
+      <p>The way AI has entered video surveillance falls into clearly distinct stages.</p>
+
+      <h3>Generation 1: Motion-Detection NVR (2000s)</h3>
+
+      <p>It detects movement to start recording or send an alert. Leaves swaying in the wind and a passing cat are both treated as "motion." False alarms are frequent, and there is no real judgment.</p>
+
+      <h3>Generation 2: AI NVR — AI That Detects and Notifies (2015–present)</h3>
+
+      <p>Deep learning models such as YOLOv8 recognize and classify objects. The system knows precisely that "a person has intruded" or "the plate is 12GA3456." But what comes next is up to people. Should the gate open, should an alarm sound, should data be pushed to related systems — all of it is manual.</p>
+
+      <h3>Generation 3: Agentic AI NVR — AI That Detects and Acts (2026 onward)</h3>
+
+      <p>This is where it gets real.</p>
+
+      <p><strong>Agentic AI</strong> pursues goals and executes actions autonomously. In video surveillance, that means:</p>
+
+      <pre><code>Detect → Assess situation → Automatically trigger external systems → Closed action loop</code></pre>
+
+      <p>When a license plate is recognized → check the whitelist → call the gate API → record it in the parking system DB → notify the control center. All without human intervention.</p>
+
+      <h2>AI NVR vs. Agentic AI NVR: What's Different</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Aspect</th>
+            <th>AI NVR (Gen 2)</th>
+            <th>Agentic AI NVR (Gen 3)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Role of AI</strong></td>
+            <td>Detection + classification</td>
+            <td>Detection + judgment + execution</td>
+          </tr>
+          <tr>
+            <td><strong>Event recognition scope</strong></td>
+            <td>Predefined, structured events</td>
+            <td>Unstructured situations too, via LLM</td>
+          </tr>
+          <tr>
+            <td><strong>External system integration</strong></td>
+            <td>Email/app notifications</td>
+            <td>Real-time REST API and WebHook calls</td>
+          </tr>
+          <tr>
+            <td><strong>Role of security staff</strong></td>
+            <td>Check alerts, respond manually</td>
+            <td>Handle exceptions only</td>
+          </tr>
+          <tr>
+            <td><strong>Level of automation</strong></td>
+            <td>Alert automation</td>
+            <td>Workflow automation</td>
+          </tr>
+          <tr>
+            <td><strong>System integration</strong></td>
+            <td>Standalone operation</td>
+            <td>Integrated with access control, parking, ERP</td>
+          </tr>
+          <tr>
+            <td><strong>Developers required?</strong></td>
+            <td>No</td>
+            <td>No, thanks to no-code WebHooks</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>In one sentence: <strong>an AI NVR reports to people; an Agentic AI NVR handles it itself.</strong></p>
+
+      <h2>How NOX NVR Implements Agentic AI</h2>
+
+      <p>NOX NVR delivers "autonomous execution," the core of Agentic AI, through a WebHook-based event automation system.</p>
+
+      <h3>WebHook: The Heart of the Agentic Loop</h3>
+
+      <p>The moment the AI detects an event, NOX NVR automatically sends an HTTP POST request to a preconfigured external URL. The WebHook payload includes the detection type, camera information, event time, cropped image URL, and more.</p>
+
+      <p><strong>Real-world example: parking lot automation</strong></p>
+
+      <pre><code>[NOX NVR]
+License plate recognized: 12GA3456
+↓ WebHook POST → Parking management server
+↓ Whitelist lookup → Registered vehicle confirmed
+↓ Gate API call → Open
+↓ DB record → Entry time, plate, camera ID
+↓ Slack/messenger alert → Real-time report to the manager</code></pre>
+
+      <p>The entire process completes <strong>within 1–2 seconds</strong> of the plate being captured by the camera. Security staff step in only when something is wrong.</p>
+
+      <h3>REST API-First Architecture</h3>
+
+      <p>Every NOX NVR function can be controlled via REST API. Listing cameras, event history, live snapshots, changing AI engine settings — all of it is programmatically accessible from outside.</p>
+
+      <p>Why does this matter? Because you can <strong>integrate NOX into existing systems</strong>. Building management systems (BMS), access control systems, ERP — NOX becomes a sensor data source for all of them.</p>
+
+      <p>This is why Chinese NVR vendors keep their ecosystems closed: open APIs make replacement easy. NOX chose the opposite direction. It opens its APIs to make integration easy, and finds the reason customers stay in the value of that integration.</p>
+
+      <h3>LLM Agent: AI That Understands Unstructured Events</h3>
+
+      <p>Conventional AI NVRs handle only <strong>structured events</strong>. "Person detected," "plate 12GA3456 recognized," "line crossing occurred" — they can only recognize situations that fit predefined categories.</p>
+
+      <p>Real-world security events are far more complex. "A customer has been lingering in front of the checkout for a long time," "someone appears to have collapsed in the parking lot," "at night, a person keeps approaching a specific area" — such <strong>unstructured situations</strong> cannot be detected by rule-based AI.</p>
+
+      <p>This is where NOX NVR is introducing an Agent based on LLMs (large language models).</p>
+
+      <p><strong>How it works:</strong></p>
+
+      <pre><code>[Camera video frame]
+       ↓
+[NOX Vision Agent]
+ - Scene analysis (Object Detection + Scene Understanding)
+ - Passes context to the LLM: "Entrance camera, 11 PM, a man in a hood
+   has been loitering near the entrance for 15 minutes, 3 approach attempts"
+       ↓
+[LLM situation assessment]
+ → "Abnormal loitering pattern — recommend sending a security alert"
+       ↓
+[Automatic action execution]
+ → Urgent alert to security staff + video clip attached + guard dispatched</code></pre>
+
+      <p>The LLM interprets even situations that were never predefined, in natural language, and triggers the appropriate action based on its judgment. "AI that understands without anyone writing rules" is being deployed in the field of video surveillance.</p>
+
+      <p><strong>Strengths of the NOX LLM Agent:</strong></p>
+      <ul>
+        <li><strong>Open detection scope:</strong> Instantly recognizes new types of situations without predefinition</li>
+        <li><strong>Contextual understanding:</strong> Goes beyond simple object detection to judge the combined meaning of time, place, and behavior patterns</li>
+        <li><strong>Natural-language alerts:</strong> Instead of "Intruder detected on camera 3," it says "Two men entered without authorization through the back door and are now moving toward the warehouse"</li>
+        <li><strong>Agentic execution:</strong> Carries the judgment through to automated response via WebHook and API calls</li>
+      </ul>
+
+      <p>This is why NOX is not just an AI NVR but an <strong>Agentic AI NVR</strong>. Structured events are handled quickly by rules; unstructured situations are understood in depth and acted on by the LLM Agent.</p>
+
+      <h2>Why Now — Why the Market Demands Agentic AI</h2>
+
+      <p><strong>Shortage of security personnel:</strong> Unmanned stores, remote work, small facility management — there is no one to watch CCTV 24 hours a day. Without Agentic AI automation, security gaps appear.</p>
+
+      <p><strong>Demand for system integration:</strong> The era of running video surveillance in isolation is over. Parking, access, inventory, safety — everything is connected. An NVR that isn't API-First becomes isolated in this ecosystem.</p>
+
+      <p><strong>Mandatory certification for the public sector:</strong> Since April 2024, NVR/VMS products supplied to Korean public institutions must be certified under the National Intelligence Service (NIS) Security Requirements V3.0. As the barrier to entry rises for Chinese NVRs in the public market, now is the opportunity for domestic Agentic AI NVRs.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>What is an Agentic AI NVR?</h3>
+      <p>An Agentic AI NVR is an NVR that detects events, assesses the situation, and triggers external systems itself. When it recognizes a license plate, it checks the whitelist, calls the gate API, records the entry in the parking system DB, and notifies the control center without human intervention. Security staff only need to handle the exceptions.</p>
+
+      <h3>What is the difference between an AI NVR and an Agentic AI NVR?</h3>
+      <p>An AI NVR reports to people; an Agentic AI NVR handles things itself. An AI NVR detects and classifies predefined, structured events and sends email or app notifications, leaving the response to people. An Agentic AI NVR recognizes even unstructured situations with an LLM and calls REST APIs and WebHooks in real time to automate the whole workflow.</p>
+
+      <h3>Why can't conventional AI NVRs detect unstructured events?</h3>
+      <p>Rule-based AI can only recognize situations that fit predefined categories. Situations like "a customer has been loitering in front of the counter for a long time" or "someone seems to have collapsed in the parking lot" do not fit any fixed category. NOX NVR passes scene analysis results along with time and location context to an LLM, which interprets the situation in natural language and triggers alerts or automated responses based on its judgment.</p>
+
+      <h3>What can you automate with NVR WebHooks?</h3>
+      <p>The moment the AI detects an event, NOX NVR sends an HTTP POST request to a preconfigured external URL, so any system that receives that request can be set in motion automatically. The payload includes the detection type, camera information, event time, and a cropped image URL. In a parking lot, everything from plate recognition to whitelist lookup, gate opening, DB recording, and messenger alerts completes within 1–2 seconds.</p>
+
+      <h3>Do you need developers to use an Agentic AI NVR?</h3>
+      <p>No. NOX NVR integrates with external systems through no-code WebHooks. For deeper integration, every function, from listing cameras and event history to live snapshots and AI engine settings, can be controlled through the REST API.</p>
+
+      <h2>Agentic AI NVR Partnership with NOX NVR</h2>
+
+      <p>NOX NVR is a software platform. When an NVR hardware manufacturer ships NOX on its devices, it can bring an Agentic AI NVR to market immediately under its own brand.</p>
+
+      <p>Instead of investing 4–5 years and over 500 million to 1 billion KRW in in-house software development, you can validate first with a <strong>30-day POC program</strong> and then decide.</p>
+
+      <p><strong>From "AI that sees" to "AI that acts."</strong> Agentic AI NVRs are transforming the video surveillance industry, and NOX NVR aims to be your partner in that transition.</p>
+
+      <hr />
+
+      <p>👉 <strong><a href="https://yiyol.com/#showroom" target="_blank" rel="noopener">See live demos in the NOX Vision AI Showroom</a></strong> — from AI video analytics to fully automated monitoring</p>
+
+      <p><em>Inquiries about the NOX NVR Agentic AI Partnership Program: <a href="https://yiyolcorp.github.io" target="_blank" rel="noopener">yiyolcorp.github.io</a></em></p>
+
+      <hr />
+
+      <h2>Related Posts</h2>
+      <ul>
+        <li><a href="/blog/webhook-agentic-ai-parking-automation-guide.html">Agentic AI with WebHooks: A Complete Guide to Parking Lot Automation</a> — How to implement everything from license plate recognition to automatic gate control with NOX NVR WebHooks, using working code</li>
+        <li><a href="/blog/why-nvr-hardware-makers-need-software-partner.html">Why NVR Hardware Manufacturers Should Choose a Software Partner</a> — A partnership strategy for entering the Agentic AI NVR market without in-house development</li>
+      </ul>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            <p class="yl-foot-tag ko-only">영상을 저장하고 관리하는 NVR·VMS,<br />그 위에서 판단하고 실행하는 AI 자동화</p>
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a>
+            <a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a>
+            <a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="ko-only">API 문서</span><span class="en-only">API Docs</span></a>
+            <a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a>
+            <a href="/contact/"><span class="ko-only">문의</span><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          <span class="ko-only">서울특별시 금천구 가산디지털1로 75-15, 하우스디 와이즈타워 326호</span>
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          <span class="ko-only">사업자등록번호 186-34-01502</span>
+          <span class="en-only">Business Registration 186-34-01502</span>
+          <span class="ko-only">통신판매업 제2024-서울금천-1806호</span>
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+  <script src="/assets/js/i18n.js?v=6"></script>
+</body>
+</html>

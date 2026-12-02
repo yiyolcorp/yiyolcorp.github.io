@@ -139,6 +139,8 @@
 }
 .post-meta-date { display: inline-flex; align-items: baseline; gap: var(--space-3xs); font-variant-numeric: tabular-nums; }
 .post-meta i, .post-meta-date i { display: none; }
+.post-meta-author { white-space: nowrap; }
+.post-meta-author a { color: inherit; text-decoration: underline; text-decoration-color: var(--color-rule-strong); text-underline-offset: 3px; }
 .post-tags { display: flex; gap: var(--space-2xs); flex-wrap: wrap; justify-content: flex-start; }
 .post-tag {
   font-family: var(--font-mono);

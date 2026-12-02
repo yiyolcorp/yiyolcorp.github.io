@@ -47,9 +47,10 @@ INFO 중 "리치 결과 대상 아님", "hreflang 없음"은 결함이 아니라
 - `sitemap.xml`: 새 페이지 추가, 수정한 페이지 `lastmod` 를 오늘 날짜로. noindex 페이지(`/nox/` 홈 등)는 넣지 않는다.
 - `llms.txt`: 제품·핵심 페이지는 한 줄 요약과 함께 링크. 외부 다운로드 링크(스토어 등)도 여기에.
 - `robots.txt` 로 막지 않는다. 색인 제외는 페이지의 `<meta name="robots">` 로.
-- 블로그 영문판·hreflang 은 `make en-blog` 가 만든다 (`scripts/blog-en-meta.json`). 손으로 고치지 않는다.
-- 제품·회사 페이지는 한 URL 에서 `ko-only`/`en-only` 로 언어를 토글한다. 영문을 따로 색인하려면 별도 URL 이 필요하다
-  (범위가 큰 작업이므로 제안만 한다).
+- 홈·제품·서비스·솔루션·회사·문의·블로그는 `src/` 의 이중언어 원본에서 `make i18n`(`scripts/build_i18n.py`)이
+  한국어판(원래 URL)과 영어판(`/en/…`)을 따로 만들고 hreflang·sitemap 대체 링크를 넣는다. 루트의 같은 파일은 생성물이라 손으로 고치지 않는다.
+  영어 head 문구는 `scripts/blog-en-meta.json`(블로그)·`scripts/pages-en-meta.json`(핵심 페이지, JSON-LD 와 영어 alt 표 포함)에 둔다.
+- nox/* · 개인정보처리방침 등 나머지 페이지는 아직 한 URL 에서 `ko-only`/`en-only`(또는 `ko-text`/`en-text`)로 토글한다.
 
 ### CSS 를 건드렸다면
 `assets/css/page.css` 등을 수정하면 해당 페이지의 `?v=N` 쿼리를 올린다.

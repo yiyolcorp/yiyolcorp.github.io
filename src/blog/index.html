@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang-fixed="ko">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-CKJ4GX2KHS');
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" data-src-only /><!-- 원본(src/): 직접 색인하지 않는다. make i18n 이 지운다 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>블로그 — 영상 보안·AI 자동화 기술 노트 | YIYOL</title>
+
+    <meta name="description" content="YIYOL 블로그 — NVR·VMS 영상 저장과 관리, AI 자동화와 Agentic AI, 영상 보안 기술 정보와 실무에 쓰는 계산 도구를 제공합니다." />
+    <meta name="keywords" content="YIYOL,블로그,AI 자동화,Agentic AI,WebHook,이상 감지,센서 데이터,CCTV,NVR,VMS,영상보안,기술블로그" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yiyol.com/blog/" />
+    <meta property="og:title" content="블로그 — 영상 보안·AI 자동화 기술 노트 | YIYOL" />
+    <meta property="og:description" content="YIYOL 블로그 — NVR·VMS 영상 관리, AI 자동화와 Agentic AI, 영상 보안 기술 정보." />
+    <meta property="og:image" content="https://yiyol.com/img/nox-ui-001.jpeg" />
+    <meta property="og:image:width" content="3456" />
+    <meta property="og:image:height" content="1916" />
+    <meta property="og:image:alt" content="블로그 — 영상 보안·AI 자동화 기술 노트 | YIYOL" />
+    <meta property="og:site_name" content="YIYOL" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="블로그 — 영상 보안·AI 자동화 기술 노트 | YIYOL" />
+    <meta name="twitter:description" content="NVR·VMS 영상 관리, AI 자동화와 Agentic AI, 영상 보안 기술 정보." />
+    <meta name="twitter:image" content="https://yiyol.com/img/nox-ui-001.jpeg" />
+
+    <!-- hreflang:start -->
+    <link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/" />
+    <link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/" />
+    <link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/" />
+    <!-- hreflang:end -->
+    <link rel="canonical" href="https://yiyol.com/blog/" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "YIYOL 블로그",
+      "description": "NVR·VMS 영상 저장과 관리, AI 자동화와 Agentic AI, 영상 보안 기술 노트.",
+      "url": "https://yiyol.com/blog/",
+      "inLanguage": "ko",
+      "publisher": {
+        "@type": "Organization",
+        "name": "YIYOL",
+        "url": "https://yiyol.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://yiyol.com/assets/yiyol-logo.png",
+          "width": 1024,
+          "height": 1024
+        }
+      },
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "headline": "아파트 관제센터 NVR이 버거울 때 — 초소·입주민 라이브를 NOX 릴레이 서버로 나누는 법",
+          "description": "경비 초소와 입주민 앱이 관제센터 NVR/VMS에서 영상을 끌어가면 녹화·관제와 라이브 송출이 한 장비에 몰립니다. 카메라 160대 단지를 예로 송출량을 계산하고, NOX 릴레이 서버로 라이브만 떼어 내 부하와 장애 범위를 나누는 구성과 도입 절차를 정리했습니다.",
+          "url": "https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html",
+          "image": "https://yiyol.com/img/og/nox-products.jpg",
+          "datePublished": "2026-12-02",
+          "dateModified": "2026-12-02",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "기존 IP 카메라는 그대로 두고 NVR만 바꾸는 교체 제안 방법",
+          "description": "기존 ONVIF 카메라는 그대로 두고 NVR만 교체하자고 제안할 때 필요한 절차를 현장 순서대로 정리했습니다. 카메라 조건 확인, 자동·IP 검색, 채널과 스트림 등록, 발주처 설명 문장과 막히는 지점의 해결 방법까지 담았습니다.",
+          "url": "https://yiyol.com/blog/onvif-camera-retain-nvr-swap.html",
+          "image": "https://yiyol.com/img/nox-ui-001.jpeg",
+          "datePublished": "2026-12-01",
+          "dateModified": "2026-12-01",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "NOX NVR AI 채팅 추가: 말로 영상 찾기",
+          "description": "NOX NVR에 AI 채팅이 추가됐다. 카메라 이름과 시각을 문장으로 입력하면 녹화를 바로 재생한다. 현재는 Anthropic(Claude API)만 지원하며, 다른 LLM도 향후 지원할 예정이다.",
+          "url": "https://yiyol.com/blog/ai-chat-video-search.html",
+          "image": "https://yiyol.com/img/blog/ai-chat-video-search/chat-result-playback.png",
+          "datePublished": "2026-10-27",
+          "dateModified": "2026-10-27",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "NOX MCP 서버 개발기 — 읽기 전용으로 시작한 이유와, Claude Code가 먼저 찾아낸 버그",
+          "description": "NOX NVR을 MCP 서버로 만들어 Claude Code·Claude Desktop 같은 AI 에이전트가 카메라·이벤트·녹화를 자연어로 조회하게 한 개발기입니다. 읽기 전용 설계와 격리망 NVR 연결 방법을 담았습니다.",
+          "url": "https://yiyol.com/blog/nox-mcp-server-development-log.html",
+          "datePublished": "2026-10-07",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "NVR 페일오버 개발기 — n:1 이중화의 목표, 실패 사례, 베타를 떼기 위한 작업",
+          "description": "NOX NVR n:1 페일오버 개발기입니다. 장애 판정 기준, split-brain 중재, 장애 기간 영상을 되찾는 record-back을 만들며 실제로 문제가 된 지점과 고친 내용을 정리했습니다.",
+          "url": "https://yiyol.com/blog/nvr-n1-failover-development-log.html",
+          "datePublished": "2026-09-17",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조",
+          "description": "NVR 사양을 결정하는 요인은 녹화가 아니라 화면 출력입니다. 라이브 격자 출력이 소비하는 디코딩·스케일링·합성 부하를 단계별로 분해하고, 이를 모바일·PC 클라이언트로 이전했을 때의 사양·원가 변화와 도입 시 검토 사항을 정리합니다.",
+          "url": "https://yiyol.com/blog/headless-nvr-monitor-output-hardware-cost.html",
+          "datePublished": "2026-09-15",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "NVR 디스크 용량 계산기 (시스템 + 데이터)",
+          "description": "채널 수, 해상도, FPS, 보관 기간을 입력하면 영상이 저장되는 데이터 디스크와 OS·DB 메타데이터가 저장되는 시스템 디스크의 필요 용량을 각각 계산합니다.",
+          "url": "https://yiyol.com/blog/nvr-disk-calculator.html",
+          "datePublished": "2026-08-19",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "중국산 IP카메라, 인터넷 차단으로 격리하고 NOX를 이용해서 안전하게 쓰는 법",
+          "description": "중국산 IP카메라를 바꾸지 않고 지키는 방법입니다. ipTime 외부 IP 차단으로 카메라의 인터넷 연결을 끊고, NOX VMS를 유일한 접속 경로로 두는 절차를 단계별로 정리했습니다.",
+          "url": "https://yiyol.com/blog/iptime-ip-camera-isolation-nox-vms.html",
+          "datePublished": "2026-05-16",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "NVR 하드웨어 제조사가 소프트웨어 파트너를 선택해야 하는 이유",
+          "description": "좋은 하드웨어를 만드는 것과 팔리게 만드는 것은 전혀 다른 일입니다. 소프트웨어 파트너십으로 Time-to-Market을 단축하고 개발 비용을 절감하는 전략을 설명합니다.",
+          "url": "https://yiyol.com/blog/why-nvr-hardware-makers-need-software-partner.html",
+          "datePublished": "2026-04-28",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "WebHook으로 구현하는 Agentic AI: 주차장 자동화 완전 구축 가이드",
+          "description": "NOX NVR WebHook을 활용해 번호판 인식(LPR)부터 차단기 자동 제어까지 — 주차장 Agentic AI 자동화 시스템을 단계별로 구현하는 실전 개발 가이드입니다.",
+          "url": "https://yiyol.com/blog/webhook-agentic-ai-parking-automation-guide.html",
+          "datePublished": "2026-04-21",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Agentic AI NVR이란? AI NVR과의 결정적 차이",
+          "description": "AI NVR과 Agentic AI NVR은 무엇이 다른가? 단순 감지에서 자율 실행으로 — 영상감시 AI 진화의 3단계와 NOX NVR이 LLM 기반 Agent로 비정형 이벤트까지 인식·실행하는 방법을 설명합니다.",
+          "url": "https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html",
+          "datePublished": "2026-04-14",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략",
+          "description": "NVR, VMS 등 영상정보처리기기에 적용되는 국정원 보안요구사항 V3.0의 핵심 내용과 보안기능확인서 인증 절차, 필수 기술 요소를 실무 관점에서 체계적으로 정리한 가이드입니다.",
+          "url": "https://yiyol.com/blog/nis-security-requirements-v3-guide.html",
+          "datePublished": "2026-04-01",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "CCTV 녹화 저장 용량 계산기",
+          "description": "카메라 수, 해상도, 녹화 시간을 입력하면 필요한 저장 용량과 보관 기간을 자동으로 계산합니다.",
+          "url": "https://yiyol.com/blog/storage-calculator.html",
+          "datePublished": "2026-03-29",
+          "author": {
+            "@type": "Organization",
+            "name": "YIYOL",
+            "url": "https://yiyol.com/company/"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "YIYOL 블로그 글 목록",
+      "itemListOrder": "https://schema.org/ItemListOrderDescending",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://yiyol.com/blog/headless-nvr-monitor-output-hardware-cost.html",
+          "name": "헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://yiyol.com/blog/nvr-disk-calculator.html",
+          "name": "NVR 디스크 용량 계산기 (시스템 + 데이터)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://yiyol.com/blog/iptime-ip-camera-isolation-nox-vms.html",
+          "name": "중국산 IP카메라, 인터넷 차단으로 격리하고 NOX를 이용해서 안전하게 쓰는 법"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://yiyol.com/blog/why-nvr-hardware-makers-need-software-partner.html",
+          "name": "NVR 하드웨어 제조사가 소프트웨어 파트너를 선택해야 하는 이유"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://yiyol.com/blog/webhook-agentic-ai-parking-automation-guide.html",
+          "name": "WebHook으로 구현하는 Agentic AI: 주차장 자동화 완전 구축 가이드"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://yiyol.com/blog/agentic-ai-nvr-vs-ai-nvr-difference.html",
+          "name": "Agentic AI NVR이란? AI NVR과의 결정적 차이"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "url": "https://yiyol.com/blog/nis-security-requirements-v3-guide.html",
+          "name": "NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://yiyol.com/blog/storage-calculator.html",
+          "name": "CCTV 녹화 저장 용량 계산기"
+        }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "YIYOL",
+          "item": "https://yiyol.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://yiyol.com/blog/"
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/blog.css?v=4" />
+  </head>
+  <body class="yl">
+    <!-- Header -->
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="/" class="site-nav-brand"><img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span></a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a></li>
+            <li><a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a></li>
+            <li><a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a></li>
+            <li><a href="/blog/" class="nav-active"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a></li>
+            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="ko-only">개인·매장용</span><span class="en-only">For home &amp; shop</span><span aria-hidden="true"> ↗</span></a></li>
+            <li><a href="/contact/" class="nav-cta"><span class="ko-only">문의</span><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">한국어</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="blog-hero">
+      <h1><span class="ko-only">블로그</span><span class="en-only">Blog</span></h1>
+    </section>
+
+    <!-- Blog List -->
+    <main class="blog-container">
+      <div class="blog-grid">
+
+        <a href="/blog/apartment-cctv-relay-server-nvr-load.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">구성 가이드</span><span class="en-only">Deployment Guide</span></span>
+            <h2 class="blog-card-title ko-only">아파트 관제센터 NVR이 버거울 때 — 초소·입주민 라이브를 NOX 릴레이 서버로 나누는 법</h2>
+            <h2 class="blog-card-title en-only">Offloading an Apartment Control-Room NVR with NOX Relay Server</h2>
+            <p class="blog-card-desc ko-only">경비 초소와 입주민 앱이 관제센터 NVR/VMS에서 영상을 끌어가면 녹화·관제와 라이브 송출이 한 장비에 몰립니다. 카메라 160대 단지를 예로 송출량을 계산하고, NOX 릴레이 서버로 라이브만 떼어 내 부하와 장애 범위를 나누는 구성과 도입 절차를 정리했습니다.</p>
+            <p class="blog-card-desc en-only">Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR.</p>
+            <div class="blog-card-meta">
+              <span>2026.12.02</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/blog/onvif-camera-retain-nvr-swap.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">설치 가이드</span><span class="en-only">Installation Guide</span></span>
+            <h2 class="blog-card-title ko-only">기존 IP 카메라는 그대로 두고 NVR만 바꾸는 교체 제안 방법</h2>
+            <h2 class="blog-card-title en-only">Keep Your IP Cameras and Replace Only the NVR: How to Make the Proposal</h2>
+            <p class="blog-card-desc ko-only">기존 ONVIF 카메라는 그대로 두고 NVR만 교체하자고 제안할 때 필요한 절차를 현장 순서대로 정리했습니다. 카메라 조건 확인, 자동·IP 검색, 채널과 스트림 등록, 발주처 설명 문장과 막히는 지점의 해결 방법까지 담았습니다.</p>
+            <p class="blog-card-desc en-only">Keep existing ONVIF cameras and replace only the NVR: camera checks, auto and IP discovery, channel and stream setup, client wording, and common fixes.</p>
+            <div class="blog-card-meta">
+              <span>2026.12.01</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/blog/nox-remote-support.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">운영 가이드</span><span class="en-only">Operations Guide</span></span>
+            <h2 class="blog-card-title ko-only">관리자 비밀번호를 넘기지 않는 원격 지원 — NOX 원격 지원 기능 정리</h2>
+            <h2 class="blog-card-title en-only">Remote Support Without Handing Over the Admin Password — A Guide to NOX Remote Support</h2>
+            <p class="blog-card-desc ko-only">NVR 원격 지원을 받을 때 관리자 비밀번호를 알려 주지 않아도 되는 방법을 정리했습니다. 켤 때만 열리는 경로, 2분짜리 일회용 비밀번호, 조회 전용, 감사 로그까지 실제 화면으로 설명합니다.</p>
+            <p class="blog-card-desc en-only">How to get NVR remote support without giving out the admin password: on-demand access, a two-minute one-time code, read-only mode, and the audit log.</p>
+            <div class="blog-card-meta">
+              <span>2026.11.26</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/blog/cctv-ai-event-popup-monitoring.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">관제 가이드</span><span class="en-only">Monitoring Guide</span></span>
+            <h2 class="blog-card-title ko-only">관제요원 1명이 CCTV 300대를 볼 때 — AI 이벤트 팝업 관제로 바꾸는 법</h2>
+            <h2 class="blog-card-title en-only">When One Operator Watches 300 Cameras — Moving to AI Event Popup Monitoring</h2>
+            <p class="blog-card-desc ko-only">창녕군의 AI 자동 표출 관제 사례로 본 이벤트 팝업 관제의 세 단계(감지·표출·처리 기록)와 오탐 줄이기, 멀티 모니터 구성, 1,500대 규모 구성과 도입 전 점검표를 정리했습니다.</p>
+            <p class="blog-card-desc en-only">The three stages of event popup monitoring — detection, display, and handling records — with false-alarm control, multi-monitor setup, and a pre-adoption checklist.</p>
+            <div class="blog-card-meta">
+              <span>2026.11.17</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/blog/ip-camera-security-inspection-checklist.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">보안 가이드</span><span class="en-only">Security Guide</span></span>
+            <h2 class="blog-card-title ko-only">IP카메라 10대 중 3대, 남의 영상이 열렸다 — 소비자원·KISA 점검으로 만든 CCTV 보안 점검표</h2>
+            <h2 class="blog-card-title en-only">3 in 10 IP Cameras Exposed Other Users' Video — A CCTV Security Checklist Built from the KISA Inspection</h2>
+            <p class="blog-card-desc ko-only">소비자원·KISA 점검에서 IP카메라 10개 중 3개가 인증 취약으로 확인됐습니다. 카메라·네트워크·녹화 시스템 세 단계로 나눈 CCTV 보안 점검표와 구형 카메라 대처법을 정리했습니다.</p>
+            <p class="blog-card-desc en-only">KISA found weak authentication in 3 of 10 IP cameras. A three-layer CCTV security checklist — camera, network, recording system — and how to handle older cameras.</p>
+            <div class="blog-card-meta">
+              <span>2026.11.17</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <a href="/blog/mcp-maintenance-check.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">운영 가이드</span><span class="en-only">Operations Guide</span></span>
+            <h2 class="blog-card-title ko-only">유지보수 점검, 말로 묻고 기록으로 남기는 법 — NOX MCP로 녹화 누락·디스크·오프라인 카메라 확인하기</h2>
+            <h2 class="blog-card-title en-only">Maintenance Checks You Ask For in Plain Language and Keep on Record — Using NOX MCP to Find Recording Gaps, Disk Issues, and Offline Cameras</h2>
+            <p class="blog-card-desc ko-only">녹화 누락·디스크·오프라인 카메라 점검을 MCP로 말로 묻는 방법을 설치업체 기준으로 정리했습니다. 연결 절차와 읽기 전용 안전장치, Enterprise 조건까지 담았습니다.</p>
+            <p class="blog-card-desc en-only">How installers can check recording gaps, disk health, and offline cameras by asking over MCP: connection steps, read-only safeguards, and Enterprise conditions.</p>
+            <div class="blog-card-meta">
+              <span>2026.11.09</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: AI 채팅 영상 찾기 -->
+        <a href="/blog/ai-chat-video-search.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">도입 가이드</span><span class="en-only">Adoption Guide</span></span>
+            <h2 class="blog-card-title ko-only">NOX NVR AI 채팅 추가: 말로 영상 찾기</h2>
+            <h2 class="blog-card-title en-only">NOX NVR Adds AI Chat: Find Video by Asking</h2>
+            <p class="blog-card-desc ko-only">NOX NVR에 AI 채팅이 추가됐다. 카메라 이름과 시각을 문장으로 입력하면 녹화를 바로 재생한다. 현재는 Anthropic(Claude API)만 지원하며, 다른 LLM도 향후 지원할 예정이다.</p>
+            <p class="blog-card-desc en-only">NOX NVR now includes AI Chat, which plays a recording when you type a camera name and time. Currently only Anthropic (Claude API) is supported; other LLMs are planned.</p>
+            <div class="blog-card-meta">
+              <span>2026.10.27</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: NOX MCP 서버 개발기 -->
+        <a href="/blog/nox-mcp-server-development-log.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">개발기</span><span class="en-only">Dev Log</span></span>
+            <h2 class="blog-card-title ko-only">NOX MCP 서버 개발기 — 읽기 전용으로 시작한 이유와, Claude Code가 먼저 찾아낸 버그</h2>
+            <h2 class="blog-card-title en-only">Building the NOX MCP Server — Why We Started Read-Only, and the Bug Claude Code Found First</h2>
+            <p class="blog-card-desc ko-only">NOX NVR을 MCP 서버로 만들어 Claude Code·Claude Desktop 같은 AI 에이전트가 카메라·이벤트·녹화를 자연어로 조회하게 한 개발기입니다. 읽기 전용 설계와 격리망 NVR 연결 방법을 담았습니다.</p>
+            <p class="blog-card-desc en-only">A development log of the NOX MCP server: why it is read-only by design, the time zone defect that real-appliance testing caught before release, and how agents reach an air-gapped NVR.</p>
+            <div class="blog-card-meta">
+              <span>2026.10.07</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: NVR 페일오버 개발기 -->
+        <a href="/blog/nvr-n1-failover-development-log.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">개발기</span><span class="en-only">Dev Log</span></span>
+            <h2 class="blog-card-title ko-only">NVR 페일오버 개발기 — n:1 이중화의 목표, 실패 사례, 베타를 떼기 위한 작업</h2>
+            <h2 class="blog-card-title en-only">NVR Failover Development Log — Goals of n:1 Redundancy, What Broke, and the Work to Leave Beta</h2>
+            <p class="blog-card-desc ko-only">NOX NVR n:1 페일오버 개발기입니다. 장애 판정 기준, split-brain 중재, 장애 기간 영상을 되찾는 record-back을 만들며 실제로 문제가 된 지점과 고친 내용을 정리했습니다.</p>
+            <p class="blog-card-desc en-only">How NOX built n:1 NVR failover: the targets we set, the defects we found in real operation, and the work still needed to remove the Beta badge.</p>
+            <div class="blog-card-meta">
+              <span>2026.09.17</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: 헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조 -->
+        <a href="/blog/headless-nvr-monitor-output-hardware-cost.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">NVR 설계</span><span class="en-only">NVR Design</span></span>
+            <h2 class="blog-card-title ko-only">헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조</h2>
+            <h2 class="blog-card-title en-only">What Is a Headless NVR? Specs and Cost Structure of an NVR Without Monitor Output</h2>
+            <p class="blog-card-desc ko-only">NVR 사양을 결정하는 요인은 녹화가 아니라 화면 출력입니다. 라이브 격자 출력이 소비하는 디코딩·스케일링·합성 부하를 단계별로 분해하고, 이를 모바일·PC 클라이언트로 이전했을 때의 사양·원가 변화와 도입 시 검토 사항을 정리합니다.</p>
+            <p class="blog-card-desc en-only">A headless NVR drops local monitor output and moves decoding to the client; this post covers the load the display path uses, how removing it changes cost, and what to check before adopting one.</p>
+            <div class="blog-card-meta">
+              <span>2026.09.15</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: NVR 디스크 용량 계산기 -->
+        <a href="/blog/nvr-disk-calculator.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag">Tool</span>
+            <h2 class="blog-card-title ko-only">NVR 디스크 용량 계산기 (시스템 + 데이터)</h2>
+            <h2 class="blog-card-title en-only">NVR Disk Calculator (System + Data)</h2>
+            <p class="blog-card-desc ko-only">채널 수, 해상도, FPS, 보관 기간을 입력하면 영상이 저장되는 데이터 디스크와 OS·DB 메타데이터가 저장되는 시스템 디스크의 필요 용량을 각각 계산합니다.</p>
+            <p class="blog-card-desc en-only">Calculate the data disk that holds recordings and the system disk that holds the OS and DB metadata separately, from channel count, resolution, FPS, and retention.</p>
+            <div class="blog-card-meta">
+              <span>2026.08.19</span>
+              <span class="blog-card-link">
+                <span class="ko-only">바로가기</span>
+                <span class="en-only">Open</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: 중국산 IP카메라, 인터넷 차단으로 격리하고 NOX를 이용해서 안전하게 쓰는 법 -->
+        <a href="/blog/iptime-ip-camera-isolation-nox-vms.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">IP카메라 보안</span><span class="en-only">IP Camera Security</span></span>
+            <h2 class="blog-card-title ko-only">중국산 IP카메라, 인터넷 차단으로 격리하고 NOX를 이용해서 안전하게 쓰는 법</h2>
+            <h2 class="blog-card-title en-only">How to Isolate Chinese IP Cameras from the Internet and Use Them Safely with NOX</h2>
+            <p class="blog-card-desc ko-only">중국산 IP카메라를 바꾸지 않고 지키는 방법입니다. ipTime 외부 IP 차단으로 카메라의 인터넷 연결을 끊고, NOX VMS를 유일한 접속 경로로 두는 절차를 단계별로 정리했습니다.</p>
+            <p class="blog-card-desc en-only">A practical guide to blocking camera internet access with ipTime rules and putting NOX VMS in front as the single, TLS-protected entry point.</p>
+            <div class="blog-card-meta">
+              <span>2026.05.16</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: NVR 하드웨어 제조사가 소프트웨어 파트너를 선택해야 하는 이유 -->
+        <a href="/blog/why-nvr-hardware-makers-need-software-partner.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">B2B 전략</span><span class="en-only">B2B Strategy</span></span>
+            <h2 class="blog-card-title ko-only">NVR 하드웨어 제조사가 소프트웨어 파트너를 선택해야 하는 이유</h2>
+            <h2 class="blog-card-title en-only">Why NVR Hardware Makers Should Choose a Software Partner</h2>
+            <p class="blog-card-desc ko-only">좋은 하드웨어를 만드는 것과 팔리게 만드는 것은 전혀 다른 일입니다. 소프트웨어 파트너십으로 Time-to-Market을 단축하고 개발 비용을 절감하는 전략을 설명합니다.</p>
+            <p class="blog-card-desc en-only">Building VMS software in-house costs years and a large budget; pairing proven NVR software like NOX with your hardware is the faster way to market.</p>
+            <div class="blog-card-meta">
+              <span>2026.04.28</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: WebHook으로 구현하는 Agentic AI -->
+        <a href="/blog/webhook-agentic-ai-parking-automation-guide.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">개발 가이드</span><span class="en-only">Dev Guide</span></span>
+            <h2 class="blog-card-title ko-only">WebHook으로 구현하는 Agentic AI: 주차장 자동화 완전 구축 가이드</h2>
+            <h2 class="blog-card-title en-only">Agentic AI with WebHooks: A Complete Guide to Building Parking Lot Automation</h2>
+            <p class="blog-card-desc ko-only">NOX NVR WebHook을 활용해 번호판 인식(LPR)부터 차단기 자동 제어까지 — 주차장 Agentic AI 자동화 시스템을 단계별로 구현하는 실전 개발 가이드입니다.</p>
+            <p class="blog-card-desc en-only">A hands-on guide to using NOX NVR WebHooks and the REST API to turn LPR events into automatic gate control, parking logs and alerts.</p>
+            <div class="blog-card-meta">
+              <span>2026.04.21</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: Agentic AI NVR이란? AI NVR과의 결정적 차이 -->
+        <a href="/blog/agentic-ai-nvr-vs-ai-nvr-difference.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag">Agentic AI</span>
+            <h2 class="blog-card-title ko-only">Agentic AI NVR이란? AI NVR과의 결정적 차이</h2>
+            <h2 class="blog-card-title en-only">What Is an Agentic AI NVR? The Decisive Difference from AI NVR</h2>
+            <p class="blog-card-desc ko-only">AI NVR과 Agentic AI NVR은 무엇이 다른가? 단순 감지에서 자율 실행으로 — 영상감시 AI 진화의 3단계와 NOX NVR이 LLM 기반 Agent로 비정형 이벤트까지 인식·실행하는 방법을 설명합니다.</p>
+            <p class="blog-card-desc en-only">Most AI NVRs stop at detection, while an Agentic AI NVR detects, decides and acts through WebHooks, REST APIs and LLM agents; this post shows how NOX NVR does it.</p>
+            <div class="blog-card-meta">
+              <span>2026.04.14</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드 -->
+        <a href="/blog/nis-security-requirements-v3-guide.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag"><span class="ko-only">국정원 보안요구사항</span><span class="en-only">NIS Security Requirements</span></span>
+            <h2 class="blog-card-title ko-only">NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략</h2>
+            <h2 class="blog-card-title en-only">NVR/VMS Guide to NIS Security Requirements V3.0 Certification</h2>
+            <p class="blog-card-desc ko-only">NVR, VMS 등 영상정보처리기기에 적용되는 국정원 보안요구사항 V3.0의 핵심 내용과 보안기능확인서 인증 절차, 필수 기술 요소를 실무 관점에서 체계적으로 정리한 가이드입니다.</p>
+            <p class="blog-card-desc en-only">The 7 security functional requirements, the Security Function Confirmation process, cost, validity period, and a readiness checklist for NVR/VMS makers.</p>
+            <div class="blog-card-meta">
+              <span>2026.04.01</span>
+              <span class="blog-card-link">
+                <span class="ko-only">읽기</span>
+                <span class="en-only">Read</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Post: Storage Calculator -->
+        <a href="/blog/storage-calculator.html" class="blog-card" style="text-decoration:none;">
+          <div class="blog-card-icon">
+          </div>
+          <div class="blog-card-body">
+            <span class="blog-card-tag">Tool</span>
+            <h2 class="blog-card-title ko-only">CCTV 녹화 저장 용량 계산기</h2>
+            <h2 class="blog-card-title en-only">CCTV Storage Calculator</h2>
+            <p class="blog-card-desc ko-only">
+              카메라 수, 해상도, 녹화 시간을 입력하면 필요한 저장 용량과 보관 기간을 자동으로 계산합니다.
+            </p>
+            <p class="blog-card-desc en-only">
+              Automatically calculate required storage capacity and retention period based on camera count, resolution, and recording hours.
+            </p>
+            <div class="blog-card-meta">
+              <span>2026.03.29</span>
+              <span class="blog-card-link">
+                <span class="ko-only">바로가기</span>
+                <span class="en-only">Open</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            <p class="yl-foot-tag ko-only">영상을 저장하고 관리하는 NVR·VMS,<br />그 위에서 판단하고 실행하는 AI 자동화</p>
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a>
+            <a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a>
+            <a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="ko-only">API 문서</span><span class="en-only">API Docs</span></a>
+            <a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a>
+            <a href="/contact/"><span class="ko-only">문의</span><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          <span class="ko-only">서울특별시 금천구 가산디지털1로 75-15, 하우스디 와이즈타워 326호</span>
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          <span class="ko-only">사업자등록번호 186-34-01502</span>
+          <span class="en-only">Business Registration 186-34-01502</span>
+          <span class="ko-only">통신판매업 제2024-서울금천-1806호</span>
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="/assets/js/i18n.js?v=6"></script>
+  </body>
+</html>

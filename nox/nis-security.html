@@ -10,12 +10,12 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NOX 26.04 · 국정원 보안요구사항 전 항목 대응 완료</title>
+  <title>NOX 26.04 · 국정원 「국가용 보안요구사항 V3.0」 기준 개발</title>
   <link rel="canonical" href="https://yiyol.com/nox/nis-security.html">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
-  <meta name="description" content="NOX 26.04가 국가정보원 「국가용 보안요구사항 V3.0」 영상정보처리기기(NVR) 전체 10개 보안기능 카테고리 대응을 완료하였습니다.">
-  <meta property="og:title" content="NOX 26.04 — 국정원 보안요구사항 전 항목 대응 완료">
-  <meta property="og:description" content="국가용 보안요구사항 V3.0 영상정보처리기기(NVR) 전 항목 대응 완료. AES-256-GCM, TPM, RBAC 등 최고 수준 보안.">
+  <meta name="description" content="NOX 26.04는 국가정보원 「국가용 보안요구사항 V3.0」 영상정보처리기기(NVR) 부문의 10개 보안기능 카테고리를 기준으로 개발했습니다. 카테고리별 구현 내용(AES-256-GCM 암호화, TPM 키 관리, RBAC, 감사 기록 등)을 정리했습니다.">
+  <meta property="og:title" content="NOX 26.04 — 국정원 「국가용 보안요구사항 V3.0」 기준 개발">
+  <meta property="og:description" content="국가용 보안요구사항 V3.0 영상정보처리기기(NVR) 10개 보안기능 카테고리를 기준으로 개발. AES-256-GCM 암호화, TPM 키 관리, RBAC, 감사 기록 등 카테고리별 구현 내용.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://yiyol.com/nox/nis-security.html">
   <meta property="og:site_name" content="YIYOL">
@@ -25,8 +25,8 @@
   <meta property="og:image:height" content="675">
   <meta property="og:image:alt" content="NOX 감사 로그 — 로그인·세션 종료·무결성 검증 기록이 카테고리·사용자·IP·성공 여부와 함께 나열된 화면">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="NOX 26.04 — 국정원 보안요구사항 전 항목 대응 완료">
-  <meta name="twitter:description" content="국가용 보안요구사항 V3.0 영상정보처리기기(NVR) 전 항목 대응 완료. AES-256-GCM, TPM, RBAC 등 최고 수준 보안.">
+  <meta name="twitter:title" content="NOX 26.04 — 국정원 「국가용 보안요구사항 V3.0」 기준 개발">
+  <meta name="twitter:description" content="국가용 보안요구사항 V3.0 영상정보처리기기(NVR) 10개 보안기능 카테고리를 기준으로 개발. AES-256-GCM 암호화, TPM 키 관리, RBAC, 감사 기록 등 카테고리별 구현 내용.">
   <meta name="twitter:image" content="https://yiyol.com/img/nox/audit-log.jpeg">
   <script type="application/ld+json">
   {
@@ -48,7 +48,7 @@
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "NOX 국정원 보안요구사항 대응",
+        "name": "NOX 국정원 보안요구사항 V3.0 기준 개발",
         "item": "https://yiyol.com/nox/nis-security.html"
       }
     ]
@@ -58,11 +58,11 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "NOX 26.04 · 국정원 보안요구사항 전 항목 대응 완료",
+    "headline": "NOX 26.04 · 국정원 「국가용 보안요구사항 V3.0」 기준 개발",
     "inLanguage": "ko",
     "url": "https://yiyol.com/nox/nis-security.html",
     "image": "https://yiyol.com/img/nox/audit-log.jpeg",
-    "description": "NOX 26.04가 국가정보원 「국가용 보안요구사항 V3.0」 영상정보처리기기(NVR) 전체 10개 보안기능 카테고리 대응을 완료하였습니다.",
+    "description": "NOX 26.04는 국가정보원 「국가용 보안요구사항 V3.0」 영상정보처리기기(NVR) 부문의 10개 보안기능 카테고리를 기준으로 개발했습니다. 카테고리별 구현 내용(AES-256-GCM 암호화, TPM 키 관리, RBAC, 감사 기록 등)을 정리했습니다.",
     "datePublished": "2026-03-19",
     "author": {
       "@type": "Organization",
@@ -348,24 +348,24 @@
       <span class="ko-text">EN</span><span class="en-text">한국어</span>
     </button>
     <div class="header-badge">
-      <span class="ko-text">국가용 보안요구사항 V3.0 대응</span>
+      <span class="ko-text">국가용 보안요구사항 V3.0 기준 개발</span>
       <span class="en-text">NIS Security Requirements V3.0</span>
     </div>
     <h1>
-      <span class="ko-text">NOX 26.04 — <span class="accent">보안요구사항 전 항목</span> 대응 완료</span>
-      <span class="en-text">NOX 26.04 — <span class="accent">Full Compliance</span> with NIS Security Requirements</span>
+      <span class="ko-text">NOX 26.04 — <span class="accent">국가용 보안요구사항 V3.0</span> 기준 개발</span>
+      <span class="en-text">NOX 26.04 — Built to the <span class="accent">NIS Security Requirements V3.0</span></span>
     </h1>
     <p>
-      <span class="ko-text">국가정보원 「국가용 보안요구사항 V3.0」 영상정보처리기기(NVR) 전체 10개 보안기능 카테고리 대응 완료</span>
-      <span class="en-text">Complete coverage of all 10 security categories specified in the NIS National Security Requirements V3.0 for NVR devices</span>
+      <span class="ko-text">국가정보원 「국가용 보안요구사항 V3.0」 영상정보처리기기(NVR) 10개 보안기능 카테고리를 기준으로 개발</span>
+      <span class="en-text">Developed against the 10 security function categories of the NIS National Security Requirements V3.0 for NVR devices</span>
     </p>
   </header>
 
   <div class="content">
     <div class="intro">
       <p>
-        <span class="ko-text"><strong>이욜</strong>은 자사 영상녹화장치 <strong>NOX 26.04</strong>이 국가정보원 「<strong>국가용 보안요구사항 V3.0</strong>」 영상정보처리기기(NVR) 부문의 <strong>전체 10개 보안기능 카테고리</strong>에 대한 기술적 대응을 완료하였음을 알려드립니다. NOX 26.04는 공공기관 및 국가기관에서 요구하는 최고 수준의 보안 기준을 충족하도록 설계되었으며, 영상 데이터의 수집부터 저장, 전송, 관리에 이르기까지 <strong>전 구간 보안</strong>을 실현합니다.</span>
-        <span class="en-text"><strong>YIYOL Corp.</strong> is proud to announce that <strong>NOX 26.04</strong> has achieved full technical compliance with all <strong>10 security function categories</strong> of the National Intelligence Service (NIS) <strong>"National Security Requirements V3.0"</strong> for Network Video Recorders. NOX 26.04 delivers <strong>end-to-end security</strong> across the entire video data lifecycle — from capture to storage, transmission, and management.</span>
+        <span class="ko-text"><strong>이욜</strong>은 자사 영상녹화장치 <strong>NOX 26.04</strong>이 국가정보원 「<strong>국가용 보안요구사항 V3.0</strong>」 영상정보처리기기(NVR) 부문의 <strong>10개 보안기능 카테고리</strong>를 기준으로 개발되었습니다. 공공기관과 국가기관이 요구하는 보안 기준을 염두에 두고 설계했으며, 영상 데이터의 수집부터 저장, 전송, 관리까지 각 구간의 보안 기능을 아래에 카테고리별로 정리했습니다.</span>
+        <span class="en-text"><strong>NOX 26.04</strong> was developed against the <strong>10 security function categories</strong> of the National Intelligence Service (NIS) <strong>"National Security Requirements V3.0"</strong> for Network Video Recorders. It was designed with the security standards of public and government agencies in mind, and the security functions for each stage of the video data lifecycle — capture, storage, transmission and management — are listed by category below.</span>
       </p>
     </div>
 
@@ -529,6 +529,6 @@
         if (p.get('lang') === 'en') document.documentElement.setAttribute('lang', 'en');
       })();
     </script>
-    <script src="/assets/js/i18n.js?v=5"></script>
+    <script src="/assets/js/i18n.js?v=6"></script>
   </body>
 </html>

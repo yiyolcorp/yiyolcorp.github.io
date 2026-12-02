@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- 생성 파일 — 원본은 src/blog/apartment-cctv-relay-server-nvr-load.html. 고친 뒤 make i18n -->
 <html lang="en" data-lang-fixed="en">
 <head>
   <!-- Google tag (gtag.js) -->
@@ -12,19 +13,19 @@
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>When the Apartment Control-Room NVR Is Overloaded — Moving Guard-Post and Resident Live Video to NOX Relay Server - YIYOL Blog</title>
+  <title>Offloading an Apartment Control-Room NVR with NOX Relay Server - YIYOL Blog</title>
 
   <meta name="description" content="Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR." />
   <meta name="keywords" content="apartment CCTV,NVR load,VMS offloading,media relay server,guard post CCTV,resident CCTV app,NOX Relay Server" />
 
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html" />
-  <meta property="og:title" content="When the Apartment Control-Room NVR Is Overloaded — Moving Guard-Post and Resident Live Video to NOX Relay Server — YIYOL" />
+  <meta property="og:title" content="Offloading an Apartment Control-Room NVR with NOX Relay Server — YIYOL" />
   <meta property="og:description" content="Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR." />
   <meta property="og:image" content="https://yiyol.com/img/og/nox-products.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="When the Apartment Control-Room NVR Is Overloaded — Moving Guard-Post and Resident Live Video to NOX Relay Server — YIYOL" />
+  <meta property="og:image:alt" content="Offloading an Apartment Control-Room NVR with NOX Relay Server — YIYOL" />
   <meta property="og:site_name" content="YIYOL" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="ko_KR" />
@@ -33,7 +34,7 @@
   <meta property="article:publisher" content="https://yiyol.com/" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="When the Apartment Control-Room NVR Is Overloaded — Moving Guard-Post and Resident Live Video to NOX Relay Server — YIYOL" />
+  <meta name="twitter:title" content="Offloading an Apartment Control-Room NVR with NOX Relay Server — YIYOL" />
   <meta name="twitter:description" content="Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR." />
   <meta name="twitter:image" content="https://yiyol.com/img/og/nox-products.jpg" />
 
@@ -49,7 +50,7 @@
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
-      "headline": "When the Apartment Control-Room NVR Is Overloaded — Moving Guard-Post and Resident Live Video to NOX Relay Server",
+      "headline": "Offloading an Apartment Control-Room NVR with NOX Relay Server",
       "description": "Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR.",
       "url": "https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html",
       "image": "https://yiyol.com/img/og/nox-products.jpg",
@@ -58,7 +59,7 @@
       "author": {
         "@type": "Organization",
         "name": "YIYOL",
-        "url": "https://yiyol.com"
+        "url": "https://yiyol.com/company/"
       },
       "publisher": {
         "@type": "Organization",
@@ -100,7 +101,7 @@
           "@type": "ListItem",
           "position": 1,
           "name": "YIYOL",
-          "item": "https://yiyol.com/"
+          "item": "https://yiyol.com/en/"
         },
         {
           "@type": "ListItem",
@@ -111,7 +112,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "When the Apartment Control-Room NVR Is Overloaded — Moving Guard-Post and Resident Live Video to NOX Relay Server",
+          "name": "Offloading an Apartment Control-Room NVR with NOX Relay Server",
           "item": "https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html"
         }
       ]
@@ -176,7 +177,7 @@
     />
   <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="/assets/css/site.css?v=3" />
-    <link rel="stylesheet" href="/assets/css/blog.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/blog.css?v=4" />
   <style>
     /* Relay post figures — same drawing language as the NOX Relay section of /products/.
        Drawn at the article width; below 640px each drawing scrolls inside its frame. */
@@ -257,17 +258,17 @@
   <!-- Header -->
   <nav class="site-nav" role="navigation" aria-label="Main navigation">
       <div class="site-nav-inner">
-        <a href="/" class="site-nav-brand">
+        <a href="/en/" class="site-nav-brand">
           <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
         </a>
         <div class="site-nav-right">
           <ul class="site-nav-links">
-            <li><a href="/company/"><span class="en-only">Company</span></a></li>
-            <li><a href="/products/"><span class="en-only">Products</span></a></li>
-            <li><a href="/services/"><span class="en-only">Services</span></a></li>
+            <li><a href="/en/company/"><span class="en-only">Company</span></a></li>
+            <li><a href="/en/products/"><span class="en-only">Products</span></a></li>
+            <li><a href="/en/services/"><span class="en-only">Services</span></a></li>
             <li><a href="/en/blog/" class="nav-active"><span class="en-only">Blog</span></a></li>
             <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="en-only">For home &amp; shop</span><span aria-hidden="true"> ↗</span></a></li>
-            <li><a href="/contact/" class="nav-cta"><span class="en-only">Contact</span></a></li>
+            <li><a href="/en/contact/" class="nav-cta"><span class="en-only">Contact</span></a></li>
           </ul>
           <div class="lang-switch">
             <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
@@ -287,11 +288,12 @@
   <section class="post-hero">
     <div class="post-hero-content">
       <nav class="post-breadcrumb">
-        <a href="/">YIYOL</a><span>›</span><a href="/en/blog/"><span class="en-only">Blog</span></a><span>›</span> <span class="en-only">Current post</span>
+        <a href="/en/">YIYOL</a><span>›</span><a href="/en/blog/"><span class="en-only">Blog</span></a><span>›</span> <span class="en-only">Current post</span>
       </nav>
-      <h1><span class="en-only">When the Apartment Control-Room NVR Is Overloaded — Moving Guard-Post and Resident Live Video to NOX Relay Server</span></h1>
+      <h1><span class="en-only">Offloading an Apartment Control-Room NVR with NOX Relay Server</span></h1>
       <div class="post-meta">
         <span class="post-meta-date">2026.12.02</span>
+        <span class="post-meta-author"><span class="en-only">By </span><a href="/en/company/">YIYOL</a></span>
         <div class="post-tags">
           <span class="post-tag"><span class="en-only">Apartment CCTV</span></span>
           <span class="post-tag"><span class="en-only">Load Offloading</span></span>
@@ -347,7 +349,7 @@
 <p class="relay-usecase-k relay-usecase-k--before"><span >Before — guard posts and the resident app pull video from the NVR/VMS</span></p>
 <div class="relay-usecase-scroll">
 <svg class="relay-usecase" viewBox="0 0 800 400" role="img" aria-labelledby="fig-before-title-en">
-<title id="fig-before-title-en">도입 전 — 관제센터의 NVR/VMS가 단지 카메라를 녹화하고 비디오 월·관제 PC에 영상을 보내는 동시에, 경비 초소와 입주민 앱도 NVR/VMS에서 라이브를 끌어가 송출 부하가 한 장비에 몰린다</title>
+<title id="fig-before-title-en" class="en-only">Before — the control-room NVR/VMS records the cameras and feeds the video wall and operator PCs, while guard posts and the resident app also pull live video from it, so all outbound load lands on one box</title>
 <g class="uc-zone"><rect x="16" y="16" width="168" height="368" rx="10" /><rect x="236" y="16" width="300" height="368" rx="10" /><rect x="604" y="16" width="180" height="172" rx="10" /><rect x="604" y="212" width="180" height="172" rx="10" /></g>
 <g class="uc-zone-k"><text  x="32" y="42">Cameras</text><text  x="252" y="42">Control room</text><text  x="620" y="42">Guard posts</text><text  x="620" y="238">Residents' phones</text></g>
 <g class="uc-card"><rect x="32" y="64" width="136" height="40" rx="6" /><rect x="32" y="116" width="136" height="40" rx="6" /><rect x="32" y="168" width="136" height="40" rx="6" /><rect x="32" y="220" width="136" height="40" rx="6" /></g>
@@ -424,7 +426,7 @@
 <p class="relay-usecase-k"><span >Live outbound on a busy day — who uses how much</span></p>
 <div class="relay-usecase-scroll">
 <svg class="relay-usecase relay-chart" viewBox="0 0 800 270" role="img" aria-labelledby="fig-load-title-en">
-<title id="fig-load-title-en">몰리는 날 라이브 송출량 비교 — 도입 전 NVR/VMS는 관제센터 96, 초소 80, 입주민 100으로 276 Mbps를 내보낸다. 도입 후 NVR/VMS는 관제센터 96 Mbps만, 릴레이 서버가 초소와 입주민 180 Mbps를 맡는다</title>
+<title id="fig-load-title-en" class="en-only">Live outbound on a busy day — before, the NVR/VMS sends 276 Mbps: control room 96, guard posts 80, residents 100. After, the NVR/VMS sends only the control room's 96 Mbps and the relay carries the posts' and residents' 180 Mbps</title>
 <rect class="ch-ops" x="200" y="20" width="12" height="12" rx="2" />
 <g class="uc-text"><text  x="218" y="26">Control room 96</text></g>
 <rect class="ch-post" x="350" y="20" width="12" height="12" rx="2" />
@@ -471,7 +473,7 @@
 <p class="relay-usecase-k"><span >NVR/VMS live outbound through a busy day</span></p>
 <div class="relay-usecase-scroll">
 <svg class="relay-usecase relay-chart" viewBox="0 0 800 284" role="img" aria-labelledby="fig-day-title-en">
-<title id="fig-day-title-en">하루 동안 NVR/VMS 라이브 송출의 개념 예시 — 도입 전에는 입주민 접속에 따라 저녁 8시 276 Mbps까지 오르지만, 도입 후에는 관제센터 몫 96 Mbps로 하루 내내 일정하고 나머지는 릴레이 서버로 옮겨 간다</title>
+<title id="fig-day-title-en" class="en-only">Illustrative NVR/VMS live outbound through a day — before, it rises with resident logins to 276 Mbps at 8 p.m.; after, it stays at the control room's 96 Mbps all day and the rest moves to the relay</title>
 <line class="ch-grid" x1="72" y1="250.0" x2="760" y2="250.0" />
 <text class="uc-mono" x="64" y="250.0" text-anchor="end">0</text>
 <line class="ch-grid" x1="72" y1="180.0" x2="760" y2="180.0" />
@@ -533,7 +535,7 @@
 <p class="relay-usecase-k"><span >When 30 residents watch the playground camera at once</span></p>
 <div class="relay-usecase-scroll">
 <svg class="relay-usecase relay-chart" viewBox="0 0 800 314" role="img" aria-labelledby="fig-fan-title-en">
-<title id="fig-fan-title-en">놀이터 카메라 한 대를 30명이 동시에 볼 때 — A: NVR/VMS에서 끌어가면 NVR 송출 접속이 30개 늘고, B: 카메라에 직접 붙으면 카메라 접속이 30개 늘어 동시 접속 한도에 닿으며, C: NOX 릴레이 서버를 쓰면 카메라에는 접속 하나만 더해지고 30명은 릴레이 서버가 받는다</title>
+<title id="fig-fan-title-en" class="en-only">When 30 people watch one playground camera — A: pulling from the NVR/VMS adds 30 NVR connections; B: connecting to the camera adds 30 camera connections and hits its limit; C: with NOX Relay Server the camera gets one added connection and the relay serves all 30</title>
 <rect class="ch-panel" x="16" y="12" width="248" height="290" rx="10" />
 <text class="uc-mono" x="32" y="38">A</text>
 <g class="uc-zone-k"><text  x="48" y="38">Pull from the NVR/VMS</text></g>
@@ -593,7 +595,7 @@
 <p class="relay-usecase-k"><span >After — NOX Relay Server takes over live video for posts and residents</span></p>
 <div class="relay-usecase-scroll">
 <svg class="relay-usecase" viewBox="0 0 800 400" role="img" aria-labelledby="fig-ba-after-title-en">
-<title id="fig-ba-after-title-en">도입 후 — NVR/VMS와 NOX 릴레이 서버가 각각 카메라에 직접 접속한다. NVR/VMS는 비디오 월과 관제 PC만, 릴레이 서버는 단지 내부망으로 경비 초소를, 인터넷으로 입주민 휴대폰의 NOX 모바일을 맡는다</title>
+<title id="fig-ba-after-title-en" class="en-only">After — the NVR/VMS and NOX Relay Server each connect to the cameras directly. The NVR/VMS serves only the video wall and operator PCs; the relay serves guard posts over the complex LAN and residents' NOX Mobile over the internet</title>
 <g class="uc-zone"><rect x="16" y="16" width="168" height="368" rx="10" /><rect x="236" y="16" width="300" height="368" rx="10" /><rect x="604" y="16" width="180" height="172" rx="10" /><rect x="604" y="212" width="180" height="172" rx="10" /></g>
 <g class="uc-zone-k"><text  x="32" y="42">Cameras</text><text  x="252" y="42">Control room</text><text  x="620" y="42">Guard posts</text><text  x="620" y="238">Residents' phones</text></g>
 <g class="uc-card"><rect x="32" y="64" width="136" height="40" rx="6" /><rect x="32" y="116" width="136" height="40" rx="6" /><rect x="32" y="168" width="136" height="40" rx="6" /><rect x="32" y="220" width="136" height="40" rx="6" /></g>
@@ -668,7 +670,7 @@
 <p class="relay-usecase-k"><span >How far a problem spreads</span></p>
 <div class="relay-usecase-scroll">
 <svg class="relay-usecase relay-chart" viewBox="0 0 800 322" role="img" aria-labelledby="fig-scope-title-en">
-<title id="fig-scope-title-en">문제가 생겼을 때 멈추는 범위 — 입주민 접속이 몰리면 도입 전에는 네 가지가 모두 영향을 받지만 도입 후에는 모두 정상이다. NVR/VMS를 점검·재시작하면 도입 전에는 모두 멈추지만 도입 후에는 초소와 입주민 라이브가 이어진다. 릴레이 서버가 멈추면 초소와 입주민 라이브만 멈추고 녹화와 관제는 정상이다</title>
+<title id="fig-scope-title-en" class="en-only">How far a problem spreads — in a resident surge, all four are affected before but normal after; during NVR/VMS maintenance everything stops before, while guard-post and resident live video continue after; if the relay stops, only guard-post and resident live video stop and recording and monitoring stay normal</title>
 <g class="uc-zone-k"><text  x="330" y="34" text-anchor="middle">Recording</text></g>
 <g class="uc-zone-k"><text  x="448" y="34" text-anchor="middle">Control room</text></g>
 <g class="uc-zone-k"><text  x="566" y="34" text-anchor="middle">Guard posts</text></g>
@@ -775,7 +777,7 @@
       <h3>How do I limit which cameras residents can see?</h3>
       <p>With group viewing rights. Put only shared-area cameras such as the playground and parking in the residents group; disabling an account or removing it from the group ends its live viewing at once. Camera addresses and credentials are never shown to viewers, and viewing start and end are kept in the audit log.</p>
 
-      <p>Tell us your complex's camera count, existing NVR/VMS setup, number of guard posts and expected concurrent residents, and we will work out the outbound load the same way and reply with hardware sizing and a quote. Send a <strong><a href="/contact/">NOX Relay Server consultation request</a></strong>. Specifications are on the <a href="/products/#relay">NOX Relay Server product page</a>.</p>
+      <p>Tell us your complex's camera count, existing NVR/VMS setup, number of guard posts and expected concurrent residents, and we will work out the outbound load the same way and reply with hardware sizing and a quote. Send a <strong><a href="/en/contact/">NOX Relay Server consultation request</a></strong>. Specifications are on the <a href="/en/products/#relay">NOX Relay Server product page</a>.</p>
 
       <hr />
 
@@ -802,12 +804,12 @@
             <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
           </div>
           <nav class="yl-foot-links" aria-label="Footer navigation">
-            <a href="/company/"><span class="en-only">Company</span></a>
-            <a href="/products/"><span class="en-only">Products</span></a>
-            <a href="/services/"><span class="en-only">Services</span></a>
+            <a href="/en/company/"><span class="en-only">Company</span></a>
+            <a href="/en/products/"><span class="en-only">Products</span></a>
+            <a href="/en/services/"><span class="en-only">Services</span></a>
             <a href="/api/"><span class="en-only">API Docs</span></a>
             <a href="/en/blog/"><span class="en-only">Blog</span></a>
-            <a href="/contact/"><span class="en-only">Contact</span></a>
+            <a href="/en/contact/"><span class="en-only">Contact</span></a>
           </nav>
         </div>
         <div class="yl-foot-meta">
@@ -823,6 +825,6 @@
       </div>
     </footer>
 
-  <script src="/assets/js/i18n.js?v=5"></script>
+  <script src="/assets/js/i18n.js?v=6"></script>
 </body>
 </html>

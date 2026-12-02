@@ -5,7 +5,7 @@
     "keywords": ["NVR", "VMS", "video security", "AI automation", "Agentic AI", "NOX NVR"]
   },
   "apartment-cctv-relay-server-nvr-load": {
-    "title": "When the Apartment Control-Room NVR Is Overloaded — Moving Guard-Post and Resident Live Video to NOX Relay Server",
+    "title": "Offloading an Apartment Control-Room NVR with NOX Relay Server",
     "description": "Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR.",
     "keywords": ["apartment CCTV", "NVR load", "VMS offloading", "media relay server", "guard post CCTV", "resident CCTV app", "NOX Relay Server"],
     "faq": [

@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang-fixed="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CKJ4GX2KHS');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex" data-src-only /><!-- 원본(src/): 직접 색인하지 않는다. make i18n 이 지운다 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략 - YIYOL Blog</title>
+
+  <meta name="description" content="NVR, VMS 등 영상정보처리기기에 적용되는 국정원 보안요구사항 V3.0의 핵심 내용과 보안기능확인서 인증 절차, 필수 기술 요소를 실무 관점에서 체계적으로 정리한 가이드입니다." />
+  <meta name="keywords" content="NVR 보안요구사항,VMS 보안인증,영상정보처리기기 보안적합성 검증,국정원 보안요구사항 V3.0,보안기능확인서,KCMVP,NVR 공공기관 납품,VMS 인증,IP카메라 보안,CCTV 보안인증" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://yiyol.com/blog/nis-security-requirements-v3-guide.html" />
+  <meta property="og:title" content="NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략 — YIYOL" />
+  <meta property="og:description" content="NVR, VMS 등 영상정보처리기기에 적용되는 국정원 보안요구사항 V3.0의 핵심 내용과 보안기능확인서 인증 절차, 필수 기술 요소를 실무 관점에서 체계적으로 정리한 가이드입니다." />
+  <meta property="og:image" content="https://yiyol.com/img/nox-ui-001.jpeg" />
+  <meta property="og:image:width" content="3456" />
+  <meta property="og:image:height" content="1916" />
+  <meta property="og:image:alt" content="NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략 — YIYOL" />
+  <meta property="og:site_name" content="YIYOL" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="article:published_time" content="2026-04-01" />
+  <meta property="article:modified_time" content="2026-11-26" />
+  <meta property="article:publisher" content="https://yiyol.com/" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략 — YIYOL" />
+  <meta name="twitter:description" content="NVR, VMS 등 영상정보처리기기에 적용되는 국정원 보안요구사항 V3.0의 핵심 내용과 보안기능확인서 인증 절차, 필수 기술 요소를 실무 관점에서 체계적으로 정리한 가이드입니다." />
+  <meta name="twitter:image" content="https://yiyol.com/img/nox-ui-001.jpeg" />
+
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/nis-security-requirements-v3-guide.html" />
+  <link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/nis-security-requirements-v3-guide.html" />
+  <link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/nis-security-requirements-v3-guide.html" />
+  <!-- hreflang:end -->
+  <link rel="canonical" href="https://yiyol.com/blog/nis-security-requirements-v3-guide.html" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략",
+    "description": "NVR, VMS 등 영상정보처리기기에 적용되는 국정원 보안요구사항 V3.0의 핵심 내용과 보안기능확인서 인증 절차, 필수 기술 요소를 실무 관점에서 체계적으로 정리한 가이드입니다.",
+    "url": "https://yiyol.com/blog/nis-security-requirements-v3-guide.html",
+    "image": "https://yiyol.com/img/nox-ui-001.jpeg",
+    "datePublished": "2026-04-01",
+    "dateModified": "2026-11-26",
+    "author": {
+      "@type": "Organization",
+      "name": "YIYOL",
+      "url": "https://yiyol.com/company/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "YIYOL",
+      "url": "https://yiyol.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://yiyol.com/assets/yiyol-logo.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "keywords": [
+      "국정원 보안요구사항 V3.0",
+      "보안기능확인서",
+      "NVR 보안인증",
+      "VMS 보안인증",
+      "영상정보처리기기",
+      "보안적합성 검증",
+      "CC인증",
+      "공공조달 NVR"
+    ],
+    "inLanguage": "ko",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://yiyol.com/blog/nis-security-requirements-v3-guide.html"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "YIYOL",
+        "item": "https://yiyol.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "블로그",
+        "item": "https://yiyol.com/blog/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략",
+        "item": "https://yiyol.com/blog/nis-security-requirements-v3-guide.html"
+      }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "NVR·VMS도 CC인증을 받아야 하나?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "아니다. NVR·VMS는 CC인증 대상이 아니라 보안기능확인서 대상 제품이다. CC인증 대상인 침입차단시스템 등 21종과 달리 절차가 간소하고, 시험 기간도 약 30일로 짧다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "NVR 보안기능확인서 비용은 얼마인가?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "NVR·VMS(저장·관리 제품) 기준 시험 비용은 1,630만 원이며, 중소기업은 20% 할인을 받을 수 있다. IP카메라는 1,490만 원이다. 인증 뒤 제품이 바뀌면 동일성 확인(311만 원, 3일 소요) 또는 재시험이 필요하다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "보안기능확인서 유효기간은 몇 년인가?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "보안요구사항 V3.0을 적용하면 5년, 기본 보안요구사항(V2.0)을 적용하면 2년이다. 유효기간을 생각하면 처음부터 V3.0 기준으로 준비하는 것이 유리하다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "공공기관 납품용 NVR에 AES 암호화를 써도 되나?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "국내 공공기관 납품용 NVR·VMS에는 ARIA 또는 SEED를 사용해야 한다. DES와 AES는 KCMVP 검증 대상 알고리즘이 아니기 때문이다. 암호화를 구현할 때 KCMVP 검증필 암호모듈을 활용하면 인증 심사에서 유리하다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "NVR 보안기능확인서를 받기까지 얼마나 걸리나?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "공인시험기관의 보안기능 시험에 약 30일이 걸린다. 제품 상태에 따라 그 전에 3~6개월의 기술 보완이 필요할 수 있고, 인증 수요가 늘면서 시험기관 대기 시간도 길어지고 있다."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Fonts & CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/blog.css?v=4" />
+
+  </head>
+<body class="yl">
+  <!-- Header -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="/" class="site-nav-brand">
+          <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
+        </a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a></li>
+            <li><a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a></li>
+            <li><a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a></li>
+            <li><a href="/blog/" class="nav-active"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a></li>
+            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="ko-only">개인·매장용</span><span class="en-only">For home &amp; shop</span><span aria-hidden="true"> ↗</span></a></li>
+            <li><a href="/contact/" class="nav-cta"><span class="ko-only">문의</span><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">한국어</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+  <!-- Hero -->
+  <section class="post-hero">
+    <div class="post-hero-content">
+      <nav class="post-breadcrumb">
+        <a href="/">YIYOL</a><span>›</span><a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a><span>›</span> <span class="ko-only">현재 글</span><span class="en-only">Current post</span>
+      </nav>
+      <h1><span class="ko-only">NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드: 영상보안 제품의 보안적합성 검증 전략</span><span class="en-only">NVR/VMS Guide to NIS Security Requirements V3.0 Certification: A Security Conformity Verification Strategy for Video Security Products</span></h1>
+      <div class="post-meta">
+        <span class="post-meta-date"> 2026.04.01</span>
+        <span class="post-meta-author"><span class="ko-only">글 </span><span class="en-only">By </span><a href="/company/">YIYOL</a></span>
+        <div class="post-tags">
+          <span class="post-tag"><span class="ko-only">국정원 보안요구사항</span><span class="en-only">NIS Security Requirements</span></span>
+          <span class="post-tag"><span class="ko-only">보안요구사항 V3.0</span><span class="en-only">Security Requirements V3.0</span></span>
+          <span class="post-tag"><span class="ko-only">NVR 보안인증</span><span class="en-only">NVR Security Certification</span></span>
+          <span class="post-tag"><span class="ko-only">VMS 보안인증</span><span class="en-only">VMS Security Certification</span></span>
+          <span class="post-tag"><span class="ko-only">영상정보처리기기</span><span class="en-only">Video Information Processing Devices</span></span>
+          <span class="post-tag"><span class="ko-only">보안기능확인서</span><span class="en-only">Security Function Confirmation</span></span>
+          <span class="post-tag">KCMVP</span>
+          <span class="post-tag"><span class="ko-only">보안적합성 검증</span><span class="en-only">Security Conformity Verification</span></span>
+          <span class="post-tag"><span class="ko-only">영상보안</span><span class="en-only">Video Security</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="post-container">
+    <article class="post-article">
+      <div class="ko-only">
+
+      <aside class="post-summary" aria-label="핵심 요약">
+        <p class="post-summary-label">핵심 요약</p>
+        <ul>
+          <li>2024년 4월부터 공공기관에 NVR·VMS를 납품하려면 국정원 보안적합성 검증을 통과해야 한다.</li>
+          <li>NVR·VMS는 CC인증이 아니라 보안기능확인서 대상이며, 보안기능 시험은 약 30일, 시험 비용은 1,630만 원(중소기업 20% 할인 가능) 수준이다.</li>
+          <li>V3.0 기준으로 받은 보안기능확인서는 유효기간이 5년으로, V2.0 기준(2년)보다 길다.</li>
+          <li>식별 및 인증, 접근통제, 암호화, 감사기록, 보안관리, 자체보호, 영상정보 보호의 7개 영역을 요구 수준에 맞게 구현해야 한다.</li>
+        </ul>
+      </aside>
+
+      <p>2024년 4월부터 NVR(네트워크 비디오 레코더)과 VMS(영상관리시스템)를 공공기관에 납품하려면 국정원 보안적합성 검증을 반드시 통과해야 한다. <a href="https://zdnet.co.kr/view/?no=20240328101353" target="_blank" rel="noopener">중국산 CCTV의 해킹과 백도어 위협</a>이 사회적 이슈로 부각되면서, 영상정보처리기기가 국정원 보안요구사항 V3.0의 신규 제품군으로 추가된 것이다.</p>
+
+      <p>2026년 국내 보안시장이 <a href="https://m.boannews.com/html/detail.html?idx=140969" target="_blank" rel="noopener">10조 6,082억 원 규모로 성장할 것으로 전망</a>되는 가운데, 영상보안 분야는 가장 빠르게 인증 수요가 증가하는 영역이다. 이 글에서는 NVR/VMS 제조사가 보안요구사항 V3.0 인증을 준비하기 위해 알아야 할 모든 것을 다룬다. 인증 체계의 구조, NVR/VMS에 적용되는 보안기능 요구사항, 보안기능확인서 발급 절차와 비용, 그리고 실무 체크리스트까지 정리한다.</p>
+
+      <h2>NVR/VMS에 보안적합성 검증이 의무화된 배경</h2>
+
+      <h3>영상보안 위협의 현실</h3>
+
+      <p>공공기관의 CCTV 인프라는 국가 안보와 직결된다. 정부청사, 군사시설, 교통 인프라에 설치된 영상장비가 해킹당하면, 실시간 영상 유출은 물론 녹화 데이터 탈취, 시스템 무력화까지 이어질 수 있다. 실제로 중국산 IP카메라와 NVR에서 백도어가 발견된 사례가 잇따르면서, 영상정보처리기기의 보안성 검증이 시급한 과제로 떠올랐다.</p>
+
+      <h3>V3.0에서 영상정보처리기기가 추가된 이유</h3>
+
+      <p>국정원 보안요구사항 V2.0에는 영상보안 제품에 대한 규정이 없었다. V3.0에서 IP카메라, NVR, VMS가 신규 제품군으로 추가되면서, 2024년 4월부터 이들 제품에 대한 보안적합성 검증이 본격 시행되었다. 이는 단순한 제도 확대가 아니라, 공공기관 영상 인프라를 체계적으로 보호하겠다는 국가 차원의 의지 표명이다.</p>
+
+      <h3>NVR/VMS 제조사에 미치는 영향</h3>
+
+      <p>공공기관 납품을 목표로 하는 NVR/VMS 제조사라면 선택의 여지가 없다. 보안기능확인서를 취득하지 못하면 공공시장 진입 자체가 불가능하다. <a href="https://m.boannews.com/html/detail.html?idx=129447" target="_blank" rel="noopener">보안뉴스 조사</a>에 따르면 71.4%의 업체가 보안기능확인서 신청을 계획하고 있어, 인증 경쟁이 치열해지고 있다.</p>
+
+      <h2>국정원 보안요구사항 V3.0의 구조와 NVR/VMS의 위치</h2>
+
+      <h3>보안요구사항 V3.0 개요</h3>
+
+      <p>국가용 보안요구사항은 국정원이 국가 및 공공기관에 도입되는 보안 제품의 안전성을 검증하기 위해 수립한 기준 문서다. <a href="https://www.nis.go.kr/AF/1_7_2_1.do" target="_blank" rel="noopener">국가정보원법 제4조</a>, 전자정부법 제56조, 사이버안보 업무규정 제9조에 근거한 법적 구속력을 가진다. 국가정보원이 총괄하고, <a href="https://www.ncsc.go.kr/" target="_blank" rel="noopener">국가사이버안보센터(NCSC)</a>와 국가보안기술연구소(NSR)가 실무를 담당한다.</p>
+
+      <p>V3.0은 크게 <strong>공통보안요구사항</strong>과 <strong>제품별 보안요구사항</strong> 두 축으로 구성된다. 모든 제품은 공통보안요구사항을 충족해야 하고, 여기에 자사 제품군의 제품별 보안요구사항이 추가된다.</p>
+
+      <h3>NVR/VMS는 어디에 해당하는가</h3>
+
+      <p><a href="https://www.nis.go.kr/AF/1_7_2_4/list.do" target="_blank" rel="noopener">NIS 보안요구사항 목록</a>에서 V3.0은 34종의 제품군을 정의하는데, NVR과 VMS는 <strong>영상정보처리기기</strong> 제품군에 속한다.</p>
+
+      <table>
+        <thead>
+          <tr><th>제품군</th><th>포함 제품</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>침입차단/방지</strong></td><td>침입차단시스템(FW), 웹방화벽(WAF), DDoS 대응장비, IPS, 무선IPS</td></tr>
+          <tr><td><strong>구간보안</strong></td><td>VPN, 망간자료전송, 무선랜 인증, NAC</td></tr>
+          <tr><td><strong>엔드포인트</strong></td><td>안티바이러스, MDM, 랜섬웨어 대응, OS 접근통제</td></tr>
+          <tr><td><strong>네트워크 장비</strong></td><td>L3 이상 스위치, 라우터, SDN 장비</td></tr>
+          <tr><td><strong>영상정보처리기기</strong></td><td><strong>IP카메라, NVR, VMS</strong></td></tr>
+          <tr><td><strong>신규 제품군</strong></td><td>양자암호통신장비</td></tr>
+        </tbody>
+      </table>
+
+      <p>NVR/VMS는 CC인증 대상이 아닌 <strong>보안기능확인서</strong> 대상 제품이다. 이 점이 인증 전략 수립의 출발점이 된다. CC인증 대상인 침입차단시스템 등 21종과 달리, NVR/VMS는 상대적으로 간소한 보안기능확인서 절차를 통해 인증을 받게 된다.</p>
+
+      <h2>NVR/VMS에 적용되는 7대 보안기능 요구사항</h2>
+
+      <p>V3.0의 보안기능 요구사항(SFR)은 7개 영역으로 나뉜다. 각 항목에는 "필수", "조건부 필수", "선택"의 준수 수준이 지정되어 있다. NVR/VMS 제조사가 각 영역에서 구체적으로 무엇을 구현해야 하는지 살펴보자.</p>
+
+      <h3>1. 식별 및 인증 (Identification &amp; Authentication)</h3>
+
+      <p>NVR/VMS에 접근하는 관리자와 운용자를 정확히 식별하고, 정당한 사용자만 시스템에 접근하도록 해야 한다.</p>
+
+      <ul>
+        <li><strong>계정/패스워드 기반 인증 필수</strong>: NVR/VMS 관리 콘솔, 웹 인터페이스, 모바일 클라이언트 모두 적용</li>
+        <li><strong>초기 패스워드 변경 강제</strong>: 출고 시 기본 패스워드(admin/admin 등)를 그대로 사용하지 못하도록 최초 로그인 시 변경 강제</li>
+        <li><strong>인증 실패 대응</strong>: 연속 5회 이하 실패 시 계정 잠금, 5분 이상 잠금 유지</li>
+        <li><strong>패스워드 복잡도</strong>: 키보드에서 좌우로 연속한 문자/숫자 4개 이상 입력 금지, 최소 길이 및 특수문자 포함 등</li>
+        <li><strong>다중인증(MFA) 지원</strong>: FIDO, OTP, 인증서 기반 인증 — 조건부 필수</li>
+      </ul>
+
+      <p>NVR/VMS는 다수의 원격 사용자가 동시 접속하는 환경이므로, 세션 관리와 동시 접속 제한도 고려해야 한다.</p>
+
+      <h3>2. 접근통제 (Access Control)</h3>
+
+      <p>NVR/VMS는 녹화 영상이라는 민감 데이터를 다루므로, 역할별 접근통제가 특히 중요하다.</p>
+
+      <ul>
+        <li><strong>역할 기반 접근통제(RBAC) 필수</strong>: 관리자, 운용자, 감사자 등 역할 분리
+          <ul>
+            <li><strong>관리자</strong>: 시스템 설정, 사용자 관리, 보안정책 변경</li>
+            <li><strong>운용자</strong>: 실시간 모니터링, 녹화 영상 검색/재생 (설정 변경 불가)</li>
+            <li><strong>감사자</strong>: 감사 로그 열람 (영상 데이터 접근 제한 가능)</li>
+          </ul>
+        </li>
+        <li><strong>카메라/채널별 접근통제</strong>: 특정 사용자에게 특정 카메라 그룹만 열람 권한 부여</li>
+        <li><strong>외부 디렉토리 서비스 연동</strong>: Active Directory, LDAP 등과의 통합 (V3.0 R1부터 허용)</li>
+      </ul>
+
+      <p>공공기관의 경우 건물별, 부서별로 영상 접근 권한을 세분화해야 하는 요구가 빈번하므로, 유연한 RBAC 구조가 필수다.</p>
+
+      <h3>3. 암호화 및 데이터 보호</h3>
+
+      <p>NVR/VMS에서 가장 기술적으로 까다로운 영역이다. 영상 데이터의 전송과 저장 모두 암호화로 보호해야 한다.</p>
+
+      <ul>
+        <li><strong>전송 데이터 암호화</strong>: NVR/VMS와 IP카메라 간, NVR/VMS와 클라이언트 간 통신을 HTTPS, TLS 1.2 이상으로 암호화</li>
+        <li><strong>저장 데이터 보호</strong>: 녹화 영상의 무결성 검증 기능 — 영상이 변조되지 않았음을 증명할 수 있어야 한다</li>
+        <li><strong>로그 전송 암호화</strong>: syslog over TLS(RFC 5424), syslog over DTLS(RFC 6012) 지원 필수</li>
+        <li><strong>검증 대상 알고리즘</strong>: ARIA, SEED(블록암호), SHA-2(해시), HMAC(메시지 인증), CTR_DRBG(난수 발생), ECDSA(전자서명), ECDH(키 설정)</li>
+      </ul>
+
+      <p><strong>중요</strong>: DES, AES는 KCMVP 검증 대상이 아니다. 국제적으로 널리 쓰이는 AES라도, 국내 공공기관 납품용 NVR/VMS에는 ARIA 또는 SEED를 사용해야 한다. 현재 NVR/VMS는 KCMVP 검증필 암호모듈 탑재가 직접적으로 요구되는 3종(VPN, 보안USB, 자료유출방지)에는 해당하지 않지만, 암호화 구현 시 <a href="https://seed.kisa.or.kr/kisa/kcmvp/EgovSummary.do" target="_blank" rel="noopener">KCMVP</a> 검증필 암호모듈을 활용하면 인증 심사에서 유리하다.</p>
+
+      <h3>4. 감사기록 (Audit)</h3>
+
+      <p>누가 언제 어떤 영상에 접근했는지, 시스템 설정을 누가 변경했는지 추적할 수 있어야 한다.</p>
+
+      <ul>
+        <li><strong>필수 감사 이벤트</strong>: 사용자 로그인/로그아웃, 영상 재생/다운로드, 보안정책 변경, 카메라 연결/해제, 녹화 설정 변경 등</li>
+        <li><strong>감사기록 보호</strong>: 감사 로그의 위변조 방지 — 관리자라도 로그를 삭제하거나 수정할 수 없어야 한다</li>
+        <li><strong>외부 로그 서버 연동</strong>: syslog over TLS를 통한 중앙 로그 서버 전송</li>
+        <li><strong>저장 공간 관리</strong>: 감사기록이 소진되지 않도록 외부 백업 또는 별도 저장장치 확보</li>
+      </ul>
+
+      <p>NVR/VMS는 대용량 영상과 함께 감사 로그도 장기간 보관해야 하므로, 저장 공간 설계 시 감사기록 용량도 반드시 산정해야 한다.</p>
+
+      <h3>5. 보안관리 (Security Management)</h3>
+
+      <p>보안정책을 설정하고 관리하는 기능이다. NVR/VMS의 관리 인터페이스 자체가 보안적으로 안전해야 한다.</p>
+
+      <ul>
+        <li><strong>보안정책 설정/변경 기능</strong>: 패스워드 정책, 접근통제 정책, 암호화 정책 등을 관리자가 GUI로 설정</li>
+        <li><strong>관리 인터페이스 보안</strong>: 웹 관리 콘솔 접속 시 HTTPS 강제, 관리 포트 변경 가능</li>
+        <li><strong>펌웨어/소프트웨어 업데이트 보안</strong>: 업데이트 파일의 무결성 검증(서명 확인) 후 적용</li>
+      </ul>
+
+      <h3>6. 자체보호 (Self-Protection)</h3>
+
+      <p>NVR/VMS의 보안 기능(TSF) 자체가 공격으로부터 보호되어야 한다.</p>
+
+      <ul>
+        <li><strong>영역 분리(Domain Separation)</strong>: 보안 기능과 일반 기능(영상 처리 등)의 분리</li>
+        <li><strong>우회 불가(Non-bypassability)</strong>: 보안 기능을 우회하여 영상에 직접 접근할 수 없도록 설계</li>
+        <li><strong>안전한 부팅(Secure Boot)</strong>: NVR 하드웨어의 경우, 펌웨어 무결성을 부팅 시 검증</li>
+        <li><strong>TSF 무결성 검증</strong>: 보안 기능 모듈의 변조 여부를 주기적으로 확인</li>
+      </ul>
+
+      <p>NVR은 하드웨어 장비이므로 물리적 보안(하드디스크 직접 탈취 대응)도 고려해야 하며, VMS는 소프트웨어이므로 설치 환경의 OS 보안과 연계한 자체보호 설계가 중요하다.</p>
+
+      <h3>7. 영상정보 보호 (V3.0 신규 — NVR/VMS 핵심 요구사항)</h3>
+
+      <p>V3.0에서 영상정보처리기기 전용으로 추가된 요구사항이다. NVR/VMS 인증의 핵심 차별점이다.</p>
+
+      <ul>
+        <li><strong>영상 데이터 무결성</strong>: 녹화된 영상이 위변조되지 않았음을 검증하는 메커니즘 (해시, 워터마크 등)</li>
+        <li><strong>영상 반출 통제</strong>: 영상 다운로드/내보내기 시 권한 확인 및 이력 기록</li>
+        <li><strong>프라이버시 보호</strong>: 영상 내 개인정보(얼굴 등) 마스킹 기능 지원 — 개인정보보호법 연계</li>
+        <li><strong>영상 삭제 보호</strong>: 보존 기간 내 영상의 무단 삭제 방지</li>
+      </ul>
+
+      <h2>NVR/VMS의 인증 경로: 보안기능확인서</h2>
+
+      <p>NVR/VMS는 CC인증 대상이 아닌 <strong>보안기능확인서</strong> 대상 제품이다. CC인증보다 절차가 간소하고 기간이 짧아 실무적으로 더 접근하기 쉽다.</p>
+
+      <h3>보안기능확인서 발급 5단계</h3>
+
+      <ol>
+        <li><strong>문서 제출</strong>: 제조사가 5가지 문서를 준비하여 제출한다.
+          <ul>
+            <li>제품설명서 — NVR/VMS의 하드웨어/소프트웨어 구성, 지원 카메라 프로토콜 등</li>
+            <li>보안기능 구현명세서 — 7대 보안기능이 어떻게 구현되었는지 상세 기술</li>
+            <li>보안기능 운용설명서 — 관리자/운용자가 보안기능을 설정하고 사용하는 방법</li>
+            <li>시험결과서 — 자체 시험을 통해 보안기능이 정상 동작함을 입증</li>
+            <li>취약점 개선 내역서 — 알려진 취약점에 대한 대응 내역</li>
+          </ul>
+        </li>
+        <li><strong>보안기능 시험</strong>: <a href="https://www.kosyas.com/html/security/security01.php" target="_blank" rel="noopener">한국시스템보증(KOSYAS)</a> 등 공인시험기관이 보안기능 시험을 수행한다. 소요 기간은 약 30일이다.</li>
+        <li><strong>결과 확인</strong>: 국가보안기술연구소(NSR)가 시험결과를 검토한다.</li>
+        <li><strong>확인서 발급</strong>: 국가정보원 검토 후 보안기능확인서를 발급한다.</li>
+        <li><strong>사후관리</strong>: 제품 변경 시 동일성 확인(311만 원, 3일 소요) 또는 재시험이 필요하다.</li>
+      </ol>
+
+      <h3>NVR/VMS 보안기능확인서 비용과 유효기간</h3>
+
+      <p><a href="https://m.boannews.com/html/detail.html?idx=129447" target="_blank" rel="noopener">보안뉴스 보도</a>에 따르면 시험 비용은 제품 유형에 따라 다르다.</p>
+
+      <table>
+        <thead>
+          <tr><th>구분</th><th>비용</th><th>비고</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>IP카메라</td><td>1,490만 원</td><td>중소기업 20% 할인 적용 가능</td></tr>
+          <tr><td>NVR/VMS (저장 · 관리 제품)</td><td>1,630만 원</td><td>중소기업 20% 할인 적용 가능</td></tr>
+          <tr><td>동일성 확인</td><td>311만 원</td><td>3일 소요, 제품 변경 시</td></tr>
+        </tbody>
+      </table>
+
+      <p>유효기간은 보안요구사항 V3.0 적용 시 <strong>5년</strong>, 기본 보안요구사항(V2.0) 적용 시 2년이다. V3.0 기준으로 인증받는 것이 유효기간 측면에서 절대적으로 유리하다.</p>
+
+      <h3>CC인증과 보안기능확인서 비교 — NVR/VMS는 어디에 해당하는가</h3>
+
+      <table>
+        <thead>
+          <tr><th>구분</th><th>CC인증</th><th>보안기능확인서</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>대상</strong></td><td>침입차단시스템 등 21종 정보보호제품</td><td>네트워크 장비, <strong>NVR/VMS</strong>, IP카메라 등</td></tr>
+          <tr><td><strong>국제 인정</strong></td><td>CCRA 회원국 상호인정</td><td>국내 한정</td></tr>
+          <tr><td><strong>평가 기간</strong></td><td>수개월~1년 이상</td><td>약 30일 (시험 기간)</td></tr>
+          <tr><td><strong>유효기간</strong></td><td>신규 5년, 기존 3년</td><td>V3.0 적용 시 5년, V2.0 적용 시 2년</td></tr>
+          <tr><td><strong>비용</strong></td><td>상대적으로 높음</td><td>NVR/VMS 기준 1,630만 원</td></tr>
+          <tr><td><strong>NVR/VMS 해당</strong></td><td>✕</td><td><strong>✓</strong></td></tr>
+        </tbody>
+      </table>
+
+      <p>NVR/VMS 제조사는 보안기능확인서 경로로 인증을 추진해야 한다. <a href="https://www.kisia.or.kr/industry_support/security_compatibility_check_info/" target="_blank" rel="noopener">KISIA 보안적합성 검증 안내 페이지</a>에서 제품군별 인증 유형을 확인할 수 있다.</p>
+
+      <h2>NVR/VMS 인증을 위한 필수 기술 구현 사항</h2>
+
+      <p>보안요구사항 V3.0 인증을 통과하려면 단순히 기능을 갖추는 것이 아니라, 요구사항에서 정의한 수준으로 구현해야 한다. NVR/VMS 제품 개발 시 중점적으로 구현해야 할 기술 요소를 정리한다.</p>
+
+      <h3>1. 영상 전송 구간 암호화</h3>
+
+      <ul>
+        <li>IP카메라 → NVR 구간: RTSP over TLS 또는 SRTP 적용</li>
+        <li>NVR/VMS → 클라이언트 구간: HTTPS(TLS 1.2 이상) 필수</li>
+        <li>NVR → VMS 연동 구간: 암호화된 API 통신</li>
+        <li>국내 검증 대상 알고리즘(ARIA, SEED) 기반 구현 필수</li>
+      </ul>
+
+      <h3>2. 녹화 영상 무결성 보장</h3>
+
+      <ul>
+        <li>녹화 파일에 대한 해시값(SHA-256) 생성 및 검증 기능</li>
+        <li>영상 내보내기 시 워터마크 또는 전자서명 삽입</li>
+        <li>녹화 데이터의 무단 삭제 방지 메커니즘</li>
+      </ul>
+
+      <h3>3. 사용자 인증 및 접근통제 체계</h3>
+
+      <ul>
+        <li>RBAC 기반 카메라/채널 단위 접근통제</li>
+        <li>초기 패스워드 변경 강제 — 출고 상태 기본 계정 사용 차단</li>
+        <li>연속 인증 실패 시 자동 잠금 (5회/5분)</li>
+        <li>ONVIF 프로토콜 인증 보안 강화</li>
+      </ul>
+
+      <h3>4. 감사 로깅 및 중앙 관리</h3>
+
+      <ul>
+        <li>영상 재생/다운로드/삭제 이력 전수 기록</li>
+        <li>syslog over TLS를 통한 외부 SIEM 연동</li>
+        <li>감사 로그 위변조 방지 및 장기 보관</li>
+      </ul>
+
+      <h3>5. 자체보호 및 펌웨어 보안</h3>
+
+      <ul>
+        <li>NVR: Secure Boot 지원, 펌웨어 서명 검증</li>
+        <li>VMS: 설치 파일 무결성 검증, OS 보안 연계</li>
+        <li>보안 기능 우회 불가 설계 — HDD 직접 접근으로 영상 탈취 방지</li>
+      </ul>
+
+      <h2>NVR/VMS 제조사를 위한 인증 준비 체크리스트</h2>
+
+      <p>인증 준비를 시작하는 NVR/VMS 제조사 실무자를 위해 핵심 체크리스트를 정리한다.</p>
+
+      <h3>사전 점검</h3>
+
+      <ul>
+        <li>자사 제품이 NVR인지 VMS인지, 또는 통합 제품인지 명확히 분류</li>
+        <li>보안기능확인서 대상임을 확인 (CC인증 대상이 아님)</li>
+        <li>공통보안요구사항(서버) + 영상정보처리기기 제품별 요구사항 확보</li>
+        <li>인증 대상 제품의 하드웨어/소프트웨어 버전 확정</li>
+      </ul>
+
+      <h3>기술 구현</h3>
+
+      <ul>
+        <li>ARIA/SEED 기반 영상 전송 암호화 구현 (AES 아님)</li>
+        <li>TLS 1.2 이상 — 관리 콘솔, API, 영상 전송 전 구간</li>
+        <li>syslog over TLS/DTLS 연동 구현</li>
+        <li>RBAC 기반 접근통제 — 관리자/운용자/감사자 역할 분리</li>
+        <li>카메라/채널 단위 접근통제</li>
+        <li>초기 패스워드 변경 강제</li>
+        <li>인증 실패 대응 (5회 잠금, 5분 대기)</li>
+        <li>녹화 영상 무결성 검증 (해시/워터마크)</li>
+        <li>영상 반출 통제 및 이력 관리</li>
+        <li>감사 기록 — 접근, 재생, 다운로드, 설정 변경 전수 기록</li>
+        <li>자체보호 — Secure Boot(NVR), 펌웨어 서명 검증</li>
+      </ul>
+
+      <h3>문서 준비</h3>
+
+      <ul>
+        <li>제품설명서 — 하드웨어 사양, 소프트웨어 구성, 지원 프로토콜</li>
+        <li>보안기능 구현명세서 — 7대 보안기능별 구현 방법 상세 기술</li>
+        <li>보안기능 운용설명서 — 관리자/운용자 매뉴얼</li>
+        <li>시험결과서 — 자체 보안기능 테스트 결과</li>
+        <li>취약점 개선 내역서 — CVE 대응 내역 포함</li>
+      </ul>
+
+      <h3>일정 및 비용 계획</h3>
+
+      <ul>
+        <li>보안기능 시험 기간: 약 30일</li>
+        <li>시험 비용: NVR/VMS 기준 1,630만 원 (중소기업 20% 할인 가능)</li>
+        <li>동일성 확인(제품 변경 시): 311만 원 / 3일</li>
+        <li>사전 컨설팅 기간: 제품 상태에 따라 3~6개월 기술 보완 필요 가능</li>
+      </ul>
+
+      <h2>V2.0에서 V3.0으로의 전환 — NVR/VMS 관점에서 달라진 점</h2>
+
+      <table>
+        <thead>
+          <tr><th>항목</th><th>V2.0</th><th>V3.0</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>영상보안 제품</strong></td><td>미포함</td><td>IP카메라/NVR/VMS 보안적합성 검증 시행</td></tr>
+          <tr><td><strong>접근통제</strong></td><td>제품 자체 구현만 허용</td><td>외부 디렉토리 서비스(AD 등) 활용 허용</td></tr>
+          <tr><td><strong>전송 데이터 보호</strong></td><td>기본 암호화 요구</td><td>syslog over TLS/DTLS 명시적 요구 추가</td></tr>
+          <tr><td><strong>보안기능확인서 유효기간</strong></td><td>2년</td><td>V3.0 적용 시 5년으로 확대</td></tr>
+          <tr><td><strong>패스워드 정책</strong></td><td>기준 모호</td><td>"좌우로 연속한 문자/숫자 4개 이상" 명확화</td></tr>
+        </tbody>
+      </table>
+
+      <p>NVR/VMS 제조사에게 가장 중요한 변화는 명확하다. <strong>V2.0에서는 인증 대상조차 아니었지만, V3.0에서는 의무 인증 대상이 되었다</strong>는 것이다. V3.0 기준으로 인증받으면 유효기간 5년이라는 이점도 있으므로, 처음부터 V3.0 기준으로 준비하는 것이 합리적이다.</p>
+
+      <h2>앞으로의 전망 — NVR/VMS 보안 인증 시장</h2>
+
+      <ul>
+        <li><strong>TTA 인증 전환</strong>: 기존 TTA(한국정보통신기술협회) 인증은 2025년 4월부터 신규 신청이 중단되며, 2028년 4월 효력이 소멸된다. 국정원 보안기능확인서 체계로 일원화되는 추세다.</li>
+        <li><strong>인증 수요 폭발</strong>: 영상보안 제품의 보안적합성 검증이 의무화되면서, NVR/VMS 인증 수요가 급증하고 있다. 시험기관의 대기 기간이 길어질 수 있으므로 조기 신청이 유리하다.</li>
+        <li><strong>요구사항 강화 예상</strong>: 양자암호통신장비가 추가된 것처럼, 영상정보처리기기에 대한 요구사항도 점진적으로 강화될 전망이다. AI 기반 영상분석, 클라우드 VMS 등 신기술에 대한 보안 기준이 추가될 가능성이 높다.</li>
+        <li><strong>공공기관 교체 수요</strong>: 보안적합성 검증을 통과하지 못한 기존 설치 제품의 교체 수요가 발생하면서, 인증을 조기에 취득한 제조사가 시장 선점 기회를 잡게 된다.</li>
+      </ul>
+
+      <h2>자주 묻는 질문</h2>
+
+      <h3>NVR·VMS도 CC인증을 받아야 하나?</h3>
+      <p>아니다. NVR·VMS는 CC인증 대상이 아니라 보안기능확인서 대상 제품이다. CC인증 대상인 침입차단시스템 등 21종과 달리 절차가 간소하고, 시험 기간도 약 30일로 짧다.</p>
+
+      <h3>NVR 보안기능확인서 비용은 얼마인가?</h3>
+      <p>NVR·VMS(저장·관리 제품) 기준 시험 비용은 1,630만 원이며, 중소기업은 20% 할인을 받을 수 있다. IP카메라는 1,490만 원이다. 인증 뒤 제품이 바뀌면 동일성 확인(311만 원, 3일 소요) 또는 재시험이 필요하다.</p>
+
+      <h3>보안기능확인서 유효기간은 몇 년인가?</h3>
+      <p>보안요구사항 V3.0을 적용하면 5년, 기본 보안요구사항(V2.0)을 적용하면 2년이다. 유효기간을 생각하면 처음부터 V3.0 기준으로 준비하는 것이 유리하다.</p>
+
+      <h3>공공기관 납품용 NVR에 AES 암호화를 써도 되나?</h3>
+      <p>국내 공공기관 납품용 NVR·VMS에는 ARIA 또는 SEED를 사용해야 한다. DES와 AES는 KCMVP 검증 대상 알고리즘이 아니기 때문이다. 암호화를 구현할 때 KCMVP 검증필 암호모듈을 활용하면 인증 심사에서 유리하다.</p>
+
+      <h3>NVR 보안기능확인서를 받기까지 얼마나 걸리나?</h3>
+      <p>공인시험기관의 보안기능 시험에 약 30일이 걸린다. 제품 상태에 따라 그 전에 3~6개월의 기술 보완이 필요할 수 있고, 인증 수요가 늘면서 시험기관 대기 시간도 길어지고 있다.</p>
+
+      <h2>결론: NVR/VMS 제조사, 지금 V3.0 인증을 시작해야 하는 이유</h2>
+
+      <p>국정원 보안요구사항 V3.0은 NVR/VMS 제조사에게 위기이자 기회다. 핵심을 정리하면 다음과 같다.</p>
+
+      <p>첫째, 2024년 4월부터 NVR/VMS는 공공기관 납품 시 보안기능확인서가 의무다. 인증 없이는 시장 진입 자체가 불가능하다. 둘째, NVR/VMS는 보안기능확인서 경로로 인증을 받으며, 시험 기간 약 30일, 비용 1,630만 원 수준이다. V3.0 기준 적용 시 유효기간 5년이라는 이점이 크다. 셋째, ARIA/SEED 기반 암호화, RBAC, 영상 무결성 검증, 감사 로깅 등 핵심 기술 요소를 정확히 구현해야 한다.</p>
+
+      <p>인증 수요가 폭발적으로 증가하고 있는 지금, 시험기관 대기 시간은 점점 길어지고 있다. 기술 보완에 3~6개월, 시험에 1개월이 걸린다면, 지금 시작해야 올해 안에 인증을 취득할 수 있다. NVR/VMS 제조사라면, V3.0 인증 준비를 더 이상 미루지 말라.</p>
+
+      <h2>참고 자료</h2>
+
+      <ul>
+        <li><a href="https://www.nis.go.kr/AF/1_7_2_1.do" target="_blank" rel="noopener">NIS 국가정보원 - 보안적합성 검증 개요</a></li>
+        <li><a href="https://www.nis.go.kr/AF/1_7_2_4/list.do" target="_blank" rel="noopener">NIS 국가정보원 - 보안요구사항 목록</a></li>
+        <li><a href="https://www.nis.go.kr/AF/1_7_2_4/view.do?seq=98" target="_blank" rel="noopener">NIS 국가정보원 - 보안요구사항 상세 (해설 및 공통보안요구사항)</a></li>
+        <li><a href="https://www.koit.co.kr/news/articleView.html?idxno=88423" target="_blank" rel="noopener">정보통신신문 - 국정원 국가용 보안요구사항 개정판 배포</a></li>
+        <li><a href="https://www.kisia.or.kr/industry_support/security_compatibility_check_info/" target="_blank" rel="noopener">KISIA - 보안적합성 검증 안내</a></li>
+        <li><a href="https://kisia.or.kr/bucket/uploads/2025/04/11/2025-04-11%20%EA%B5%AD%EA%B0%80%EC%9A%A9%20%EB%B3%B4%EC%95%88%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%20v3.0%20%EA%B8%B0%EB%B0%98%EC%9D%98%20%EA%B5%AD%EB%82%B4%EC%9A%A9%20%EB%B3%B4%EC%95%88%EB%AA%A9%ED%91%9C%EB%AA%85%EC%84%B8%EC%84%9C%20%EC%9E%91%EC%84%B1%20%EA%B0%80%EC%9D%B4%EB%93%9C%20v1.0.pdf" target="_blank" rel="noopener">KISIA - 보안목표명세서 작성 가이드 V1.0</a></li>
+        <li><a href="https://m.boannews.com/html/detail.html?idx=129447" target="_blank" rel="noopener">보안뉴스 - 보안기능 시험제도 톺아보기</a></li>
+        <li><a href="https://zdnet.co.kr/view/?no=20240328101353" target="_blank" rel="noopener">ZDNet - 국정원 CCTV 보안적합성 검증 시행</a></li>
+        <li><a href="https://www.kosyas.com/html/security/security01.php" target="_blank" rel="noopener">한국시스템보증(KOSYAS) - 보안기능확인서</a></li>
+        <li><a href="https://m.boannews.com/html/detail.html?idx=140969" target="_blank" rel="noopener">보안뉴스 - 2026 보안 시장 백서</a></li>
+        <li><a href="https://www.ncsc.go.kr/" target="_blank" rel="noopener">국가사이버안보센터(NCSC)</a></li>
+        <li><a href="https://seed.kisa.or.kr/kisa/kcmvp/EgovSummary.do" target="_blank" rel="noopener">KISA 암호이용활성화 - 암호모듈검증</a></li>
+        <li><a href="https://nis.go.kr/AF/1_7_3_3/list.do" target="_blank" rel="noopener">NIS 국가정보원 - 검증필 암호모듈 목록</a></li>
+      </ul>
+
+      <hr />
+
+      <h2>관련 글</h2>
+      <ul>
+        <li><a href="/blog/why-nvr-hardware-makers-need-software-partner.html">NVR 하드웨어 제조사가 소프트웨어 파트너를 선택해야 하는 이유</a> — 보안기능확인서까지 포함한 자체 개발 비용과 파트너십 전략 비교</li>
+        <li><a href="/blog/headless-nvr-monitor-output-hardware-cost.html">헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조</a> — 조달 규격의 출력 단자 요구사항을 포함한 NVR 설계·원가 검토</li>
+        <li><a href="/blog/iptime-ip-camera-isolation-nox-vms.html">중국산 IP카메라, 인터넷 차단으로 격리하고 NOX를 이용해서 안전하게 쓰는 법</a> — 네트워크 분리와 단일 진입점으로 카메라 공격 표면을 줄이는 실전 절차</li>
+      </ul>
+
+      </div>
+
+      <div class="en-only">
+
+      <aside class="post-summary" aria-label="Key takeaways">
+        <p class="post-summary-label">Key takeaways</p>
+        <ul>
+          <li>Since April 2024, NVRs and VMS must pass the NIS security conformity verification before they can be supplied to Korean public institutions.</li>
+          <li>NVR/VMS are subject to a Security Function Confirmation, not CC certification; testing takes about 30 days and costs KRW 16.3 million (a 20% SME discount may apply).</li>
+          <li>A Security Function Confirmation issued under V3.0 is valid for 5 years, compared with 2 years under V2.0.</li>
+          <li>Manufacturers must implement seven areas to the required level: identification and authentication, access control, encryption and data protection, audit, security management, self-protection, and video information protection.</li>
+        </ul>
+      </aside>
+
+      <p>Since April 2024, NVRs (network video recorders) and VMS (video management systems) must pass the National Intelligence Service (NIS) security conformity verification before they can be supplied to Korean public institutions. As <a href="https://zdnet.co.kr/view/?no=20240328101353" target="_blank" rel="noopener">hacking and backdoor threats in Chinese-made CCTV</a> became a public concern, video information processing devices were added as a new product category in the NIS Security Requirements V3.0.</p>
+
+      <p>With the Korean security market <a href="https://m.boannews.com/html/detail.html?idx=140969" target="_blank" rel="noopener">projected to grow to KRW 10.6082 trillion in 2026</a>, video security is the area where certification demand is rising fastest. This post covers everything NVR/VMS manufacturers need to know to prepare for Security Requirements V3.0 certification: the structure of the certification scheme, the security functional requirements that apply to NVR/VMS, the process and cost of obtaining a Security Function Confirmation, and a practical checklist.</p>
+
+      <h2>Why Security Conformity Verification Became Mandatory for NVR/VMS</h2>
+
+      <h3>The Reality of Video Security Threats</h3>
+
+      <p>CCTV infrastructure in public institutions is directly tied to national security. If video equipment installed in government buildings, military facilities, or transportation infrastructure is hacked, the consequences can range from real-time video leaks to theft of recorded data and the disabling of entire systems. As backdoors were repeatedly discovered in Chinese-made IP cameras and NVRs, verifying the security of video information processing devices became an urgent priority.</p>
+
+      <h3>Why Video Information Processing Devices Were Added in V3.0</h3>
+
+      <p>The NIS Security Requirements V2.0 contained no provisions for video security products. With IP cameras, NVRs, and VMS added as a new product category in V3.0, security conformity verification for these products took full effect in April 2024. This is not merely an expansion of the scheme; it signals a national commitment to systematically protecting public-sector video infrastructure.</p>
+
+      <h3>Impact on NVR/VMS Manufacturers</h3>
+
+      <p>NVR/VMS manufacturers targeting the public sector have no choice. Without a Security Function Confirmation, entering the public market is simply impossible. According to a <a href="https://m.boannews.com/html/detail.html?idx=129447" target="_blank" rel="noopener">Boan News survey</a>, 71.4% of companies plan to apply for a Security Function Confirmation, so competition for certification is intensifying.</p>
+
+      <h2>The Structure of NIS Security Requirements V3.0 and Where NVR/VMS Fit</h2>
+
+      <h3>Overview of Security Requirements V3.0</h3>
+
+      <p>The national security requirements are reference documents established by the NIS to verify the safety of security products introduced into national and public institutions. They are legally binding under <a href="https://www.nis.go.kr/AF/1_7_2_1.do" target="_blank" rel="noopener">Article 4 of the National Intelligence Service Act</a>, Article 56 of the Electronic Government Act, and Article 9 of the Cybersecurity Work Regulations. The NIS oversees the scheme, while the <a href="https://www.ncsc.go.kr/" target="_blank" rel="noopener">National Cyber Security Center (NCSC)</a> and the National Security Research Institute (NSR) handle the practical work.</p>
+
+      <p>V3.0 consists of two main pillars: <strong>Common Security Requirements</strong> and <strong>Product-Specific Security Requirements</strong>. Every product must meet the common security requirements, plus the product-specific requirements for its own product category.</p>
+
+      <h3>Where Do NVR/VMS Belong?</h3>
+
+      <p>In the <a href="https://www.nis.go.kr/AF/1_7_2_4/list.do" target="_blank" rel="noopener">NIS security requirements list</a>, V3.0 defines 34 product types, and NVR and VMS belong to the <strong>video information processing device</strong> category.</p>
+
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Included Products</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Intrusion Blocking/Prevention</strong></td><td>Firewall (FW), Web Application Firewall (WAF), DDoS mitigation equipment, IPS, Wireless IPS</td></tr>
+          <tr><td><strong>Network Segment Security</strong></td><td>VPN, cross-network data transfer, wireless LAN authentication, NAC</td></tr>
+          <tr><td><strong>Endpoint</strong></td><td>Antivirus, MDM, ransomware protection, OS access control</td></tr>
+          <tr><td><strong>Network Equipment</strong></td><td>L3 and higher switches, routers, SDN equipment</td></tr>
+          <tr><td><strong>Video Information Processing Devices</strong></td><td><strong>IP cameras, NVR, VMS</strong></td></tr>
+          <tr><td><strong>New Category</strong></td><td>Quantum cryptography communication equipment</td></tr>
+        </tbody>
+      </table>
+
+      <p>NVR/VMS are subject to a <strong>Security Function Confirmation</strong>, not CC certification. This is the starting point for any certification strategy. Unlike the 21 product types subject to CC certification, such as firewalls, NVR/VMS are certified through the relatively streamlined Security Function Confirmation process.</p>
+
+      <h2>The 7 Security Functional Requirements for NVR/VMS</h2>
+
+      <p>The security functional requirements (SFRs) in V3.0 are divided into seven areas. Each item is assigned a compliance level of "mandatory", "conditionally mandatory", or "optional". Let's look at what NVR/VMS manufacturers need to implement in each area.</p>
+
+      <h3>1. Identification &amp; Authentication</h3>
+
+      <p>Administrators and operators accessing the NVR/VMS must be accurately identified, and only legitimate users may access the system.</p>
+
+      <ul>
+        <li><strong>Account/password-based authentication is mandatory</strong>: applies to the NVR/VMS management console, web interface, and mobile clients</li>
+        <li><strong>Forced initial password change</strong>: users must change the factory default password (e.g., admin/admin) at first login</li>
+        <li><strong>Authentication failure handling</strong>: lock the account after no more than 5 consecutive failures, and keep it locked for at least 5 minutes</li>
+        <li><strong>Password complexity</strong>: prohibit 4 or more horizontally adjacent keyboard characters/digits in sequence, enforce minimum length, special characters, etc.</li>
+        <li><strong>Multi-factor authentication (MFA) support</strong>: FIDO, OTP, certificate-based authentication — conditionally mandatory</li>
+      </ul>
+
+      <p>Because NVR/VMS operate in environments where many remote users connect simultaneously, session management and concurrent-session limits must also be considered.</p>
+
+      <h3>2. Access Control</h3>
+
+      <p>Because NVR/VMS handle sensitive data in the form of recorded video, role-based access control is especially important.</p>
+
+      <ul>
+        <li><strong>Role-based access control (RBAC) is mandatory</strong>: separation of roles such as administrator, operator, and auditor
+          <ul>
+            <li><strong>Administrator</strong>: system configuration, user management, security policy changes</li>
+            <li><strong>Operator</strong>: live monitoring, recorded video search/playback (cannot change settings)</li>
+            <li><strong>Auditor</strong>: view audit logs (access to video data can be restricted)</li>
+          </ul>
+        </li>
+        <li><strong>Per-camera/channel access control</strong>: grant specific users viewing rights only to specific camera groups</li>
+        <li><strong>External directory service integration</strong>: integration with Active Directory, LDAP, etc. (permitted from V3.0 R1)</li>
+      </ul>
+
+      <p>Public institutions frequently need video access rights broken down by building and department, so a flexible RBAC structure is essential.</p>
+
+      <h3>3. Encryption and Data Protection</h3>
+
+      <p>This is the most technically demanding area for NVR/VMS. Video data must be protected by encryption both in transit and at rest.</p>
+
+      <ul>
+        <li><strong>Encryption of data in transit</strong>: encrypt communication between NVR/VMS and IP cameras, and between NVR/VMS and clients, using HTTPS with TLS 1.2 or higher</li>
+        <li><strong>Protection of stored data</strong>: integrity verification for recorded video — you must be able to prove the video has not been tampered with</li>
+        <li><strong>Encrypted log transmission</strong>: support for syslog over TLS (RFC 5424) and syslog over DTLS (RFC 6012) is mandatory</li>
+        <li><strong>Algorithms subject to validation</strong>: ARIA, SEED (block ciphers), SHA-2 (hash), HMAC (message authentication), CTR_DRBG (random number generation), ECDSA (digital signature), ECDH (key establishment)</li>
+      </ul>
+
+      <p><strong>Important</strong>: DES and AES are not covered by KCMVP validation. Even though AES is widely used internationally, NVR/VMS supplied to Korean public institutions must use ARIA or SEED. NVR/VMS are not currently among the three product types (VPN, secure USB, data leakage prevention) that are directly required to embed a KCMVP-validated cryptographic module, but using a <a href="https://seed.kisa.or.kr/kisa/kcmvp/EgovSummary.do" target="_blank" rel="noopener">KCMVP</a>-validated module when implementing encryption works in your favor during the certification review.</p>
+
+      <h3>4. Audit</h3>
+
+      <p>You must be able to trace who accessed which video and when, and who changed system settings.</p>
+
+      <ul>
+        <li><strong>Mandatory audit events</strong>: user login/logout, video playback/download, security policy changes, camera connection/disconnection, recording setting changes, etc.</li>
+        <li><strong>Audit record protection</strong>: prevent tampering with audit logs — not even administrators should be able to delete or modify logs</li>
+        <li><strong>External log server integration</strong>: forward to a central log server via syslog over TLS</li>
+        <li><strong>Storage management</strong>: secure external backup or separate storage so that audit records are not exhausted</li>
+      </ul>
+
+      <p>Because NVR/VMS must retain audit logs for long periods alongside large volumes of video, audit record capacity must also be accounted for when designing storage.</p>
+
+      <h3>5. Security Management</h3>
+
+      <p>These are the functions for configuring and managing security policies. The NVR/VMS management interface itself must be secure.</p>
+
+      <ul>
+        <li><strong>Security policy configuration/change functions</strong>: administrators configure password, access control, and encryption policies through a GUI</li>
+        <li><strong>Management interface security</strong>: enforce HTTPS for the web management console, allow the management port to be changed</li>
+        <li><strong>Secure firmware/software updates</strong>: verify the integrity of update files (signature check) before applying them</li>
+      </ul>
+
+      <h3>6. Self-Protection</h3>
+
+      <p>The security functions of the NVR/VMS (TSF) themselves must be protected from attack.</p>
+
+      <ul>
+        <li><strong>Domain separation</strong>: separate security functions from general functions (video processing, etc.)</li>
+        <li><strong>Non-bypassability</strong>: design so that video cannot be accessed directly by bypassing security functions</li>
+        <li><strong>Secure Boot</strong>: for NVR hardware, verify firmware integrity at boot</li>
+        <li><strong>TSF integrity verification</strong>: periodically check security function modules for tampering</li>
+      </ul>
+
+      <p>Since an NVR is a hardware appliance, physical security (protection against direct removal of hard disks) must also be considered; since a VMS is software, self-protection designed in conjunction with the OS security of the installation environment is important.</p>
+
+      <h3>7. Video Information Protection (New in V3.0 — Core NVR/VMS Requirement)</h3>
+
+      <p>These requirements were added in V3.0 specifically for video information processing devices. They are the key differentiator of NVR/VMS certification.</p>
+
+      <ul>
+        <li><strong>Video data integrity</strong>: a mechanism to verify that recorded video has not been forged or altered (hashes, watermarks, etc.)</li>
+        <li><strong>Video export control</strong>: permission checks and history logging when video is downloaded/exported</li>
+        <li><strong>Privacy protection</strong>: support for masking personal information (faces, etc.) in video — aligned with the Personal Information Protection Act</li>
+        <li><strong>Video deletion protection</strong>: prevent unauthorized deletion of video within the retention period</li>
+      </ul>
+
+      <h2>The Certification Path for NVR/VMS: Security Function Confirmation</h2>
+
+      <p>NVR/VMS are subject to a <strong>Security Function Confirmation</strong>, not CC certification. The process is simpler and shorter than CC certification, making it more accessible in practice.</p>
+
+      <h3>The 5 Steps to Obtaining a Security Function Confirmation</h3>
+
+      <ol>
+        <li><strong>Document submission</strong>: the manufacturer prepares and submits five documents.
+          <ul>
+            <li>Product description — NVR/VMS hardware/software configuration, supported camera protocols, etc.</li>
+            <li>Security function implementation specification — detailed description of how the 7 security functions are implemented</li>
+            <li>Security function operation guide — how administrators/operators configure and use the security functions</li>
+            <li>Test report — evidence from in-house testing that the security functions work correctly</li>
+            <li>Vulnerability remediation report — record of responses to known vulnerabilities</li>
+          </ul>
+        </li>
+        <li><strong>Security function testing</strong>: an accredited testing laboratory such as <a href="https://www.kosyas.com/html/security/security01.php" target="_blank" rel="noopener">Korea System Assurance (KOSYAS)</a> performs the security function tests. This takes about 30 days.</li>
+        <li><strong>Result review</strong>: the National Security Research Institute (NSR) reviews the test results.</li>
+        <li><strong>Issuance</strong>: after review by the NIS, the Security Function Confirmation is issued.</li>
+        <li><strong>Post-certification maintenance</strong>: when the product changes, an identity check (KRW 3.11 million, 3 days) or re-testing is required.</li>
+      </ol>
+
+      <h3>NVR/VMS Security Function Confirmation: Cost and Validity Period</h3>
+
+      <p>According to a <a href="https://m.boannews.com/html/detail.html?idx=129447" target="_blank" rel="noopener">Boan News report</a>, testing costs vary by product type.</p>
+
+      <table>
+        <thead>
+          <tr><th>Item</th><th>Cost</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>IP camera</td><td>KRW 14.9 million</td><td>20% SME discount may apply</td></tr>
+          <tr><td>NVR/VMS (storage &middot; management products)</td><td>KRW 16.3 million</td><td>20% SME discount may apply</td></tr>
+          <tr><td>Identity check</td><td>KRW 3.11 million</td><td>3 days, when the product changes</td></tr>
+        </tbody>
+      </table>
+
+      <p>The validity period is <strong>5 years</strong> under Security Requirements V3.0 and 2 years under the basic security requirements (V2.0). In terms of validity, certifying against V3.0 is clearly the better choice.</p>
+
+      <h3>CC Certification vs. Security Function Confirmation — Where Do NVR/VMS Fall?</h3>
+
+      <table>
+        <thead>
+          <tr><th>Item</th><th>CC Certification</th><th>Security Function Confirmation</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Scope</strong></td><td>21 types of information security products, such as firewalls</td><td>Network equipment, <strong>NVR/VMS</strong>, IP cameras, etc.</td></tr>
+          <tr><td><strong>International recognition</strong></td><td>Mutual recognition among CCRA members</td><td>Korea only</td></tr>
+          <tr><td><strong>Evaluation period</strong></td><td>Several months to over a year</td><td>About 30 days (testing period)</td></tr>
+          <tr><td><strong>Validity</strong></td><td>5 years for new, 3 years for existing</td><td>5 years under V3.0, 2 years under V2.0</td></tr>
+          <tr><td><strong>Cost</strong></td><td>Relatively high</td><td>KRW 16.3 million for NVR/VMS</td></tr>
+          <tr><td><strong>Applies to NVR/VMS</strong></td><td>✕</td><td><strong>✓</strong></td></tr>
+        </tbody>
+      </table>
+
+      <p>NVR/VMS manufacturers should pursue certification via the Security Function Confirmation path. You can check the certification type for each product category on the <a href="https://www.kisia.or.kr/industry_support/security_compatibility_check_info/" target="_blank" rel="noopener">KISIA security conformity verification guide page</a>.</p>
+
+      <h2>Essential Technical Implementation for NVR/VMS Certification</h2>
+
+      <p>Passing Security Requirements V3.0 certification is not just about having the features; they must be implemented to the level defined in the requirements. Below are the technical elements to focus on when developing NVR/VMS products.</p>
+
+      <h3>1. Encrypting Video Transmission Paths</h3>
+
+      <ul>
+        <li>IP camera → NVR: apply RTSP over TLS or SRTP</li>
+        <li>NVR/VMS → client: HTTPS (TLS 1.2 or higher) is mandatory</li>
+        <li>NVR → VMS integration: encrypted API communication</li>
+        <li>Implementation based on Korean validated algorithms (ARIA, SEED) is mandatory</li>
+      </ul>
+
+      <h3>2. Ensuring Recorded Video Integrity</h3>
+
+      <ul>
+        <li>Generate and verify hash values (SHA-256) for recording files</li>
+        <li>Embed a watermark or digital signature when exporting video</li>
+        <li>Mechanism to prevent unauthorized deletion of recorded data</li>
+      </ul>
+
+      <h3>3. User Authentication and Access Control</h3>
+
+      <ul>
+        <li>RBAC-based access control per camera/channel</li>
+        <li>Forced initial password change — block use of factory default accounts</li>
+        <li>Automatic lockout after consecutive authentication failures (5 attempts / 5 minutes)</li>
+        <li>Strengthened ONVIF protocol authentication security</li>
+      </ul>
+
+      <h3>4. Audit Logging and Central Management</h3>
+
+      <ul>
+        <li>Record every video playback/download/deletion event</li>
+        <li>External SIEM integration via syslog over TLS</li>
+        <li>Tamper protection and long-term retention of audit logs</li>
+      </ul>
+
+      <h3>5. Self-Protection and Firmware Security</h3>
+
+      <ul>
+        <li>NVR: Secure Boot support, firmware signature verification</li>
+        <li>VMS: installer integrity verification, integration with OS security</li>
+        <li>Non-bypassable security design — prevent video theft via direct HDD access</li>
+      </ul>
+
+      <h2>Certification Readiness Checklist for NVR/VMS Manufacturers</h2>
+
+      <p>Here is a core checklist for NVR/VMS manufacturer staff starting certification preparation.</p>
+
+      <h3>Preliminary Review</h3>
+
+      <ul>
+        <li>Clearly classify your product as an NVR, a VMS, or an integrated product</li>
+        <li>Confirm it is subject to a Security Function Confirmation (not CC certification)</li>
+        <li>Obtain the common security requirements (server) + product-specific requirements for video information processing devices</li>
+        <li>Freeze the hardware/software versions of the product to be certified</li>
+      </ul>
+
+      <h3>Technical Implementation</h3>
+
+      <ul>
+        <li>Implement ARIA/SEED-based video transmission encryption (not AES)</li>
+        <li>TLS 1.2 or higher — across the management console, APIs, and all video transmission paths</li>
+        <li>Implement syslog over TLS/DTLS integration</li>
+        <li>RBAC-based access control — separate administrator/operator/auditor roles</li>
+        <li>Per-camera/channel access control</li>
+        <li>Forced initial password change</li>
+        <li>Authentication failure handling (lock after 5 attempts, 5-minute wait)</li>
+        <li>Recorded video integrity verification (hash/watermark)</li>
+        <li>Video export control and history management</li>
+        <li>Audit records — log every access, playback, download, and configuration change</li>
+        <li>Self-protection — Secure Boot (NVR), firmware signature verification</li>
+      </ul>
+
+      <h3>Document Preparation</h3>
+
+      <ul>
+        <li>Product description — hardware specifications, software configuration, supported protocols</li>
+        <li>Security function implementation specification — detailed implementation for each of the 7 security functions</li>
+        <li>Security function operation guide — administrator/operator manual</li>
+        <li>Test report — results of in-house security function testing</li>
+        <li>Vulnerability remediation report — including CVE responses</li>
+      </ul>
+
+      <h3>Schedule and Budget Planning</h3>
+
+      <ul>
+        <li>Security function testing period: about 30 days</li>
+        <li>Testing cost: KRW 16.3 million for NVR/VMS (20% SME discount available)</li>
+        <li>Identity check (when the product changes): KRW 3.11 million / 3 days</li>
+        <li>Pre-certification consulting: 3–6 months of technical remediation may be needed depending on product status</li>
+      </ul>
+
+      <h2>From V2.0 to V3.0 — What Changed for NVR/VMS</h2>
+
+      <table>
+        <thead>
+          <tr><th>Item</th><th>V2.0</th><th>V3.0</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Video security products</strong></td><td>Not included</td><td>Security conformity verification for IP cameras/NVR/VMS in effect</td></tr>
+          <tr><td><strong>Access control</strong></td><td>Only in-product implementation allowed</td><td>Use of external directory services (AD, etc.) allowed</td></tr>
+          <tr><td><strong>Protection of data in transit</strong></td><td>Basic encryption required</td><td>Explicit requirement for syslog over TLS/DTLS added</td></tr>
+          <tr><td><strong>Security Function Confirmation validity</strong></td><td>2 years</td><td>Extended to 5 years under V3.0</td></tr>
+          <tr><td><strong>Password policy</strong></td><td>Ambiguous criteria</td><td>Clarified as "4 or more horizontally adjacent characters/digits"</td></tr>
+        </tbody>
+      </table>
+
+      <p>For NVR/VMS manufacturers, the most important change is clear: <strong>under V2.0 they were not even subject to certification, but under V3.0 certification is mandatory</strong>. Certifying against V3.0 also brings a 5-year validity period, so it makes sense to prepare against V3.0 from the start.</p>
+
+      <h2>Outlook — The NVR/VMS Security Certification Market</h2>
+
+      <ul>
+        <li><strong>Transition from TTA certification</strong>: new applications for the existing TTA (Telecommunications Technology Association) certification stopped in April 2025, and its validity expires in April 2028. The trend is toward consolidation under the NIS Security Function Confirmation scheme.</li>
+        <li><strong>Surging certification demand</strong>: as security conformity verification for video security products becomes mandatory, demand for NVR/VMS certification is rising sharply. Waiting times at testing labs may grow, so applying early is an advantage.</li>
+        <li><strong>Stricter requirements expected</strong>: just as quantum cryptography communication equipment was added, requirements for video information processing devices are expected to tighten gradually. Security criteria for new technologies such as AI-based video analytics and cloud VMS are likely to be added.</li>
+        <li><strong>Replacement demand in the public sector</strong>: as demand arises to replace installed products that have not passed security conformity verification, manufacturers that obtain certification early will have the chance to capture the market first.</li>
+      </ul>
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>Do NVRs and VMS need CC certification?</h3>
+      <p>No. NVR/VMS are subject to a Security Function Confirmation, not CC certification. Unlike the 21 product types subject to CC certification, such as firewalls, the process is simpler, and testing takes only about 30 days.</p>
+
+      <h3>How much does a Security Function Confirmation cost for an NVR?</h3>
+      <p>Testing costs KRW 16.3 million for NVR/VMS (storage and management products), and a 20% SME discount may apply. For IP cameras it is KRW 14.9 million. If the product changes after certification, an identity check (KRW 3.11 million, 3 days) or re-testing is required.</p>
+
+      <h3>How long is a Security Function Confirmation valid?</h3>
+      <p>It is valid for 5 years under Security Requirements V3.0 and 2 years under the basic security requirements (V2.0). In terms of validity, preparing against V3.0 from the start is the better choice.</p>
+
+      <h3>Can an NVR supplied to Korean public institutions use AES encryption?</h3>
+      <p>NVR/VMS supplied to Korean public institutions must use ARIA or SEED, because DES and AES are not covered by KCMVP validation. Using a KCMVP-validated cryptographic module when implementing encryption works in your favor during the certification review.</p>
+
+      <h3>How long does it take to get a Security Function Confirmation for an NVR?</h3>
+      <p>Security function testing at an accredited laboratory takes about 30 days. Depending on product status, 3–6 months of technical remediation may be needed beforehand, and laboratory waiting times are growing as certification demand rises.</p>
+
+      <h2>Conclusion: Why NVR/VMS Manufacturers Should Start V3.0 Certification Now</h2>
+
+      <p>The NIS Security Requirements V3.0 are both a threat and an opportunity for NVR/VMS manufacturers. The key points are as follows.</p>
+
+      <p>First, since April 2024, a Security Function Confirmation has been mandatory for NVR/VMS supplied to public institutions. Without certification, entering the market is impossible. Second, NVR/VMS are certified through the Security Function Confirmation path, with a testing period of about 30 days and a cost of around KRW 16.3 million. The 5-year validity under V3.0 is a significant advantage. Third, core technical elements such as ARIA/SEED-based encryption, RBAC, video integrity verification, and audit logging must be implemented correctly.</p>
+
+      <p>With certification demand surging, waiting times at testing labs keep getting longer. If technical remediation takes 3–6 months and testing takes another month, you need to start now to obtain certification within this year. If you are an NVR/VMS manufacturer, don't put off V3.0 certification preparation any longer.</p>
+
+      <h2>References</h2>
+
+      <ul>
+        <li><a href="https://www.nis.go.kr/AF/1_7_2_1.do" target="_blank" rel="noopener">NIS - Security Conformity Verification Overview</a></li>
+        <li><a href="https://www.nis.go.kr/AF/1_7_2_4/list.do" target="_blank" rel="noopener">NIS - Security Requirements List</a></li>
+        <li><a href="https://www.nis.go.kr/AF/1_7_2_4/view.do?seq=98" target="_blank" rel="noopener">NIS - Security Requirements Details (Commentary and Common Security Requirements)</a></li>
+        <li><a href="https://www.koit.co.kr/news/articleView.html?idxno=88423" target="_blank" rel="noopener">KOIT - NIS Releases Revised National Security Requirements</a></li>
+        <li><a href="https://www.kisia.or.kr/industry_support/security_compatibility_check_info/" target="_blank" rel="noopener">KISIA - Security Conformity Verification Guide</a></li>
+        <li><a href="https://kisia.or.kr/bucket/uploads/2025/04/11/2025-04-11%20%EA%B5%AD%EA%B0%80%EC%9A%A9%20%EB%B3%B4%EC%95%88%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%20v3.0%20%EA%B8%B0%EB%B0%98%EC%9D%98%20%EA%B5%AD%EB%82%B4%EC%9A%A9%20%EB%B3%B4%EC%95%88%EB%AA%A9%ED%91%9C%EB%AA%85%EC%84%B8%EC%84%9C%20%EC%9E%91%EC%84%B1%20%EA%B0%80%EC%9D%B4%EB%93%9C%20v1.0.pdf" target="_blank" rel="noopener">KISIA - Security Target Writing Guide V1.0</a></li>
+        <li><a href="https://m.boannews.com/html/detail.html?idx=129447" target="_blank" rel="noopener">Boan News - A Close Look at the Security Function Testing Scheme</a></li>
+        <li><a href="https://zdnet.co.kr/view/?no=20240328101353" target="_blank" rel="noopener">ZDNet Korea - NIS Launches CCTV Security Conformity Verification</a></li>
+        <li><a href="https://www.kosyas.com/html/security/security01.php" target="_blank" rel="noopener">Korea System Assurance (KOSYAS) - Security Function Confirmation</a></li>
+        <li><a href="https://m.boannews.com/html/detail.html?idx=140969" target="_blank" rel="noopener">Boan News - 2026 Security Market White Paper</a></li>
+        <li><a href="https://www.ncsc.go.kr/" target="_blank" rel="noopener">National Cyber Security Center (NCSC)</a></li>
+        <li><a href="https://seed.kisa.or.kr/kisa/kcmvp/EgovSummary.do" target="_blank" rel="noopener">KISA Cryptography Portal - Cryptographic Module Validation</a></li>
+        <li><a href="https://nis.go.kr/AF/1_7_3_3/list.do" target="_blank" rel="noopener">NIS - List of Validated Cryptographic Modules</a></li>
+      </ul>
+
+      <hr />
+
+      <h2>Related Posts</h2>
+      <ul>
+        <li><a href="/blog/why-nvr-hardware-makers-need-software-partner.html">Why NVR Hardware Makers Should Choose a Software Partner</a> — Comparing in-house development costs, including the Security Function Confirmation, with a partnership strategy</li>
+        <li><a href="/blog/headless-nvr-monitor-output-hardware-cost.html">What Is a Headless NVR? Specs and Cost Structure of an NVR Without Monitor Output</a> — NVR design and cost review, including output port requirements in procurement specs</li>
+        <li><a href="/blog/iptime-ip-camera-isolation-nox-vms.html">How to Isolate Chinese IP Cameras from the Internet and Use Them Safely with NOX</a> — A hands-on procedure for shrinking the camera attack surface with network separation and a single entry point</li>
+      </ul>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            <p class="yl-foot-tag ko-only">영상을 저장하고 관리하는 NVR·VMS,<br />그 위에서 판단하고 실행하는 AI 자동화</p>
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a>
+            <a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a>
+            <a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="ko-only">API 문서</span><span class="en-only">API Docs</span></a>
+            <a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a>
+            <a href="/contact/"><span class="ko-only">문의</span><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          <span class="ko-only">서울특별시 금천구 가산디지털1로 75-15, 하우스디 와이즈타워 326호</span>
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          <span class="ko-only">사업자등록번호 186-34-01502</span>
+          <span class="en-only">Business Registration 186-34-01502</span>
+          <span class="ko-only">통신판매업 제2024-서울금천-1806호</span>
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+  <script src="/assets/js/i18n.js?v=6"></script>
+</body>
+</html>

@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<!-- 생성 파일 — 원본은 src/solutions/index.html. 고친 뒤 make i18n -->
+<html lang="en" data-lang-fixed="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-CKJ4GX2KHS");
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Solutions — Anomaly Detection to Automated Follow-up | YIYOL</title>
+
+    <meta name="description" content="Process anomaly detection and response, unstructured sensor data analysis, video-based safety and security automation, and custom automation. AI judges and carries out follow-up actions on the video and data NOX NVR/VMS stores and manages." />
+    <meta name="keywords" content="AI automation solutions,process anomaly detection,anomaly detection,sensor data analysis,predictive maintenance,smart factory,safety automation,PPE detection,restricted area,intrusion detection,Agentic AI,YIYOL,NOX" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yiyol.com/en/solutions/" />
+    <meta property="og:title" content="AI Solutions — Anomaly Detection to Automated Follow-up | YIYOL" />
+    <meta property="og:description" content="AI judges the video and data your NVR/VMS has collected and carries out the defined follow-up actions on its own." />
+    <meta property="og:site_name" content="YIYOL" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:image" content="https://yiyol.com/img/og/solutions.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="NOX screen with the AI chat panel next to several camera views" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AI Solutions — Anomaly Detection to Automated Follow-up | YIYOL" />
+    <meta name="twitter:description" content="AI judges the video and data your NVR/VMS has collected and carries out the defined follow-up actions on its own." />
+    <meta name="twitter:image" content="https://yiyol.com/img/og/solutions.jpg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "AI Solutions",
+            "item": "https://yiyol.com/en/solutions/"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "YIYOL AI solutions",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Service",
+              "name": "Process anomaly detection and automated response",
+              "url": "https://yiyol.com/en/solutions/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Service",
+              "name": "Unstructured sensor data analysis and decisions",
+              "url": "https://yiyol.com/en/solutions/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "Service",
+              "name": "Video-based safety and security automation",
+              "url": "https://yiyol.com/en/solutions/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "Service",
+              "name": "Custom automation on request",
+              "url": "https://yiyol.com/en/solutions/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- hreflang:start -->
+    <link rel="alternate" hreflang="ko" href="https://yiyol.com/solutions/" />
+    <link rel="alternate" hreflang="en" href="https://yiyol.com/en/solutions/" />
+    <link rel="alternate" hreflang="x-default" href="https://yiyol.com/solutions/" />
+    <!-- hreflang:end -->
+    <link rel="canonical" href="https://yiyol.com/en/solutions/" />
+    <meta name="theme-color" content="#f9fcfe" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/page.css?v=12" />
+  </head>
+  <body class="yl">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="/en/" class="site-nav-brand">
+          <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
+        </a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="/en/company/"><span class="en-only">Company</span></a></li>
+            <li><a href="/en/products/"><span class="en-only">Products</span></a></li>
+            <li><a href="/en/services/" class="nav-active"><span class="en-only">Services</span></a></li>
+            <li><a href="/en/blog/"><span class="en-only">Blog</span></a></li>
+            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="en-only">For home &amp; shop</span><span aria-hidden="true"> ↗</span></a></li>
+            <li><a href="/en/contact/" class="nav-cta"><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">English</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page banner -->
+    <header class="sv-pagebanner">
+      <h1><span class="en-only">AI Automation Solutions</span></h1>
+    </header>
+
+    <!-- Sub-navigation -->
+    <nav class="sv-subnav" aria-label="Solutions sub navigation">
+      <div class="sv-subnav-inner">
+        <button class="sv-subnav-tab" data-tab="process"><span class="en-only">Process anomalies</span></button>
+        <button class="sv-subnav-tab" data-tab="sensor"><span class="en-only">Sensor analysis</span></button>
+        <button class="sv-subnav-tab" data-tab="safety"><span class="en-only">Safety &amp; security</span></button>
+        <button class="sv-subnav-tab" data-tab="custom"><span class="en-only">Custom automation</span></button>
+        <button class="sv-subnav-tab" data-tab="build"><span class="en-only">How it's built</span></button>
+      </div>
+    </nav>
+
+    <main id="main-content">
+
+      <!-- ============ 공정 이상 감지 · 자동 대응 ============ -->
+      <section class="sv-tabpanel sv-section" data-tab="process" id="process">
+        <div class="sv-wrap">
+          <div class="sv-head">
+            <div class="sv-eyebrow">Process Anomaly Response</div>
+            
+            <h2 class="en-only">Process anomaly detection &amp; response</h2>
+            
+            <p class="en-only">A hard stop is not the only failure mode. The critical state is one that never crosses an alarm threshold yet no longer matches a normal cycle: the window in which a walking round finds the problem too late. AI monitors that window continuously.</p>
+          </div>
+
+          <div class="sv-scenarios">
+
+            <article class="sv-scenario">
+              <div class="sv-scenario-head">
+                <div>
+                  
+                  <h3 class="en-only">Abnormal line behavior</h3>
+                  
+                  <div class="sv-scenario-sub en-only">Manufacturing · production lines</div>
+                </div>
+              </div>
+
+              <div class="sv-scenario-problem">
+                
+                <div class="sv-scenario-label en-only">Problem</div>
+                
+                <p class="en-only">The machine hasn't stopped, but it isn't moving the way it usually does. No PLC alarm fires, and by the time an operator notices on their round, hundreds of defective parts have already gone through.</p>
+              </div>
+
+              <div class="sv-scenario-pipe">
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Collect</h5>
+                  
+                  <p class="en-only">Line cameras, PLC state, cycle time, and vibration and current sensors, aligned on one timeline.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Judge</h5>
+                  
+                  <p class="en-only">Vision AI tracks the motion cycle and posture; a VLM re-checks in context whether this still reads as a normal cycle.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Act</h5>
+                  
+                  <p class="en-only">Alert the operator → no response, slow or halt the line → log the event to MES → open a quality ticket with the video clip attached.</p>
+                </div>
+                <div class="sv-scenario-stage is-outcome">
+                  <h5 class="en-only">Outcome</h5>
+                  
+                  <p class="en-only">Detection time drops from tens of minutes to tens of seconds, fewer defects escape, and the evidence for root-cause analysis is captured automatically.</p>
+                </div>
+              </div>
+
+              <div class="sv-scenario-foot">
+                
+                <span class="sv-scenario-label en-only">Applies to</span>
+                <span class="sv-chip en-only">Auto parts</span>
+                <span class="sv-chip en-only">Electronics assembly</span>
+                <span class="sv-chip en-only">Food processing</span>
+                <span class="sv-chip en-only">Packaging lines</span>
+              </div>
+            </article>
+
+            <article class="sv-scenario">
+              <div class="sv-scenario-head">
+                <div>
+                  
+                  <h3 class="en-only">Skipped steps &amp; mis-assembly</h3>
+                  
+                  <div class="sv-scenario-sub en-only">Assembly &amp; manual operations</div>
+                </div>
+              </div>
+
+              <div class="sv-scenario-problem">
+                
+                <div class="sv-scenario-label en-only">Problem</div>
+                
+                <p class="en-only">If a worker skips one step in the sequence, nothing in the system notices. It surfaces at inspection, or after the product has shipped.</p>
+              </div>
+
+              <div class="sv-scenario-pipe">
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Collect</h5>
+                  
+                  <p class="en-only">Workbench cameras, barcode and scanner logs, torque wrench and inspection device readings.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Judge</h5>
+                  
+                  <p class="en-only">Recognize each step in sequence from video and cross-check against device logs to spot omissions, reordering, and repeats.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Act</h5>
+                  
+                  <p class="en-only">Signal the worker with a light and voice prompt → hold transfer to the next station → page the supervisor → record the history.</p>
+                </div>
+                <div class="sv-scenario-stage is-outcome">
+                  <h5 class="en-only">Outcome</h5>
+                  
+                  <p class="en-only">A post-shipment recall becomes an on-the-spot correction, and compliance with the work standard becomes measurable data.</p>
+                </div>
+              </div>
+
+              <div class="sv-scenario-foot">
+                
+                <span class="sv-scenario-label en-only">Applies to</span>
+                <span class="sv-chip en-only">Machine assembly</span>
+                <span class="sv-chip en-only">Maintenance &amp; inspection</span>
+                <span class="sv-chip en-only">Logistics picking</span>
+                <span class="sv-chip en-only">Pharma packaging</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 비정형 센서 분석 · 판단 ============ -->
+      <section class="sv-tabpanel sv-section" data-tab="sensor" id="sensor">
+        <div class="sv-wrap">
+          <div class="sv-head">
+            <div class="sv-eyebrow">Unstructured Sensor Analysis</div>
+            
+            <h2 class="en-only">Unstructured sensor analysis &amp; judgment</h2>
+            
+            <p class="en-only">Sensors on the floor differ by vendor in protocol, cadence, and even what a value means. Threshold alarms applied in isolation cannot catch a state that is <strong>normal signal by signal but abnormal in combination</strong>. Data is normalized into one place and the combined signal is read by AI.</p>
+          </div>
+
+          <div class="sv-scenarios">
+
+            <article class="sv-scenario">
+              <div class="sv-scenario-head">
+                <div>
+                  
+                  <h3 class="en-only">Cross-vendor sensor fusion &amp; graded response</h3>
+                  
+                  <div class="sv-scenario-sub en-only">Plants · utilities · infrastructure</div>
+                </div>
+              </div>
+
+              <div class="sv-scenario-problem">
+                
+                <div class="sv-scenario-label en-only">Problem</div>
+                
+                <p class="en-only">Temperature, vibration, current, and flow sensors all follow different specs, each with its own threshold alarm. Dozens fire a day, most of them false, so nobody reads them — and the one that mattered is buried in the noise.</p>
+              </div>
+
+              <div class="sv-scenario-pipe">
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Collect</h5>
+                  
+                  <p class="en-only">Connectors ingest Modbus, MQTT, serial, and file logs, then normalize units and cadence onto a shared timeline.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Judge</h5>
+                  
+                  <p class="en-only">Detect combined-signal deviation from the normal pattern; an LLM agent reads it alongside recent operating and maintenance history to rank likely causes and severity.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Act</h5>
+                  
+                  <p class="en-only">Branch by severity (minor: increase sampling and note it in the daily report; watch: open a maintenance ticket and check part stock; critical: stop the equipment and page operator and manager together).</p>
+                </div>
+                <div class="sv-scenario-stage is-outcome">
+                  <h5 class="en-only">Outcome</h5>
+                  
+                  <p class="en-only">Threshold false positives get filtered out, alarm fatigue drops, and the level of response is decided to fit the situation.</p>
+                </div>
+              </div>
+
+              <div class="sv-scenario-foot">
+                
+                <span class="sv-scenario-label en-only">Applies to</span>
+                <span class="sv-chip en-only">Chemical &amp; plant</span>
+                <span class="sv-chip en-only">Power &amp; grid</span>
+                <span class="sv-chip en-only">Data centers</span>
+                <span class="sv-chip en-only">Water &amp; wastewater</span>
+              </div>
+            </article>
+
+            <article class="sv-scenario">
+              <div class="sv-scenario-head">
+                <div>
+                  
+                  <h3 class="en-only">Condition-based predictive maintenance</h3>
+                  
+                  <div class="sv-scenario-sub en-only">Rotating equipment · HVAC · conveyors</div>
+                </div>
+              </div>
+
+              <div class="sv-scenario-problem">
+                
+                <div class="sv-scenario-label en-only">Problem</div>
+                
+                <p class="en-only">Things get fixed once they break. Preventive maintenance follows the calendar rather than the equipment, so healthy parts are replaced while the one needing attention is missed.</p>
+              </div>
+
+              <div class="sv-scenario-pipe">
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Collect</h5>
+                  
+                  <p class="en-only">Vibration, temperature, acoustic, and current sensors together with runtime logs and past maintenance records.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Judge</h5>
+                  
+                  <p class="en-only">Estimate the degradation trend to derive failure probability and remaining margin, then cross-reference the production schedule for the best window.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Act</h5>
+                  
+                  <p class="en-only">File the work order into the maintenance system, raise the parts requisition, and propose the slack window to the planner.</p>
+                </div>
+                <div class="sv-scenario-stage is-outcome">
+                  <h5 class="en-only">Outcome</h5>
+                  
+                  <p class="en-only">Unplanned downtime turns into planned maintenance, cutting both over-servicing and surprise stoppages.</p>
+                </div>
+              </div>
+
+              <div class="sv-scenario-foot">
+                
+                <span class="sv-scenario-label en-only">Applies to</span>
+                <span class="sv-chip en-only">Motors &amp; pumps</span>
+                <span class="sv-chip en-only">Compressors</span>
+                <span class="sv-chip en-only">Conveyors</span>
+                <span class="sv-chip en-only">Building HVAC</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 영상 기반 안전 · 보안 자동화 ============ -->
+      <section class="sv-tabpanel sv-section" data-tab="safety" id="safety">
+        <div class="sv-wrap">
+          <div class="sv-head">
+            <div class="sv-eyebrow">Safety &amp; Security Automation</div>
+            
+            <h2 class="en-only">Video-driven safety &amp; security automation</h2>
+            
+            <p class="en-only">The cameras are already installed; what is missing is the staffing to watch them continuously. With the judgment and the first response automated, people are deployed only to the exceptions that genuinely require judgment.</p>
+          </div>
+
+          <div class="sv-scenarios">
+
+            <article class="sv-scenario">
+              <div class="sv-scenario-head">
+                <div>
+                  
+                  <h3 class="en-only">Immediate response to safety violations</h3>
+                  
+                  <div class="sv-scenario-sub en-only">Construction · heavy industry · warehouses</div>
+                </div>
+              </div>
+
+              <div class="sv-scenario-problem">
+                
+                <div class="sv-scenario-label en-only">Problem</div>
+                
+                <p class="en-only">Missing protective gear or someone stepping into a restricted zone is only caught if an operator happens to be looking at that tile. Otherwise the footage is reviewed after the accident.</p>
+              </div>
+
+              <div class="sv-scenario-pipe">
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Collect</h5>
+                  
+                  <p class="en-only">Site cameras, access control records, and heavy equipment operating signals.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Judge</h5>
+                  
+                  <p class="en-only">Assess protective gear, entry into restricted zones or equipment swing radius, falls, and prolonged stillness, with a VLM distinguishing a normal working posture to cut false alarms.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Act</h5>
+                  
+                  <p class="en-only">Announce over the zone speaker → send the equipment interlock signal → page the safety manager → archive the clip with the incident record.</p>
+                </div>
+                <div class="sv-scenario-stage is-outcome">
+                  <h5 class="en-only">Outcome</h5>
+                  
+                  <p class="en-only">Intervention happens before the incident, and the evidence for audits and training accumulates on its own.</p>
+                </div>
+              </div>
+
+              <div class="sv-scenario-foot">
+                
+                <span class="sv-scenario-label en-only">Applies to</span>
+                <span class="sv-chip en-only">Construction sites</span>
+                <span class="sv-chip en-only">Heavy industry &amp; shipbuilding</span>
+                <span class="sv-chip en-only">Warehouses</span>
+                <span class="sv-chip en-only">Factories</span>
+              </div>
+            </article>
+
+            <article class="sv-scenario">
+              <div class="sv-scenario-head">
+                <div>
+                  
+                  <h3 class="en-only">Intrusion &amp; after-hours facility security</h3>
+                  
+                  <div class="sv-scenario-sub en-only">Public institutions · unmanned sites</div>
+                </div>
+              </div>
+
+              <div class="sv-scenario-problem">
+                
+                <div class="sv-scenario-label en-only">Problem</div>
+                
+                <p class="en-only">Nights and weekends have nobody watching. Motion alarms fire repeatedly on animals, branches, and light reflections, raising dispatch costs and eroding trust in the system.</p>
+              </div>
+
+              <div class="sv-scenario-pipe">
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Collect</h5>
+                  
+                  <p class="en-only">Perimeter cameras, door sensors, and the authorized access schedule and occupancy data.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Judge</h5>
+                  
+                  <p class="en-only">Cross-check person or vehicle against the authorization list to separate intrusion from a legitimate visit, filtering out the usual false triggers by context.</p>
+                </div>
+                <div class="sv-scenario-stage">
+                  <h5 class="en-only">Act</h5>
+                  
+                  <p class="en-only">Trigger the strobe and warning announcement → lock the doors → notify the control room and security provider → send an auto-edited clip of the intrusion path.</p>
+                </div>
+                <div class="sv-scenario-stage is-outcome">
+                  <h5 class="en-only">Outcome</h5>
+                  
+                  <p class="en-only">Immediate response even with nobody on site, and fewer false dispatches bring guarding costs down with them.</p>
+                </div>
+              </div>
+
+              <div class="sv-scenario-foot">
+                
+                <span class="sv-scenario-label en-only">Applies to</span>
+                <span class="sv-chip en-only">Public institutions</span>
+                <span class="sv-chip en-only">Power facilities</span>
+                <span class="sv-chip en-only">Distribution centers</span>
+                <span class="sv-chip en-only">Campuses &amp; labs</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 요청형 맞춤 자동화 ============ -->
+      <section class="sv-tabpanel sv-section" data-tab="custom" id="custom">
+        <div class="sv-wrap">
+          <div class="sv-head">
+            <div class="sv-eyebrow">Custom Automation</div>
+            
+            <h2 class="en-only">Automation built on request</h2>
+            
+            <p class="en-only">The cases above are the shapes that come up most often. YIYOL's actual work is to <strong>start from the problem you present and compose a pipeline built for that site</strong>.</p>
+          </div>
+
+          <div class="sv-prose">
+            
+            <h3 class="en-only">Three things we need</h3>
+            
+            <p class="en-only">A technical specification is not required in advance. Provide the three items below and YIYOL handles the remaining design.</p>
+            <ul class="sv-check-list">
+              <li><span class="en-only"><strong>The situation</strong> · e.g. nobody should enter this zone at night; when the machine moves like this, something is wrong</span></li>
+              <li><span class="en-only"><strong>Data available today</strong> · cameras, sensors, machine logs, existing systems. Where none exists, we define together what needs to be added</span></li>
+              <li><span class="en-only"><strong>The action required</strong> · notify only, stop the machine, record it elsewhere, or branch by case</span></li>
+            </ul>
+
+            
+            <h3 class="en-only">What a follow-up action can be</h3>
+            
+            <p class="en-only">A judgment does not end as a single notification. Through WebHooks and APIs it carries straight into the systems already in service.</p>
+            <ul class="sv-check-list">
+              <li><span class="en-only">SMS, email, and messenger alerts (Slack, Teams, Kakao Work)</span></li>
+              <li><span class="en-only">On-site PA announcements, strobes, and indicator lights</span></li>
+              <li><span class="en-only">Physical device control: halting or slowing equipment, interlocks, door locks, barrier gates</span></li>
+              <li><span class="en-only">Writing events into ERP, MES, CMMS, or groupware and opening tickets and work orders</span></li>
+              <li><span class="en-only">Tiered escalation, promoting to the next responder automatically when nobody answers</span></li>
+              <li><span class="en-only">Auto-extracting the relevant video clip and generating a report on why the call was made</span></li>
+            </ul>
+
+            
+            <h3 class="en-only">A worked example</h3>
+            
+            <p class="en-only">In a parking deployment, license plate recognition results arrive over a WebHook and carry through to barrier control and the payment system. A step-by-step write-up is published on our blog.</p>
+            <p style="margin-top:1.6rem">
+              <a href="/en/blog/webhook-agentic-ai-parking-automation-guide.html" class="sv-more">
+                <span class="en-only">Read the WebHook automation guide</span>
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ============ 구축 방식 ============ -->
+      <section class="sv-tabpanel sv-section" data-tab="build" id="build">
+        <div class="sv-wrap">
+
+          <div class="sv-head sv-fade">
+            <div class="sv-eyebrow">How It's Built</div>
+            
+            <h2 class="en-only">How a solution is built</h2>
+            
+            <p class="en-only">No solution is developed from scratch. The NOX NVR/VMS already gathers and stores the video and data; on top of it we wire <strong>connectors</strong> for whatever else the site produces, an <strong>AI runtime</strong> that judges the situation, and an <strong>action engine</strong> that carries out the follow-up. What differs per site is limited to the judgment criteria and the action scenarios.</p>
+          </div>
+
+          <div class="sv-flow">
+            <div class="sv-flow-card sv-fade">
+              <div class="sv-flow-step-no">Layer 01</div>
+              
+              <h3 class="en-only">Connectors</h3>
+              
+              <p class="en-only">The NOX NVR/VMS already holds the video. Connectors add everything else, including machine logs and sensors in whatever protocol and cadence they arrive, without replacing installed equipment, normalizing units and aligning it onto one timeline.</p>
+              <div class="sv-flow-tags">
+                <span>ONVIF · RTSP</span><span>Modbus · MQTT</span><span class="en-only">Serial · PLC</span><span class="en-only">File &amp; DB logs</span><span>REST API</span>
+              </div>
+            </div>
+            <div class="sv-flow-arrow" aria-hidden="true"></div>
+
+            <div class="sv-flow-card sv-fade">
+              <div class="sv-flow-step-no">Layer 02</div>
+              
+              <h3 class="en-only">AI runtime</h3>
+              
+              <p class="en-only">Vision AI detects first; a VLM or LLM agent reads the context and makes the final call. Models can be swapped or added per site, and inference runs on your own hardware by default.</p>
+              <div class="sv-flow-tags">
+                <span>Vision AI</span><span>VLM</span><span>LLM Agent</span><span class="en-only">On-site inference</span><span class="en-only">Swappable models</span>
+              </div>
+            </div>
+            <div class="sv-flow-arrow" aria-hidden="true"></div>
+
+            <div class="sv-flow-card sv-fade">
+              <div class="sv-flow-step-no">Layer 03</div>
+              
+              <h3 class="en-only">Action engine</h3>
+              
+              <p class="en-only">Picks and runs the right follow-up from the actions you defined. Conditional branching, tiered escalation, and promotion on no-response are all part of the scenario.</p>
+              <div class="sv-flow-tags">
+                <span>WebHook</span><span class="en-only">Alerts · PA</span><span class="en-only">Device control</span><span class="en-only">ERP · MES</span><span class="en-only">Escalation</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============ 감지형 vs 실행형 (탭과 무관하게 항상 노출) ============
+           홈에서 옮겨 온 비교표. 이 페이지의 유일한 graphite 밴드. -->
+      <section class="sv-band" id="compare">
+        <div class="sv-wrap">
+          <div class="sv-head sv-fade">
+            <div class="sv-eyebrow">Detection vs Execution</div>
+            
+            <h2 class="en-only">Detection-only AI versus execution AI</h2>
+            
+            <p class="en-only">When a system only sends detection alerts, a person has to handle every follow-up, so nights, weekends and staffing gaps stay uncovered. Execution AI looks at video and sensor data together, judges by context to filter out false alarms, and carries out the defined follow-up.</p>
+          </div>
+
+          <div class="sv-compare-wrap sv-fade">
+            <table class="sv-compare">
+              <caption><span class="en-only">Typical AI monitoring compared with YIYOL AI automation</span></caption>
+              <thead>
+                <tr>
+                  <th scope="col"><span class="en-only">Item</span></th>
+                  <th scope="col"><span class="en-only">Typical AI monitoring</span></th>
+                  <th scope="col" class="is-yiyol"><span class="en-only">YIYOL AI automation</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><span class="en-only">Role</span></th>
+                  <td><span class="sv-tk"><span class="en-only">Typical AI monitoring</span></span><span class="en-only">Detects and sends a notification</span></td>
+                  <td class="is-yiyol"><span class="sv-tk"><span class="en-only">YIYOL AI automation</span></span><span class="en-only">Judges the situation and executes the follow-up</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="en-only">Data handled</span></th>
+                  <td><span class="sv-tk"><span class="en-only">Typical AI monitoring</span></span><span class="en-only">Mostly video</span></td>
+                  <td class="is-yiyol"><span class="sv-tk"><span class="en-only">YIYOL AI automation</span></span><span class="en-only">Video + unstructured sensors + machine logs + external systems</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="en-only">How it decides</span></th>
+                  <td><span class="sv-tk"><span class="en-only">Typical AI monitoring</span></span><span class="en-only">Predefined rules and object classes</span></td>
+                  <td class="is-yiyol"><span class="sv-tk"><span class="en-only">YIYOL AI automation</span></span><span class="en-only">Vision AI results re-read in context by a VLM / LLM agent</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="en-only">Irregular situations</span></th>
+                  <td><span class="sv-tk"><span class="en-only">Typical AI monitoring</span></span><span class="en-only">Missed if no rule covers it</span></td>
+                  <td class="is-yiyol"><span class="sv-tk"><span class="en-only">YIYOL AI automation</span></span><span class="en-only">Recognizes situations described in plain language</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="en-only">The human's role</span></th>
+                  <td><span class="sv-tk"><span class="en-only">Typical AI monitoring</span></span><span class="en-only">Reviews every alert and acts manually</span></td>
+                  <td class="is-yiyol"><span class="sv-tk"><span class="en-only">YIYOL AI automation</span></span><span class="en-only">Handles exceptions only; the rest runs itself</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="en-only">What you're left with</span></th>
+                  <td><span class="sv-tk"><span class="en-only">Typical AI monitoring</span></span><span class="en-only">An event log</span></td>
+                  <td class="is-yiyol"><span class="sv-tk"><span class="en-only">YIYOL AI automation</span></span><span class="en-only">A record of actions taken, with the reasoning behind each</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><span class="en-only">Where data lives</span></th>
+                  <td><span class="sv-tk"><span class="en-only">Typical AI monitoring</span></span><span class="en-only">Often assumes upload to the cloud</span></td>
+                  <td class="is-yiyol"><span class="sv-tk"><span class="en-only">YIYOL AI automation</span></span><span class="en-only">Video and data stay on your own hardware (on-prem)</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 도입 절차 (탭과 무관하게 항상 노출) ============ -->
+      <section class="sv-section" id="adopt">
+        <div class="sv-wrap">
+          <div class="sv-head sv-fade">
+            <div class="sv-eyebrow">Adoption</div>
+            
+            <h2 class="en-only">How adoption proceeds</h2>
+            
+            <p class="en-only">Before any product is presented, we establish with you which situation is the problem and what should happen when it occurs.</p>
+          </div>
+
+          <ol class="sv-steps sv-fade">
+            <li class="sv-step">
+              <span class="sv-step-no">01</span>
+              <h3 class="en-only">Define the problem</h3>
+              
+              <p class="en-only">Work with your operators to pin down which situations must be caught, and what should happen when they are.</p>
+            </li>
+            <li class="sv-step">
+              <span class="sv-step-no">02</span>
+              <h3 class="en-only">Prove it</h3>
+              
+              <p class="en-only">Accuracy is validated against your real data. The false-positive and miss rates are reviewed before any commitment.</p>
+            </li>
+            <li class="sv-step">
+              <span class="sv-step-no">03</span>
+              <h3 class="en-only">Build &amp; integrate</h3>
+              
+              <p class="en-only">Connect cameras, sensors, machines, and back-office systems, then define and automate the follow-up per situation.</p>
+            </li>
+            <li class="sv-step">
+              <span class="sv-step-no">04</span>
+              <h3 class="en-only">Operate &amp; improve</h3>
+              
+              <p class="en-only">Feed real misses and false alarms back in, and keep refining both the judgment criteria and the action scenarios.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ 적용 산업 (탭과 무관하게 항상 노출) ============ -->
+      <section class="sv-section alt">
+        <div class="sv-wrap">
+          <div class="sv-head sv-fade">
+            <div class="sv-eyebrow">By Industry</div>
+            
+            <h2 class="en-only">Where we work</h2>
+            
+            <p class="en-only">The industry changes; the structure does not. Gather the site's data, let AI judge, run the defined action.</p>
+          </div>
+          <div class="sv-case-grid">
+            <div class="sv-case-card sv-fade">
+              
+              <h4 class="en-only">Manufacturing</h4>
+              
+              <p class="en-only">Line anomalies, work-standard compliance, automatic quality records</p>
+            </div>
+            <div class="sv-case-card sv-fade">
+              
+              <h4 class="en-only">Logistics</h4>
+              
+              <p class="en-only">Picking errors, forklift safety, automated dock-area monitoring</p>
+            </div>
+            <div class="sv-case-card sv-fade">
+              
+              <h4 class="en-only">Energy &amp; plants</h4>
+              
+              <p class="en-only">Cross-vendor sensor judgment, predictive maintenance, unmanned-site intrusion</p>
+            </div>
+            <div class="sv-case-card sv-fade">
+              
+              <h4 class="en-only">Public sector</h4>
+              
+              <p class="en-only">On-prem AI automation where data must never leave the premises</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- CTA -->
+    <section class="sv-cta">
+      
+      <h2 class="en-only">Problems not listed here</h2>
+      
+      <p class="en-only">Your problem is not bent to fit a package. Tell us what is happening on site and we will review feasibility first and give you a straight answer.</p>
+      <div class="sv-hero-cta">
+        <a href="/en/contact/" class="sv-btn sv-btn-primary">
+          <span class="en-only">Tell us your problem</span>
+        </a>
+        <a href="/en/products/" class="sv-btn sv-btn-ghost">
+          <span class="en-only">See the platform</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="/en/company/"><span class="en-only">Company</span></a>
+            <a href="/en/products/"><span class="en-only">Products</span></a>
+            <a href="/en/services/"><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="en-only">API Docs</span></a>
+            <a href="/en/blog/"><span class="en-only">Blog</span></a>
+            <a href="/en/contact/"><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          
+          <span class="en-only">Business Registration 186-34-01502</span>
+          
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="/assets/js/i18n.js?v=6"></script>
+    <script src="/assets/js/yiyol-tabs.js?v=2"></script>
+  </body>
+</html>
