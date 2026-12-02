@@ -4,6 +4,18 @@
     "description": "Technical notes from YIYOL on NVR/VMS software, video security, and AI automation: development logs, integration guides, and calculators for NOX NVR.",
     "keywords": ["NVR", "VMS", "video security", "AI automation", "Agentic AI", "NOX NVR"]
   },
+  "apartment-cctv-relay-server-nvr-load": {
+    "title": "Offloading an Apartment Control-Room NVR with NOX Relay Server",
+    "description": "Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR.",
+    "keywords": ["apartment CCTV", "NVR load", "VMS offloading", "media relay server", "guard post CCTV", "resident CCTV app", "NOX Relay Server"],
+    "faq": [
+      ["Do I have to replace my existing NVR/VMS to use NOX Relay Server?", "No. NOX Relay Server runs on its own without a NOX NVR and connects to cameras directly by RTSP address or ONVIF. Whatever brand your NVR/VMS is, recording and monitoring stay where they are, and only live viewing by guard posts and residents moves to the relay."],
+      ["Does the license cost rise as more residents watch?", "No. Licensing is based on the number of registered channels; viewers and RTSP access accounts are not counted. What grows with viewers is the relay's outbound bandwidth, so the hardware and the complex's internet upload are sized for the number of concurrent viewers."],
+      ["Doesn't adding a relay increase the load on the cameras?", "Each camera gets only one added connection, from the relay. Even when guard posts and dozens of residents watch the same camera, it carries one connection. A camera nobody is watching is not pulled; the relay only checks its connection every 60 seconds."],
+      ["If the relay stops, does recording stop too?", "No. The NVR/VMS keeps receiving directly from the cameras for recording and monitoring, while the relay stores no video and handles live delivery only. Conversely, with cameras registered directly as sources, guard-post live video continues while the NVR/VMS restarts or is serviced."],
+      ["How do I limit which cameras residents can see?", "With group viewing rights. Put only shared-area cameras such as the playground and parking in the residents group; disabling an account or removing it from the group ends its live viewing at once. Camera addresses and credentials are never shown to viewers, and viewing start and end are kept in the audit log."]
+    ]
+  },
   "onvif-camera-retain-nvr-swap": {
     "title": "Keep Your IP Cameras and Replace Only the NVR: How to Make the Proposal",
     "description": "Keep existing ONVIF cameras and replace only the NVR: camera checks, auto and IP discovery, channel and stream setup, client wording, and common fixes.",

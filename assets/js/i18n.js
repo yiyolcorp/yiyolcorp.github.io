@@ -10,6 +10,12 @@
     return 'en';
   }
 
+  // 언어별 URL 이 따로 있는 경로 (scripts/build_i18n.py 의 PAGES 와 블로그)
+  var SPLIT_PATHS = ['/', '/products/', '/services/', '/solutions/', '/company/', '/contact/', '/blog/'];
+  function isSplitPath(path) {
+    return SPLIT_PATHS.indexOf(path) !== -1 || (path.indexOf('/blog/') === 0 && /\.html$/.test(path));
+  }
+
   // 언어별 URL 이 따로 있는 페이지(/en/blog/ 등)는 <html data-lang-fixed> 로 언어가 고정된다.
   var FIXED_LANG = document.documentElement.getAttribute('data-lang-fixed');
 
@@ -50,11 +56,17 @@
     var langSwitch = document.querySelector('.lang-switch');
     if (langSwitch) langSwitch.classList.remove('active');
 
-    // 블로그는 언어별 URL 이 따로 있으므로 링크도 선택한 언어 쪽으로 돌린다.
+    // 홈·제품·서비스·솔루션·회사·문의·블로그는 언어별 URL 이 따로 있으므로,
+    // 언어를 토글하는 페이지(nox/* 등)의 링크도 선택한 언어 쪽으로 돌린다.
     if (!FIXED_LANG) {
-      document.querySelectorAll('a[href^="/blog/"], a[href^="/en/blog/"]').forEach(function (a) {
-        var path = a.getAttribute('href').replace(/^\/en\/blog\//, '/blog/');
-        a.setAttribute('href', lang === 'en' ? '/en' + path : path);
+      document.querySelectorAll('a[href]').forEach(function (a) {
+        var url;
+        try { url = new URL(a.getAttribute('href'), location.href); } catch (e) { return; }
+        if (url.origin !== location.origin) return;
+        var path = url.pathname.replace(/^\/en(?=\/)/, '');
+        if (!isSplitPath(path)) return;
+        url.pathname = lang === 'en' ? '/en' + path : path;
+        a.setAttribute('href', url.pathname + url.search + url.hash);
       });
     }
   }

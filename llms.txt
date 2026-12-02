@@ -75,12 +75,12 @@ NOX NVR/VMS의 REST API 를 공개 문서로 제공합니다. 서비스 15개 ·
 - [라이선스](https://yiyol.com/api/license-service-api.html) (`/license`) · [Frontend BFF](https://yiyol.com/api/frontend-bff-api.html) (`/bff`) · [프록시](https://yiyol.com/api/proxy-service-api.html) (`/proxy`)
 
 ## 차별점
-- **실행까지 담당** · 일반 AI 관제가 알림 단계에서 종료되는 것과 달리, NOX는 후속조치를 자동 실행하고 판단 근거를 함께 기록
+- **실행까지 담당** · 감지 알림에 그치지 않고 정해 둔 후속조치를 자동 실행하며, 판단 근거를 함께 기록
 - **비정형 센서 통합** · 규격이 상이한 센서·설비 로그·외부 시스템을 함께 판단에 사용
 - **규칙 외 상황 인식** · VLM·LLM Agent가 자연어로 정의한 상황까지 맥락 기반으로 판단
 - **기반·응용 전 계층 자체 개발** · 영상을 저장·관리하는 NOX NVR/VMS와 그 위의 AI 판단·액션 엔진까지 직접 개발해 현장 요구에 코드 수준에서 대응
 - **자연어 영상 검색** · 사고 이후 영상을 순차 확인하지 않고 자연어 문장으로 조회하며, 미색인 과거 구간도 온디맨드 색인 후 검색
-- **무중단 녹화** · n:1 페일오버로 대기 장비가 인계하며, 복귀 후 장애 기간 영상을 원 장비 타임라인으로 회수·병합
+- **녹화 이중화** · n:1 페일오버로 대기 장비가 인계하며, 복귀 후 장애 기간 영상을 원 장비 타임라인으로 회수·병합
 - **데이터 주권** · 수집·판단·실행 전 과정 온프레미스 기본, 클라우드 전송이 불가한 환경에서도 도입 가능
 
 ## 도입 절차
@@ -95,6 +95,7 @@ NOX NVR/VMS의 REST API 를 공개 문서로 제공합니다. 서비스 15개 ·
 ## 기술 블로그 — 글 목록
 답변 엔진이 개별 글을 직접 인용할 수 있도록 전체 목록을 둔다. 전 글 한국어 원문이며, 영어판은 아래 "Technical blog — English editions" 에 별도 URL 로 있다.
 
+- [아파트 관제센터 NVR이 버거울 때 — 초소·입주민 라이브를 NOX 릴레이 서버로 나누는 법](https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html) (2026-12-02) — 아파트 경비 초소와 입주민 앱이 관제센터 NVR/VMS에서 라이브를 끌어갈 때의 부하를 카메라 160대 단지 예시로 계산하고, NOX 릴레이 서버로 라이브만 떼어 내 녹화·관제와 장애 범위를 나누는 구성, 입주민 공개 권한 관리, 도입 절차를 정리했습니다.
 - [기존 IP 카메라는 그대로 두고 NVR만 바꾸는 교체 제안 방법](https://yiyol.com/blog/onvif-camera-retain-nvr-swap.html) (2026-12-01) — 기존 ONVIF 카메라를 그대로 두고 NVR만 교체하자고 제안할 때의 현장 절차. 카메라 조건 확인, 자동·IP 검색, 채널과 스트림 등록, 발주처 설명 문장과 막히는 지점의 해결 방법을 담았습니다.
 - [관리자 비밀번호를 넘기지 않는 원격 지원 — NOX 원격 지원 기능 정리](https://yiyol.com/blog/nox-remote-support.html) (2026-11-26) — NVR 원격 지원을 받을 때 관리자 비밀번호를 알려 주지 않아도 되는 방법을 정리했습니다. 켤 때만 열리는 경로, 2분짜리 일회용 비밀번호, 조회 전용, 감사 로그까지 실제 화면으로 설명합니다.
 - [관제요원 1명이 CCTV 300대를 볼 때 — AI 이벤트 팝업 관제로 바꾸는 법](https://yiyol.com/blog/cctv-ai-event-popup-monitoring.html) (2026-11-17) — 창녕군의 AI 자동 표출 관제 사례로 본 이벤트 팝업 관제의 세 단계(감지·표출·처리 기록)와 오탐 줄이기, 멀티 모니터 구성, 1,500대 규모 구성과 도입 전 점검표를 정리했습니다.
@@ -112,9 +113,20 @@ NOX NVR/VMS의 REST API 를 공개 문서로 제공합니다. 서비스 15개 ·
 - [NVR/VMS 국정원 보안요구사항 V3.0 인증 가이드](https://yiyol.com/blog/nis-security-requirements-v3-guide.html) (2026-04-01) — 영상정보처리기기에 적용되는 7대 보안기능 요구사항, 보안기능확인서 발급 5단계, 비용·기간과 준비 체크리스트.
 - [CCTV 녹화 저장 용량 계산기](https://yiyol.com/blog/storage-calculator.html) (2026-03-29) — 카메라 수·해상도·녹화 시간으로 필요한 저장 용량과 보관 기간을 산출하는 계산 도구.
 
+## English pages
+English editions of the main pages, each at its own URL (/en/). Korean originals are at the same path without /en/.
+
+- [NOX NVR/VMS Software and AI Automation | YIYOL](https://yiyol.com/en/) — YIYOL builds two things: NOX NVR/VMS, software that records and manages video, and AI automation, system integration and site-specific features built on NOX. Video and data always stay on your own hardware (on-prem).
+- [NOX Products — NVR/VMS Software, Relay Server, Export Server, Mobile | YIYOL](https://yiyol.com/en/products/) — NOX delivers recording (NVR), unified monitoring (VMS) and AI video analytics in one piece of software, plus NOX Relay Server, Export Server and Mobile. Public installer download, four cameras free, 16-channel 30-day evaluation. Video stays on-prem.
+- [Services — Custom Development on NOX | YIYOL](https://yiyol.com/en/services/) — We build what each site needs on top of NOX NVR/VMS: AI analytics and automation, integration with ERP, MES, PLC and other systems, site-specific UI and features, and OEM and white-label development.
+- [AI Solutions — From Process Anomaly Detection to Automated Follow-up | YIYOL](https://yiyol.com/en/solutions/) — Process anomaly detection and response, unstructured sensor data analysis, video-based safety and security automation, and custom automation. AI judges and carries out follow-up actions on the video and data NOX NVR/VMS stores and manages.
+- [About YIYOL — NOX NVR/VMS and the AI Automation Built on It](https://yiyol.com/en/company/) — YIYOL builds two things: NOX NVR/VMS, which records and manages video, and automation solutions in which AI judges and carries out follow-up actions on top of it. We develop both ourselves, and data stays on the customer's hardware.
+- [Contact YIYOL — Product, Development and Partnership Inquiries](https://yiyol.com/en/contact/) — Contact YIYOL about adopting NOX NVR/VMS and our other products, custom development on NOX, OEM and partnerships, or quotes and purchasing. Request a NOX evaluation license (up to 16 channels, 30 days) through this form as well.
+
 ## Technical blog — English editions
 English translations of every post, each at its own URL (/en/blog/). Index: https://yiyol.com/en/blog/
 
+- [Offloading an Apartment Control-Room NVR with NOX Relay Server](https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html) (2026-12-02) — Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR.
 - [Keep Your IP Cameras and Replace Only the NVR: How to Make the Proposal](https://yiyol.com/en/blog/onvif-camera-retain-nvr-swap.html) (2026-12-01) — Keep existing ONVIF cameras and replace only the NVR: camera checks, auto and IP discovery, channel and stream setup, client wording, and common fixes.
 - [Remote Support Without Handing Over the Admin Password — A Guide to NOX Remote Support](https://yiyol.com/en/blog/nox-remote-support.html) (2026-11-26) — How to get NVR remote support without giving out the admin password: a path that opens only when switched on, a two-minute one-time code, read-only access, and the audit log, shown on real screens.
 - [When One Operator Watches 300 Cameras — Moving to AI Event Popup Monitoring](https://yiyol.com/en/blog/cctv-ai-event-popup-monitoring.html) (2026-11-17) — Using Changnyeong County's AI auto-display monitoring as a case, this post explains the three stages of event popup monitoring — detection, display, and handling records — plus cutting false alarms, multi-monitor setup, scaling to 1,500 cameras, and a pre-adoption checklist.

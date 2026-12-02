@@ -5,6 +5,10 @@ description: "SEO 최적화된 마크다운 블로그 포스트를 HTML로 렌�
 
 # Publish — 블로그 퍼블리싱 스킬
 
+> **경로 안내 (2026-12-02 변경)**: 블로그 HTML 원본은 `src/blog/` 에 있다(이 디렉터리 기준 `../../src/blog/`).
+> `blog/*.html` 과 `en/blog/*.html` 은 저장소 루트의 `make i18n` 이 원본에서 만드는 생성물이라 직접 고치지 않는다.
+> 새 글을 발행하면 `scripts/blog-en-meta.json` 에 영어 제목·설명·키워드·FAQ 를 넣고 저장소 루트에서 `make i18n` 을 돌린다.
+
 최종 마크다운 포스트를 사이트에 맞는 HTML로 변환하여 배포하고, 블로그 인덱스 페이지에 등록하는 스킬.
 
 ## 워크플로우
@@ -26,7 +30,7 @@ description: "SEO 최적화된 마크다운 블로그 포스트를 HTML로 렌�
 ### 2. 참조 파일 읽기
 
 사이트 디자인 일관성을 위해 다음을 읽는다:
-- `../index.html` — 공통 header, footer, 스타일 시스템 확인
+- `../../src/blog/index.html` — 공통 header, footer, 스타일 시스템 확인
 - 기존 HTML 포스트가 있으면 참조 (스타일 패턴 확인)
 
 ### 3. 마크다운 → HTML 변환
@@ -57,7 +61,7 @@ description: "SEO 최적화된 마크다운 블로그 포스트를 HTML로 렌�
 
 ### 4. HTML 페이지 생성
 
-`../{slug}.html`에 다음 구조의 완전한 HTML 페이지를 Write한다:
+`../../src/blog/{slug}.html`에 다음 구조의 완전한 HTML 페이지를 Write한다:
 
 ```html
 <!DOCTYPE html>
@@ -267,7 +271,7 @@ description: "SEO 최적화된 마크다운 블로그 포스트를 HTML로 렌�
   </style>
 </head>
 <body>
-  <!-- Header: ../index.html에서 동일한 header 사용 -->
+  <!-- Header: ../../src/blog/index.html에서 동일한 header 사용 -->
   <!-- Hero -->
   <section class="post-hero">
     <div class="post-hero-content">
@@ -289,7 +293,7 @@ description: "SEO 최적화된 마크다운 블로그 포스트를 HTML로 렌�
       {변환된 HTML 본문}
     </article>
   </main>
-  <!-- Footer: ../index.html에서 동일한 footer 사용 -->
+  <!-- Footer: ../../src/blog/index.html에서 동일한 footer 사용 -->
 </body>
 </html>
 ```
@@ -300,7 +304,7 @@ description: "SEO 최적화된 마크다운 블로그 포스트를 HTML로 렌�
 
 ### 6. 인덱스 카드 추가
 
-`../index.html`을 읽고 `.blog-grid` 내부의 **첫 번째 위치**에 새 블로그 카드를 삽입한다.
+`../../src/blog/index.html`을 읽고 `.blog-grid` 내부의 **첫 번째 위치**에 새 블로그 카드를 삽입한다.
 
 **카드 삽입 위치:** `<div class="blog-grid">` 바로 다음 줄
 
@@ -339,17 +343,17 @@ description: "SEO 최적화된 마크다운 블로그 포스트를 HTML로 렌�
 </a>
 ```
 
-**중복 방지:** 삽입 전에 `../index.html`에 동일한 `{slug}.html` 링크가 이미 있는지 확인한다. 있으면 기존 카드를 새 카드로 교체한다.
+**중복 방지:** 삽입 전에 `../../src/blog/index.html`에 동일한 `{slug}.html` 링크가 이미 있는지 확인한다. 있으면 기존 카드를 새 카드로 교체한다.
 
 ### 7. 최종 검증
 
-- `../{slug}.html` 파일이 생성되었는지 확인
+- `../../src/blog/{slug}.html` 파일이 생성되었는지 확인
 - `../md/{slug}.md` 파일이 복사되었는지 확인
-- `../index.html`에 새 카드가 추가되었는지 확인
+- `../../src/blog/index.html`에 새 카드가 추가되었는지 확인
 - HTML이 올바른 구조인지 확인 (DOCTYPE, 닫는 태그 등)
 
 ## 품질 기준
-- HTML이 `../index.html` 및 기존 HTML 포스트와 시각적 일관성을 유지
+- HTML이 `../../src/blog/index.html` 및 기존 HTML 포스트와 시각적 일관성을 유지
 - Google Analytics 태그가 포함됨
 - Open Graph 메타 태그가 올바르게 설정됨
 - canonical URL이 `https://yiyol.com/blog/{slug}.html`로 설정됨

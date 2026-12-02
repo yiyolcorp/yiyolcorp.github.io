@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<!-- 생성 파일 — 원본은 src/blog/apartment-cctv-relay-server-nvr-load.html. 고친 뒤 make i18n -->
+<html lang="en" data-lang-fixed="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CKJ4GX2KHS');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Offloading an Apartment Control-Room NVR with NOX Relay Server - YIYOL Blog</title>
+
+  <meta name="description" content="Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR." />
+  <meta name="keywords" content="apartment CCTV,NVR load,VMS offloading,media relay server,guard post CCTV,resident CCTV app,NOX Relay Server" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html" />
+  <meta property="og:title" content="Offloading an Apartment Control-Room NVR with NOX Relay Server — YIYOL" />
+  <meta property="og:description" content="Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR." />
+  <meta property="og:image" content="https://yiyol.com/img/og/nox-products.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Offloading an Apartment Control-Room NVR with NOX Relay Server — YIYOL" />
+  <meta property="og:site_name" content="YIYOL" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="article:published_time" content="2026-12-02" />
+  <meta property="article:modified_time" content="2026-12-02" />
+  <meta property="article:publisher" content="https://yiyol.com/" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Offloading an Apartment Control-Room NVR with NOX Relay Server — YIYOL" />
+  <meta name="twitter:description" content="Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR." />
+  <meta name="twitter:image" content="https://yiyol.com/img/og/nox-products.jpg" />
+
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html" />
+  <link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html" />
+  <link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html" />
+  <!-- hreflang:end -->
+  <link rel="canonical" href="https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Offloading an Apartment Control-Room NVR with NOX Relay Server",
+      "description": "Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR.",
+      "url": "https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html",
+      "image": "https://yiyol.com/img/og/nox-products.jpg",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Organization",
+        "name": "YIYOL",
+        "url": "https://yiyol.com/company/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "YIYOL",
+        "url": "https://yiyol.com",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://yiyol.com/assets/yiyol-logo.png",
+          "width": 1024,
+          "height": 1024
+        }
+      },
+      "keywords": [
+        "apartment CCTV",
+        "NVR load",
+        "VMS offloading",
+        "media relay server",
+        "guard post CCTV",
+        "resident CCTV app",
+        "NOX Relay Server"
+      ],
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html"
+      },
+      "translationOfWork": {
+        "@id": "https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html"
+      }
+    }
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "YIYOL",
+          "item": "https://yiyol.com/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://yiyol.com/en/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Offloading an Apartment Control-Room NVR with NOX Relay Server",
+          "item": "https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html"
+        }
+      ]
+    }
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I have to replace my existing NVR/VMS to use NOX Relay Server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. NOX Relay Server runs on its own without a NOX NVR and connects to cameras directly by RTSP address or ONVIF. Whatever brand your NVR/VMS is, recording and monitoring stay where they are, and only live viewing by guard posts and residents moves to the relay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the license cost rise as more residents watch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Licensing is based on the number of registered channels; viewers and RTSP access accounts are not counted. What grows with viewers is the relay's outbound bandwidth, so the hardware and the complex's internet upload are sized for the number of concurrent viewers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Doesn't adding a relay increase the load on the cameras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each camera gets only one added connection, from the relay. Even when guard posts and dozens of residents watch the same camera, it carries one connection. A camera nobody is watching is not pulled; the relay only checks its connection every 60 seconds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "If the relay stops, does recording stop too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The NVR/VMS keeps receiving directly from the cameras for recording and monitoring, while the relay stores no video and handles live delivery only. Conversely, with cameras registered directly as sources, guard-post live video continues while the NVR/VMS restarts or is serviced."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I limit which cameras residents can see?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With group viewing rights. Put only shared-area cameras such as the playground and parking in the residents group; disabling an account or removing it from the group ends its live viewing at once. Camera addresses and credentials are never shown to viewers, and viewing start and end are kept in the audit log."
+          }
+        }
+      ]
+    }
+  </script>
+
+  <!-- Fonts & CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/blog.css?v=4" />
+  <style>
+    /* Relay post figures — same drawing language as the NOX Relay section of /products/.
+       Drawn at the article width; below 640px each drawing scrolls inside its frame. */
+    .relay-usecase-fig{margin:var(--space-lg) 0;border:var(--rule-hair) solid var(--color-rule);border-radius:var(--radius-card);background:var(--color-paper-2);overflow:hidden}
+    .relay-usecase-scroll{overflow-x:auto;padding:var(--space-xs) var(--space-sm) var(--space-sm)}
+    .relay-usecase{display:block;width:100%;min-width:640px;height:auto}
+    .post-article .relay-usecase-fig figcaption{margin:0;padding:var(--space-2xs) var(--space-sm);border-top:var(--rule-hair) solid var(--color-rule);font-size:var(--text-xs);line-height:1.6;color:var(--color-muted);text-align:left}
+    .relay-usecase-panel+.relay-usecase-panel{border-top:var(--rule-hair) solid var(--color-rule)}
+    .post-article p.relay-usecase-k{display:flex;align-items:center;gap:var(--space-2xs);max-width:none;margin:0;padding:var(--space-sm) var(--space-sm) 0;font-size:var(--text-sm);font-weight:500;line-height:1.5;color:var(--color-ink)}
+    .relay-usecase-k::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--color-accent);flex:none}
+    .relay-usecase-k--before::before{background:var(--color-danger)}
+    .relay-usecase .uc-zone rect{fill:var(--color-paper);stroke:var(--color-rule-strong);stroke-width:1}
+    .relay-usecase .uc-card rect,.relay-usecase .uc-card-plain{fill:var(--color-paper-2);stroke:var(--color-rule-strong);stroke-width:1}
+    .relay-usecase .uc-card-load{fill:var(--color-paper);stroke:var(--color-danger);stroke-width:1.5}
+    .relay-usecase .uc-card-warn{fill:var(--color-paper);stroke:var(--color-danger);stroke-width:1;stroke-dasharray:5 4}
+    .relay-usecase .uc-lens,.relay-usecase .uc-lens-c{fill:none;stroke:var(--color-accent);stroke-width:1.5}
+    .relay-usecase .uc-wire,.relay-usecase .uc-wire path{fill:none;stroke:var(--color-accent);stroke-width:1.5;stroke-linejoin:round}
+    .relay-usecase path.uc-wire.uc-wire--net{stroke-dasharray:5 5}
+    .relay-usecase path.uc-wire.uc-wire--load{stroke:var(--color-danger);stroke-width:2.5}
+    .relay-usecase .uc-dot circle{fill:var(--color-accent)}
+    .relay-usecase .uc-core{fill:var(--color-accent)}
+    .relay-usecase .uc-phone rect{fill:var(--color-graphite)}
+    .relay-usecase .uc-screen rect{fill:var(--color-graphite-rule)}
+    .relay-usecase .uc-meter{fill:var(--color-rule)}
+    .relay-usecase .uc-meter-high{fill:var(--color-danger)}
+    .relay-usecase .uc-meter-low{fill:var(--color-accent)}
+    .relay-usecase text{font-family:var(--font-body);font-size:13px;fill:var(--color-ink-2);dominant-baseline:middle}
+    .relay-usecase .uc-zone-k text{font-family:var(--font-display);font-size:15px;font-weight:600;fill:var(--color-ink)}
+    .relay-usecase .uc-title,.relay-usecase text.uc-title{font-family:var(--font-display);font-size:17px;font-weight:600;fill:var(--color-ink)}
+    .relay-usecase .uc-title--sm,.relay-usecase text.uc-title--sm{font-size:15px}
+    .relay-usecase .uc-muted text{fill:var(--color-muted);font-size:12px}
+    .relay-usecase .uc-warn text{fill:var(--color-danger)}
+    .relay-usecase .uc-mono,.relay-usecase text.uc-mono{font-family:var(--font-mono);font-size:11px;letter-spacing:0.06em;fill:var(--color-muted)}
+    .relay-usecase .uc-core-text text{fill:var(--color-accent-ink)}
+    .relay-usecase .uc-core-text text.uc-soft{opacity:0.8;font-size:12px}
+    .relay-usecase .uc-pill rect{fill:var(--color-paper);stroke:var(--color-accent-hair);stroke-width:1}
+    .relay-usecase .uc-pill text{font-family:var(--font-mono);font-size:11px;letter-spacing:0.02em;fill:var(--color-accent)}
+    .relay-usecase .uc-pill--warn rect{stroke:var(--color-danger)}
+    .relay-usecase .uc-pill--warn text{fill:var(--color-danger)}
+    .relay-usecase .uc-tag rect{fill:var(--color-paper);stroke-width:1}
+    .relay-usecase .uc-tag text{font-size:11px;font-weight:500}
+    .relay-usecase .uc-tag--warn rect{stroke:var(--color-danger)}
+    .relay-usecase .uc-tag--warn text{fill:var(--color-danger)}
+    .relay-usecase .uc-tag--gain rect{fill:var(--color-accent-wash);stroke:var(--color-accent-hair)}
+    .relay-usecase .uc-tag--gain text{fill:var(--color-accent)}
+    /* charts */
+    .relay-chart .ch-ops{fill:var(--color-ink-2)}
+    .relay-chart .ch-post{fill:var(--color-accent)}
+    .relay-chart .ch-res{fill:var(--color-accent-bright)}
+    .relay-chart text.ch-in{fill:var(--color-paper);font-weight:500}
+    .relay-chart text.ch-in-dark{fill:var(--color-ink);font-weight:500}
+    .relay-chart text.ch-row{font-weight:600;fill:var(--color-ink)}
+    .relay-chart text.ch-total{font-family:var(--font-mono);font-weight:500;fill:var(--color-ink)}
+    .relay-chart text.ch-warn{fill:var(--color-danger)}
+    .relay-chart text.ch-accent{fill:var(--color-accent)}
+    .relay-chart text.ch-note{fill:var(--color-ink-2);font-weight:500}
+    .relay-chart text.ch-big{font-family:var(--font-display);font-weight:600}
+    .relay-chart .ch-bracket{fill:none;stroke:var(--color-ink-2);stroke-width:1}
+    .relay-chart .ch-grid{stroke:var(--color-rule);stroke-width:1}
+    .relay-chart .ch-area{fill:var(--color-bright-wash-2)}
+    .relay-chart .ch-line-before{fill:none;stroke:var(--color-danger);stroke-width:2.5;stroke-linejoin:round}
+    .relay-chart .ch-line-after{stroke:var(--color-accent);stroke-width:2.5}
+    .relay-chart .ch-peak{fill:var(--color-danger)}
+    .relay-chart .ch-panel{fill:var(--color-paper);stroke:var(--color-rule-strong);stroke-width:1}
+    .relay-chart .ch-fan path{stroke:var(--color-accent);stroke-width:0.8;opacity:0.55}
+    .relay-chart .ch-fan-warn path{stroke:var(--color-danger);stroke-width:0.8;opacity:0.55}
+    .relay-chart .ch-viewer circle{fill:var(--color-ink-2)}
+    .relay-chart .st rect{stroke-width:1}
+    .relay-chart .st-ok rect{fill:var(--color-accent-wash);stroke:var(--color-accent-hair)}
+    .relay-chart .st-ok text{fill:var(--color-accent);font-weight:500}
+    .relay-chart .st-warn rect{fill:var(--color-paper);stroke:var(--color-danger);stroke-dasharray:4 3}
+    .relay-chart .st-warn text{fill:var(--color-danger);font-weight:500}
+    .relay-chart .st-stop rect{fill:var(--color-danger);stroke:var(--color-danger)}
+    .relay-chart .st-stop text{fill:var(--color-accent-ink);font-weight:500}
+  </style>
+</head>
+<body class="yl">
+  <!-- Header -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="/en/" class="site-nav-brand">
+          <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
+        </a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="/en/company/"><span class="en-only">Company</span></a></li>
+            <li><a href="/en/products/"><span class="en-only">Products</span></a></li>
+            <li><a href="/en/services/"><span class="en-only">Services</span></a></li>
+            <li><a href="/en/blog/" class="nav-active"><span class="en-only">Blog</span></a></li>
+            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="en-only">For home &amp; shop</span><span aria-hidden="true"> ↗</span></a></li>
+            <li><a href="/en/contact/" class="nav-cta"><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">English</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+  <!-- Hero -->
+  <section class="post-hero">
+    <div class="post-hero-content">
+      <nav class="post-breadcrumb">
+        <a href="/en/">YIYOL</a><span>›</span><a href="/en/blog/"><span class="en-only">Blog</span></a><span>›</span> <span class="en-only">Current post</span>
+      </nav>
+      <h1><span class="en-only">Offloading an Apartment Control-Room NVR with NOX Relay Server</span></h1>
+      <div class="post-meta">
+        <span class="post-meta-date">2026.12.02</span>
+        <span class="post-meta-author"><span class="en-only">By </span><a href="/en/company/">YIYOL</a></span>
+        <div class="post-tags">
+          <span class="post-tag"><span class="en-only">Apartment CCTV</span></span>
+          <span class="post-tag"><span class="en-only">Load Offloading</span></span>
+          <span class="post-tag"><span class="en-only">Media Relay</span></span>
+          <span class="post-tag"><span class="en-only">Deployment Guide</span></span>
+          <span class="post-tag">NOX</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="post-container">
+    <article class="post-article">
+      
+
+      <div class="en-only">
+      <aside class="post-summary" aria-label="Key takeaways">
+        <p class="post-summary-label">Key takeaways</p>
+        <ul>
+          <li>In many apartment complexes, the guard posts and the residents' app pull live video from the control room's NVR/VMS. Recording, monitoring and live streaming all land on one box, and the load grows with every viewer.</li>
+          <li>Working through a complex with 160 cameras, four guard posts and 100 concurrent residents, about two-thirds of the live video the NVR/VMS sends out goes to guard posts and residents who have nothing to do with recording.</li>
+          <li>Add one NOX Relay Server in the same control room and it pulls each camera once and passes it on to the posts and residents. The NVR/VMS is left with recording and monitoring, and its outbound load shrinks to a predictable size.</li>
+          <li>A rush of resident logins no longer touches recording, and guard-post live video can keep running while the NVR/VMS is under maintenance. Licensing is per channel, so more viewers cost nothing extra.</li>
+        </ul>
+      </aside>
+
+      <p>It is 8 p.m. The 16-way split screen at the parking-garage guard post freezes for a few seconds, then catches up. At the same moment, the control room is searching the recordings for a fender-bender from earlier in the day, and playback is slower than usual. The cameras are fine and the network gear shows no faults, yet it happens again every evening after people get home.</p>
+
+      <p>Follow the cause and it usually leads to one box: the control room's NVR/VMS. Besides recording every camera in the complex and feeding the video wall and operator PCs, it is also sending live video to the guard-post screens and to residents' phones. Using an apartment complex as the example, this post works out how large that load really is and shows how to steady the monitoring system by moving live viewing alone to NOX Relay Server.</p>
+
+      <h2>Four jobs the NVR/VMS carries in an apartment complex</h2>
+
+      <p>Break down what the control-room NVR/VMS does and you find four jobs of very different character.</p>
+
+      <table>
+        <thead>
+          <tr><th>Job</th><th>Who uses it</th><th>Nature of the load</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Recording every camera</td><td>The system itself</td><td>Set by camera count; steady</td></tr>
+          <tr><td>Live monitoring and recorded search</td><td>Control-room staff (video wall, operator PCs)</td><td>Set by staff and screens; steady</td></tr>
+          <tr><td>Live feeds to guard posts</td><td>Main, rear and parking posts</td><td>Grows with every post</td></tr>
+          <tr><td>Live feeds to residents</td><td>Residents' phone app</td><td>Swings widely by time of day and events</td></tr>
+        </tbody>
+      </table>
+
+      <p>The first two stay close to what was planned when the complex was built. The trouble is the last two. Each new guard post adds its share, and resident viewing is beyond the management office's control. When people check for a parking space after work, when children play outside in the afternoon, or on a day of heavy rain or snow when everyone wants to see the garage, logins arrive all at once. The point is that the box responsible for recording is also absorbing this swinging load.</p>
+
+      <!-- fig:fig1_before:en -->
+<figure class="relay-usecase-fig">
+<div class="relay-usecase-panel">
+<p class="relay-usecase-k relay-usecase-k--before"><span >Before — guard posts and the resident app pull video from the NVR/VMS</span></p>
+<div class="relay-usecase-scroll">
+<svg class="relay-usecase" viewBox="0 0 800 400" role="img" aria-labelledby="fig-before-title-en">
+<title id="fig-before-title-en" class="en-only">Before — the control-room NVR/VMS records the cameras and feeds the video wall and operator PCs, while guard posts and the resident app also pull live video from it, so all outbound load lands on one box</title>
+<g class="uc-zone"><rect x="16" y="16" width="168" height="368" rx="10" /><rect x="236" y="16" width="300" height="368" rx="10" /><rect x="604" y="16" width="180" height="172" rx="10" /><rect x="604" y="212" width="180" height="172" rx="10" /></g>
+<g class="uc-zone-k"><text  x="32" y="42">Cameras</text><text  x="252" y="42">Control room</text><text  x="620" y="42">Guard posts</text><text  x="620" y="238">Residents' phones</text></g>
+<g class="uc-card"><rect x="32" y="64" width="136" height="40" rx="6" /><rect x="32" y="116" width="136" height="40" rx="6" /><rect x="32" y="168" width="136" height="40" rx="6" /><rect x="32" y="220" width="136" height="40" rx="6" /></g>
+<g class="uc-lens"><circle cx="50" cy="84" r="5" /><circle cx="50" cy="136" r="5" /><circle cx="50" cy="188" r="5" /><circle cx="50" cy="240" r="5" /></g>
+<g class="uc-text"><text  x="64" y="84">Gates</text><text  x="64" y="136">Parking</text><text  x="64" y="188">Playground</text><text  x="64" y="240">Lobbies</text></g>
+<text class="uc-mono" x="32" y="306">ONVIF · RTSP</text>
+<g class="uc-text uc-muted"><text  x="32" y="328">Direct to every camera</text></g>
+<g class="uc-wire"><path d="M168 84 H206" /><path d="M168 136 H206" /><path d="M168 188 H206" /><path d="M168 240 H206" /><path d="M206 84 V240" /><path d="M206 108 H256" /><path d="M317 160 V176" /><path d="M455 160 V176" /></g>
+<path class="uc-wire uc-wire--load" d="M516 78 H604" />
+<path class="uc-wire uc-wire--load" d="M516 140 H556 Q566 140 566 150 V324 Q566 334 576 334 H604" />
+<g class="uc-dot"><circle cx="206" cy="108" r="3.5" /></g>
+<rect class="uc-card-load" x="256" y="56" width="260" height="104" rx="8" />
+<text class="uc-title" x="272" y="82">NVR / VMS</text>
+<g class="uc-text"><text  x="272" y="108">Recording + monitoring + live</text></g>
+<g class=" uc-tag uc-tag--warn"><rect x="385" y="72" width="119" height="20" rx="4" /><text x="445" y="82" text-anchor="middle">Carries live feeds</text></g>
+<g class="uc-text uc-muted"><text  x="272" y="138">Load</text></g>
+<rect class="uc-meter" x="304" y="134" width="196" height="8" rx="4" />
+<rect class="uc-meter-high" x="304" y="134" width="188" height="8" rx="4" />
+<g class="uc-card"><rect x="256" y="176" width="122" height="36" rx="6" /><rect x="394" y="176" width="122" height="36" rx="6" /></g>
+<g class="uc-text"><text  x="317" y="194" text-anchor="middle">Video wall</text><text  x="455" y="194" text-anchor="middle">Operator PCs</text></g>
+<rect class="uc-card-warn" x="256" y="244" width="260" height="116" rx="8" />
+<g class="uc-text uc-warn"><text  x="272" y="274">Every added post or resident</text><text  x="272" y="298">adds outbound load on the NVR/VMS</text></g>
+<g class="uc-text uc-muted"><text  x="272" y="334">Recording, monitoring, live on one box</text></g>
+<g class="uc-card"><rect x="620" y="60" width="46" height="36" rx="6" /><rect x="671" y="60" width="46" height="36" rx="6" /><rect x="722" y="60" width="46" height="36" rx="6" /></g>
+<g class="uc-text"><text  x="643" y="78" text-anchor="middle">Main</text><text  x="694" y="78" text-anchor="middle">Rear</text><text  x="745" y="78" text-anchor="middle">Park</text></g>
+<g class="uc-text uc-warn"><text  x="620" y="124">From the NVR/VMS</text></g>
+<g class="uc-text uc-muted"><text  x="620" y="148">+1 NVR session per post</text></g>
+<g class=" uc-pill uc-pill--warn"><rect x="537" y="68" width="47" height="20" rx="10" /><text x="560" y="78" text-anchor="middle">Posts</text></g>
+<g class=" uc-pill uc-pill--warn"><rect x="531" y="230" width="71" height="20" rx="10" /><text x="566" y="240" text-anchor="middle">Residents</text></g>
+<g class="uc-phone"><rect x="620" y="252" width="30" height="54" rx="6" /><rect x="656" y="252" width="30" height="54" rx="6" /></g>
+<g class="uc-screen"><rect x="624" y="259" width="10" height="10" rx="1.5" /><rect x="635" y="259" width="10" height="10" rx="1.5" /><rect x="624" y="272" width="10" height="10" rx="1.5" /><rect x="635" y="272" width="10" height="10" rx="1.5" /><rect x="624" y="285" width="10" height="10" rx="1.5" /><rect x="635" y="285" width="10" height="10" rx="1.5" /><rect x="660" y="259" width="10" height="10" rx="1.5" /><rect x="671" y="259" width="10" height="10" rx="1.5" /><rect x="660" y="272" width="10" height="10" rx="1.5" /><rect x="671" y="272" width="10" height="10" rx="1.5" /><rect x="660" y="285" width="10" height="10" rx="1.5" /><rect x="671" y="285" width="10" height="10" rx="1.5" /></g>
+<text class="uc-title uc-title--sm" x="698" y="270">App</text>
+<g class="uc-text uc-warn"><text  x="620" y="336">From the NVR/VMS</text></g>
+<g class="uc-text uc-muted"><text  x="620" y="360">Up to 100 at once</text></g>
+</svg>
+</div>
+</div>
+<figcaption><span >Figure 1. Before — recording, monitoring and live feeds to posts and residents all land on one NVR/VMS. Load bars are illustrative.</span></figcaption>
+</figure>
+<!-- /fig:fig1_before:en -->
+
+      <h2>Working it out for one complex</h2>
+
+      <p>The numbers make it clear. What follows is a calculation for a hypothetical complex, not a measurement from any particular site. The method applies to any complex as it is.</p>
+
+      <ul>
+        <li><strong>Size</strong>: 18 buildings, about 1,500 households</li>
+        <li><strong>160 cameras</strong>: 12 at the main, rear and side gates, 64 across two parking levels, 48 at building entrances and elevators, 36 at the playground, community center and perimeter</li>
+        <li><strong>Streams</strong>: main FHD H.264 at 4 Mbps (recording and enlarged view), sub at 1 Mbps (split screens)</li>
+        <li><strong>Control room</strong>: a four-panel video wall at 16 tiles each, two operator PCs at 16 tiles each</li>
+        <li><strong>Four guard posts</strong>: main gate, rear gate and two parking entrances, one 16-way monitor each</li>
+        <li><strong>Resident app</strong>: 30 concurrent viewers on a normal evening, 100 on a busy day (about 7% of households)</li>
+      </ul>
+
+      <p>Live outbound traffic is estimated as <strong>concurrent tiles × stream bitrate</strong>. Small split-screen tiles use the sub stream, so each tile counts as 1 Mbps.</p>
+
+      <table>
+        <thead>
+          <tr><th>Who is watching</th><th>Concurrent tiles</th><th>Outbound</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Control room (64 video-wall tiles + 32 PC tiles)</td><td>96 tiles</td><td>96 Mbps</td></tr>
+          <tr><td>Four guard posts (16 tiles each, one enlarged to main per post)</td><td>64 tiles + 4 enlarged</td><td>80 Mbps</td></tr>
+          <tr><td>Resident app (100 on a busy day)</td><td>100 tiles</td><td>100 Mbps</td></tr>
+          <tr><td><strong>Total NVR/VMS live outbound</strong></td><td><strong>260-odd connections</strong></td><td><strong>276 Mbps</strong></td></tr>
+        </tbody>
+      </table>
+
+      <p>On top of this, the NVR/VMS takes in the main streams of all 160 cameras for recording. While 4 Mbps × 160, or 640 Mbps, comes in and is written to disk, 276 Mbps goes out over 260-odd connections. Of that, only the control room's 96 Mbps is needed for recording and monitoring. <strong>The remaining 180 Mbps, about two-thirds of the live outbound traffic, belongs to guard posts and residents who only need live video.</strong></p>
+
+      <!-- fig:fig2:en -->
+<figure class="relay-usecase-fig">
+<div class="relay-usecase-panel">
+<p class="relay-usecase-k"><span >Live outbound on a busy day — who uses how much</span></p>
+<div class="relay-usecase-scroll">
+<svg class="relay-usecase relay-chart" viewBox="0 0 800 270" role="img" aria-labelledby="fig-load-title-en">
+<title id="fig-load-title-en" class="en-only">Live outbound on a busy day — before, the NVR/VMS sends 276 Mbps: control room 96, guard posts 80, residents 100. After, the NVR/VMS sends only the control room's 96 Mbps and the relay carries the posts' and residents' 180 Mbps</title>
+<rect class="ch-ops" x="200" y="20" width="12" height="12" rx="2" />
+<g class="uc-text"><text  x="218" y="26">Control room 96</text></g>
+<rect class="ch-post" x="350" y="20" width="12" height="12" rx="2" />
+<g class="uc-text"><text  x="368" y="26">Guard posts 80</text></g>
+<rect class="ch-res" x="500" y="20" width="12" height="12" rx="2" />
+<g class="uc-text"><text  x="518" y="26">Resident app 100</text></g>
+<text class="uc-mono" x="784" y="26" text-anchor="end">Mbps</text>
+<path class="ch-bracket" d="M380.9 74 V66 H720.0 V74" />
+<g class="uc-text"><text class="ch-note" x="550.4" y="56" text-anchor="middle">Live-only viewers: 180 Mbps, about two-thirds</text></g>
+<g class="uc-text"><text class="ch-row" x="16" y="88">Before</text></g>
+<g class="uc-text uc-muted"><text  x="16" y="108">NVR/VMS</text></g>
+<rect class="ch-ops" x="200.0" y="82" width="180.9" height="32" />
+<text class="ch-in" x="290.4" y="98" text-anchor="middle">Control 96</text>
+<rect class="ch-post" x="380.9" y="82" width="150.7" height="32" />
+<text class="ch-in" x="456.2" y="98" text-anchor="middle">Posts 80</text>
+<rect class="ch-res" x="531.6" y="82" width="188.4" height="32" />
+<text class="ch-in-dark" x="625.8" y="98" text-anchor="middle">Residents 100</text>
+<g class="uc-text"><text class="ch-total ch-warn" x="730.0" y="98">276</text></g>
+<line class="ch-grid" x1="16" y1="142" x2="784" y2="142" />
+<g class="uc-text"><text class="ch-row" x="16" y="166">After</text></g>
+<g class="uc-text uc-muted"><text  x="16" y="186">NVR/VMS</text></g>
+<rect class="ch-ops" x="200.0" y="160" width="180.9" height="32" />
+<text class="ch-in" x="290.4" y="176" text-anchor="middle">Control 96</text>
+<g class="uc-text"><text class="ch-total" x="390.9" y="176">96 · steady</text></g>
+<g class="uc-text"><text class="ch-row" x="16" y="224">After</text></g>
+<g class="uc-text uc-muted"><text  x="16" y="244">NOX Relay Server</text></g>
+<rect class="ch-post" x="200.0" y="218" width="150.7" height="32" />
+<text class="ch-in" x="275.4" y="234" text-anchor="middle">Posts 80</text>
+<rect class="ch-res" x="350.7" y="218" width="188.4" height="32" />
+<text class="ch-in-dark" x="444.9" y="234" text-anchor="middle">Residents 100</text>
+<g class="uc-text"><text class="ch-total" x="549.1" y="234">180</text></g>
+</svg>
+</div>
+</div>
+<figcaption><span >Figure 2. Calculated for 160 cameras, four guard posts and 100 concurrent residents; not a measurement.</span></figcaption>
+</figure>
+<!-- /fig:fig2:en -->
+
+      <p>What matters here is the swing more than the total. On a normal evening (30 residents) outbound is 206 Mbps; on a busy day it is 276 Mbps. Opening more cameras to residents or promoting the complex app widens the gap further. How much headroom the recorder has ends up depending on how many residents happen to log in.</p>
+
+      <!-- fig:fig3:en -->
+<figure class="relay-usecase-fig">
+<div class="relay-usecase-panel">
+<p class="relay-usecase-k"><span >NVR/VMS live outbound through a busy day</span></p>
+<div class="relay-usecase-scroll">
+<svg class="relay-usecase relay-chart" viewBox="0 0 800 284" role="img" aria-labelledby="fig-day-title-en">
+<title id="fig-day-title-en" class="en-only">Illustrative NVR/VMS live outbound through a day — before, it rises with resident logins to 276 Mbps at 8 p.m.; after, it stays at the control room's 96 Mbps all day and the rest moves to the relay</title>
+<line class="ch-grid" x1="72" y1="250.0" x2="760" y2="250.0" />
+<text class="uc-mono" x="64" y="250.0" text-anchor="end">0</text>
+<line class="ch-grid" x1="72" y1="180.0" x2="760" y2="180.0" />
+<text class="uc-mono" x="64" y="180.0" text-anchor="end">100</text>
+<line class="ch-grid" x1="72" y1="110.0" x2="760" y2="110.0" />
+<text class="uc-mono" x="64" y="110.0" text-anchor="end">200</text>
+<line class="ch-grid" x1="72" y1="40.0" x2="760" y2="40.0" />
+<text class="uc-mono" x="64" y="40.0" text-anchor="end">300</text>
+<text class="uc-mono" x="72.0" y="270" text-anchor="middle">00:00</text>
+<text class="uc-mono" x="244.0" y="270" text-anchor="middle">06:00</text>
+<text class="uc-mono" x="416.0" y="270" text-anchor="middle">12:00</text>
+<text class="uc-mono" x="588.0" y="270" text-anchor="middle">18:00</text>
+<text class="uc-mono" x="760.0" y="270" text-anchor="middle">24:00</text>
+<text class="uc-mono" x="16" y="24">Mbps</text>
+<polygon class="ch-area" points="72.0,123.3 158.0,125.4 244.0,121.2 301.3,116.3 358.7,118.4 416.0,114.2 473.3,105.8 530.7,95.3 588.0,77.8 616.7,63.8 645.3,56.8 674.0,67.3 702.7,91.8 731.3,112.8 760.0,123.3 760.0,182.8 72.0,182.8" />
+<polyline class="ch-line-before" points="72.0,123.3 158.0,125.4 244.0,121.2 301.3,116.3 358.7,118.4 416.0,114.2 473.3,105.8 530.7,95.3 588.0,77.8 616.7,63.8 645.3,56.8 674.0,67.3 702.7,91.8 731.3,112.8 760.0,123.3" />
+<line class="ch-line-after" x1="72.0" y1="182.8" x2="760.0" y2="182.8" />
+<circle class="ch-peak" cx="645.3" cy="56.8" r="4" />
+<g class="uc-text"><text class="ch-warn" x="635.3" y="42.8" text-anchor="end">8 p.m. 276 Mbps</text></g>
+<g class="uc-text"><text class="ch-warn" x="88" y="98.8">NVR/VMS before — swings with residents</text></g>
+<g class="uc-text"><text class="ch-accent" x="88" y="200.8">NVR/VMS after — steady at 96 Mbps</text></g>
+<g class="uc-text"><text class="ch-note" x="536.4" y="145.0" text-anchor="middle">Moves to the relay</text></g>
+</svg>
+</div>
+</div>
+<figcaption><span >Figure 3. Resident logins by hour are assumed for illustration; not a measurement.</span></figcaption>
+</figure>
+<!-- /fig:fig3:en -->
+
+      <h3>Put it next to your NVR's spec sheet</h3>
+
+      <p>NVR spec sheets often list <strong>outgoing bandwidth</strong> and <strong>concurrent remote connections</strong> separately from incoming bandwidth. Redo the calculation above with your complex's numbers and compare it with those two lines, and you will see right away how much room the current box has left. The closer you are to the limits, the more likely the frozen screens and slow searches described earlier will show up at busy times.</p>
+
+      <p>One more thing when you calculate. Cameras using VBR, where bitrate follows scene changes, often run a higher bitrate at night because of noise in the infrared image. Resident logins also peak in the evening, so it is safer to size with nighttime bitrates.</p>
+
+      <h2>The usual approaches and their limits</h2>
+
+      <p>Sites typically show video to guard posts or residents in one of two ways. Here they are next to NOX Relay Server.</p>
+
+      <table>
+        <thead>
+          <tr><th>Item</th><th>Pull from the NVR/VMS</th><th>Connect to cameras directly</th><th>NOX Relay Server</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>NVR/VMS load</td><td>Grows with every viewer</td><td>No change</td><td>No change</td></tr>
+          <tr><td>Camera load</td><td>No change</td><td>Grows with every viewer and soon hits the camera's connection limit</td><td>One connection per camera</td></tr>
+          <tr><td>Camera address and credentials</td><td>One NVR account is often shared by many</td><td>Camera address and credentials left on every viewing device</td><td>Never shown to viewers</td></tr>
+          <tr><td>Revoking access</td><td>A shared account means changing the password and telling everyone again</td><td>Change the password on each camera</td><td>Disable the account and its live viewing ends at once</td></tr>
+          <tr><td>Record of who watched</td><td>Depends on the NVR</td><td>Usually none</td><td>Viewing start and end kept in the audit log</td></tr>
+          <tr><td>Live video during NVR/VMS maintenance or restart</td><td>Stops too</td><td>Continues</td><td>Continues (when cameras are registered directly as sources)</td></tr>
+        </tbody>
+      </table>
+
+      <p>Pulling from the NVR/VMS piles the load on one box. Connecting to cameras directly moves the load onto the cameras and spreads camera credentials everywhere. Having hundreds of residents connect straight to cameras is not a workable setup. The relay sits between the two: one connection on each camera, and every viewer served by the relay itself.</p>
+
+      <!-- fig:fig4:en -->
+<figure class="relay-usecase-fig">
+<div class="relay-usecase-panel">
+<p class="relay-usecase-k"><span >When 30 residents watch the playground camera at once</span></p>
+<div class="relay-usecase-scroll">
+<svg class="relay-usecase relay-chart" viewBox="0 0 800 314" role="img" aria-labelledby="fig-fan-title-en">
+<title id="fig-fan-title-en" class="en-only">When 30 people watch one playground camera — A: pulling from the NVR/VMS adds 30 NVR connections; B: connecting to the camera adds 30 camera connections and hits its limit; C: with NOX Relay Server the camera gets one added connection and the relay serves all 30</title>
+<rect class="ch-panel" x="16" y="12" width="248" height="290" rx="10" />
+<text class="uc-mono" x="32" y="38">A</text>
+<g class="uc-zone-k"><text  x="48" y="38">Pull from the NVR/VMS</text></g>
+<rect class="uc-card-plain" x="32" y="62" width="88" height="36" rx="6" />
+<circle class="uc-lens-c" cx="48" cy="80" r="5" />
+<g class="uc-text"><text  x="60" y="80">Camera</text></g>
+<path class="uc-wire" d="M76 98 V134" />
+<rect class="uc-card-load" x="32" y="134" width="88" height="36" rx="6" />
+<text class="uc-title uc-title--sm" x="76" y="152" text-anchor="middle">NVR/VMS</text>
+<g class="ch-fan-warn"><path d="M120 152 L172 60" /><path d="M120 152 L188 60" /><path d="M120 152 L204 60" /><path d="M120 152 L220 60" /><path d="M120 152 L236 60" /><path d="M120 152 L252 60" /><path d="M120 152 L172 90" /><path d="M120 152 L188 90" /><path d="M120 152 L204 90" /><path d="M120 152 L220 90" /><path d="M120 152 L236 90" /><path d="M120 152 L252 90" /><path d="M120 152 L172 120" /><path d="M120 152 L188 120" /><path d="M120 152 L204 120" /><path d="M120 152 L220 120" /><path d="M120 152 L236 120" /><path d="M120 152 L252 120" /><path d="M120 152 L172 150" /><path d="M120 152 L188 150" /><path d="M120 152 L204 150" /><path d="M120 152 L220 150" /><path d="M120 152 L236 150" /><path d="M120 152 L252 150" /><path d="M120 152 L172 180" /><path d="M120 152 L188 180" /><path d="M120 152 L204 180" /><path d="M120 152 L220 180" /><path d="M120 152 L236 180" /><path d="M120 152 L252 180" /></g>
+<g class="ch-viewer"><circle cx="172" cy="60" r="4" /><circle cx="188" cy="60" r="4" /><circle cx="204" cy="60" r="4" /><circle cx="220" cy="60" r="4" /><circle cx="236" cy="60" r="4" /><circle cx="252" cy="60" r="4" /><circle cx="172" cy="90" r="4" /><circle cx="188" cy="90" r="4" /><circle cx="204" cy="90" r="4" /><circle cx="220" cy="90" r="4" /><circle cx="236" cy="90" r="4" /><circle cx="252" cy="90" r="4" /><circle cx="172" cy="120" r="4" /><circle cx="188" cy="120" r="4" /><circle cx="204" cy="120" r="4" /><circle cx="220" cy="120" r="4" /><circle cx="236" cy="120" r="4" /><circle cx="252" cy="120" r="4" /><circle cx="172" cy="150" r="4" /><circle cx="188" cy="150" r="4" /><circle cx="204" cy="150" r="4" /><circle cx="220" cy="150" r="4" /><circle cx="236" cy="150" r="4" /><circle cx="252" cy="150" r="4" /><circle cx="172" cy="180" r="4" /><circle cx="188" cy="180" r="4" /><circle cx="204" cy="180" r="4" /><circle cx="220" cy="180" r="4" /><circle cx="236" cy="180" r="4" /><circle cx="252" cy="180" r="4" /></g>
+<g class="uc-text uc-muted"><text  x="172" y="200">30 viewers</text></g>
+<rect class="ch-panel" x="276" y="12" width="248" height="290" rx="10" />
+<text class="uc-mono" x="292" y="38">B</text>
+<g class="uc-zone-k"><text  x="308" y="38">Straight to the camera</text></g>
+<rect class="uc-card-load" x="292" y="62" width="88" height="36" rx="6" />
+<circle class="uc-lens-c" cx="308" cy="80" r="5" />
+<g class="uc-text"><text  x="320" y="80">Camera</text></g>
+<g class="ch-fan-warn"><path d="M380 80 L432 60" /><path d="M380 80 L448 60" /><path d="M380 80 L464 60" /><path d="M380 80 L480 60" /><path d="M380 80 L496 60" /><path d="M380 80 L512 60" /><path d="M380 80 L432 90" /><path d="M380 80 L448 90" /><path d="M380 80 L464 90" /><path d="M380 80 L480 90" /><path d="M380 80 L496 90" /><path d="M380 80 L512 90" /><path d="M380 80 L432 120" /><path d="M380 80 L448 120" /><path d="M380 80 L464 120" /><path d="M380 80 L480 120" /><path d="M380 80 L496 120" /><path d="M380 80 L512 120" /><path d="M380 80 L432 150" /><path d="M380 80 L448 150" /><path d="M380 80 L464 150" /><path d="M380 80 L480 150" /><path d="M380 80 L496 150" /><path d="M380 80 L512 150" /><path d="M380 80 L432 180" /><path d="M380 80 L448 180" /><path d="M380 80 L464 180" /><path d="M380 80 L480 180" /><path d="M380 80 L496 180" /><path d="M380 80 L512 180" /></g>
+<g class="ch-viewer"><circle cx="432" cy="60" r="4" /><circle cx="448" cy="60" r="4" /><circle cx="464" cy="60" r="4" /><circle cx="480" cy="60" r="4" /><circle cx="496" cy="60" r="4" /><circle cx="512" cy="60" r="4" /><circle cx="432" cy="90" r="4" /><circle cx="448" cy="90" r="4" /><circle cx="464" cy="90" r="4" /><circle cx="480" cy="90" r="4" /><circle cx="496" cy="90" r="4" /><circle cx="512" cy="90" r="4" /><circle cx="432" cy="120" r="4" /><circle cx="448" cy="120" r="4" /><circle cx="464" cy="120" r="4" /><circle cx="480" cy="120" r="4" /><circle cx="496" cy="120" r="4" /><circle cx="512" cy="120" r="4" /><circle cx="432" cy="150" r="4" /><circle cx="448" cy="150" r="4" /><circle cx="464" cy="150" r="4" /><circle cx="480" cy="150" r="4" /><circle cx="496" cy="150" r="4" /><circle cx="512" cy="150" r="4" /><circle cx="432" cy="180" r="4" /><circle cx="448" cy="180" r="4" /><circle cx="464" cy="180" r="4" /><circle cx="480" cy="180" r="4" /><circle cx="496" cy="180" r="4" /><circle cx="512" cy="180" r="4" /></g>
+<g class="uc-text uc-muted"><text  x="432" y="200">30 viewers</text></g>
+<rect class="ch-panel" x="536" y="12" width="248" height="290" rx="10" />
+<text class="uc-mono" x="552" y="38">C</text>
+<g class="uc-zone-k"><text  x="568" y="38">NOX Relay Server</text></g>
+<rect class="uc-card-plain" x="552" y="62" width="88" height="36" rx="6" />
+<circle class="uc-lens-c" cx="568" cy="80" r="5" />
+<g class="uc-text"><text  x="580" y="80">Camera</text></g>
+<path class="uc-wire" d="M596 98 V134" />
+<rect class="uc-core" x="552" y="134" width="88" height="36" rx="6" />
+<g class="uc-core-text"><text class="uc-title uc-title--sm" x="596" y="152" text-anchor="middle">Relay</text></g>
+<g class="ch-fan"><path d="M640 152 L692 60" /><path d="M640 152 L708 60" /><path d="M640 152 L724 60" /><path d="M640 152 L740 60" /><path d="M640 152 L756 60" /><path d="M640 152 L772 60" /><path d="M640 152 L692 90" /><path d="M640 152 L708 90" /><path d="M640 152 L724 90" /><path d="M640 152 L740 90" /><path d="M640 152 L756 90" /><path d="M640 152 L772 90" /><path d="M640 152 L692 120" /><path d="M640 152 L708 120" /><path d="M640 152 L724 120" /><path d="M640 152 L740 120" /><path d="M640 152 L756 120" /><path d="M640 152 L772 120" /><path d="M640 152 L692 150" /><path d="M640 152 L708 150" /><path d="M640 152 L724 150" /><path d="M640 152 L740 150" /><path d="M640 152 L756 150" /><path d="M640 152 L772 150" /><path d="M640 152 L692 180" /><path d="M640 152 L708 180" /><path d="M640 152 L724 180" /><path d="M640 152 L740 180" /><path d="M640 152 L756 180" /><path d="M640 152 L772 180" /></g>
+<g class="ch-viewer"><circle cx="692" cy="60" r="4" /><circle cx="708" cy="60" r="4" /><circle cx="724" cy="60" r="4" /><circle cx="740" cy="60" r="4" /><circle cx="756" cy="60" r="4" /><circle cx="772" cy="60" r="4" /><circle cx="692" cy="90" r="4" /><circle cx="708" cy="90" r="4" /><circle cx="724" cy="90" r="4" /><circle cx="740" cy="90" r="4" /><circle cx="756" cy="90" r="4" /><circle cx="772" cy="90" r="4" /><circle cx="692" cy="120" r="4" /><circle cx="708" cy="120" r="4" /><circle cx="724" cy="120" r="4" /><circle cx="740" cy="120" r="4" /><circle cx="756" cy="120" r="4" /><circle cx="772" cy="120" r="4" /><circle cx="692" cy="150" r="4" /><circle cx="708" cy="150" r="4" /><circle cx="724" cy="150" r="4" /><circle cx="740" cy="150" r="4" /><circle cx="756" cy="150" r="4" /><circle cx="772" cy="150" r="4" /><circle cx="692" cy="180" r="4" /><circle cx="708" cy="180" r="4" /><circle cx="724" cy="180" r="4" /><circle cx="740" cy="180" r="4" /><circle cx="756" cy="180" r="4" /><circle cx="772" cy="180" r="4" /></g>
+<g class="uc-text uc-muted"><text  x="692" y="200">30 viewers</text></g>
+<line class="ch-grid" x1="32" y1="226" x2="248" y2="226" />
+<g class="uc-text"><text class="ch-big ch-warn" x="32" y="250">+30 NVR connections</text></g>
+<g class="uc-text uc-muted"><text  x="32" y="276">Each viewer loads the recorder</text></g>
+<line class="ch-grid" x1="292" y1="226" x2="508" y2="226" />
+<g class="uc-text"><text class="ch-big ch-warn" x="292" y="250">+30 camera connections</text></g>
+<g class="uc-text uc-muted"><text  x="292" y="276">Hits the camera's session limit</text></g>
+<line class="ch-grid" x1="552" y1="226" x2="768" y2="226" />
+<g class="uc-text"><text class="ch-big ch-accent" x="552" y="250">+1 camera connection</text></g>
+<g class="uc-text uc-muted"><text  x="552" y="276">Every viewer is served by the relay</text></g>
+</svg>
+</div>
+</div>
+<figcaption><span >Figure 4. Where the connections pile up under each of the three approaches.</span></figcaption>
+</figure>
+<!-- /fig:fig4:en -->
+
+      <h2>The setup with NOX Relay Server</h2>
+
+      <p>Only one thing changes. Add one NOX Relay Server in the same control room, and point the guard posts and the resident app at the relay instead of the NVR/VMS. Recording and monitoring stay exactly as they are.</p>
+
+      <!-- fig:fig1_after:en -->
+<figure class="relay-usecase-fig">
+<div class="relay-usecase-panel">
+<p class="relay-usecase-k"><span >After — NOX Relay Server takes over live video for posts and residents</span></p>
+<div class="relay-usecase-scroll">
+<svg class="relay-usecase" viewBox="0 0 800 400" role="img" aria-labelledby="fig-ba-after-title-en">
+<title id="fig-ba-after-title-en" class="en-only">After — the NVR/VMS and NOX Relay Server each connect to the cameras directly. The NVR/VMS serves only the video wall and operator PCs; the relay serves guard posts over the complex LAN and residents' NOX Mobile over the internet</title>
+<g class="uc-zone"><rect x="16" y="16" width="168" height="368" rx="10" /><rect x="236" y="16" width="300" height="368" rx="10" /><rect x="604" y="16" width="180" height="172" rx="10" /><rect x="604" y="212" width="180" height="172" rx="10" /></g>
+<g class="uc-zone-k"><text  x="32" y="42">Cameras</text><text  x="252" y="42">Control room</text><text  x="620" y="42">Guard posts</text><text  x="620" y="238">Residents' phones</text></g>
+<g class="uc-card"><rect x="32" y="64" width="136" height="40" rx="6" /><rect x="32" y="116" width="136" height="40" rx="6" /><rect x="32" y="168" width="136" height="40" rx="6" /><rect x="32" y="220" width="136" height="40" rx="6" /></g>
+<g class="uc-lens"><circle cx="50" cy="84" r="5" /><circle cx="50" cy="136" r="5" /><circle cx="50" cy="188" r="5" /><circle cx="50" cy="240" r="5" /></g>
+<g class="uc-text"><text  x="64" y="84">Gates</text><text  x="64" y="136">Parking</text><text  x="64" y="188">Playground</text><text  x="64" y="240">Lobbies</text></g>
+<text class="uc-mono" x="32" y="306">ONVIF · RTSP</text>
+<g class="uc-text uc-muted"><text  x="32" y="328">Direct to every camera</text></g>
+<g class="uc-wire"><path d="M168 84 H206" /><path d="M168 136 H206" /><path d="M168 188 H206" /><path d="M168 240 H206" /><path d="M206 84 V296" /><path d="M206 108 H256" /><path d="M317 160 V176" /><path d="M455 160 V176" /><path d="M206 296 H256" /><path d="M516 290 H556 Q566 290 566 280 V88 Q566 78 576 78 H604" /></g>
+<path class="uc-wire uc-wire--net" d="M516 334 H604" />
+<g class="uc-dot"><circle cx="206" cy="108" r="3.5" /><circle cx="206" cy="296" r="3.5" /></g>
+<rect class="uc-card-plain" x="256" y="56" width="260" height="104" rx="8" />
+<text class="uc-title" x="272" y="82">NVR / VMS</text>
+<g class="uc-text"><text  x="272" y="108">Recording · monitoring</text></g>
+<g class=" uc-tag uc-tag--gain"><rect x="385" y="72" width="119" height="20" rx="4" /><text x="445" y="82" text-anchor="middle">Live feeds removed</text></g>
+<g class="uc-text uc-muted"><text  x="272" y="138">Load</text></g>
+<rect class="uc-meter" x="304" y="134" width="196" height="8" rx="4" />
+<rect class="uc-meter-low" x="304" y="134" width="68" height="8" rx="4" />
+<g class="uc-card"><rect x="256" y="176" width="122" height="36" rx="6" /><rect x="394" y="176" width="122" height="36" rx="6" /></g>
+<g class="uc-text"><text  x="317" y="194" text-anchor="middle">Video wall</text><text  x="455" y="194" text-anchor="middle">Operator PCs</text></g>
+<rect class="uc-core" x="256" y="244" width="260" height="116" rx="8" />
+<g class="uc-core-text"><text class="uc-title" x="272" y="272">NOX Relay Server</text><text  x="272" y="300">Live relay · one pull per camera</text><text class="uc-soft" x="272" y="330">Group rights — posts · residents</text></g>
+<g class="uc-card"><rect x="620" y="60" width="46" height="36" rx="6" /><rect x="671" y="60" width="46" height="36" rx="6" /><rect x="722" y="60" width="46" height="36" rx="6" /></g>
+<g class="uc-text"><text  x="643" y="78" text-anchor="middle">Main</text><text  x="694" y="78" text-anchor="middle">Rear</text><text  x="745" y="78" text-anchor="middle">Park</text></g>
+<g class="uc-text"><text  x="620" y="124">Own-area cameras only</text></g>
+<g class="uc-text uc-muted"><text  x="620" y="148">Fed by the relay</text></g>
+<g class=" uc-pill"><rect x="524" y="176" width="83" height="20" rx="10" /><text x="566" y="186" text-anchor="middle">Complex LAN</text></g>
+<g class=" uc-pill"><rect x="528" y="324" width="65" height="20" rx="10" /><text x="560" y="334" text-anchor="middle">Internet</text></g>
+<g class="uc-phone"><rect x="620" y="252" width="30" height="54" rx="6" /><rect x="656" y="252" width="30" height="54" rx="6" /></g>
+<g class="uc-screen"><rect x="624" y="259" width="10" height="10" rx="1.5" /><rect x="635" y="259" width="10" height="10" rx="1.5" /><rect x="624" y="272" width="10" height="10" rx="1.5" /><rect x="635" y="272" width="10" height="10" rx="1.5" /><rect x="624" y="285" width="10" height="10" rx="1.5" /><rect x="635" y="285" width="10" height="10" rx="1.5" /><rect x="660" y="259" width="10" height="10" rx="1.5" /><rect x="671" y="259" width="10" height="10" rx="1.5" /><rect x="660" y="272" width="10" height="10" rx="1.5" /><rect x="671" y="272" width="10" height="10" rx="1.5" /><rect x="660" y="285" width="10" height="10" rx="1.5" /><rect x="671" y="285" width="10" height="10" rx="1.5" /></g>
+<text class="uc-title uc-title--sm" x="698" y="270">NOX Mobile</text>
+<g class="uc-text"><text  x="620" y="336">Shared-area live only</text></g>
+<g class="uc-text uc-muted"><text  x="620" y="360">Residents · internet</text></g>
+</svg>
+</div>
+</div>
+<figcaption><span >Figure 5. After — one relay added in the same control room takes the live feeds off the NVR/VMS. Compare with Figure 1. Load bars are illustrative.</span></figcaption>
+</figure>
+<!-- /fig:fig1_after:en -->
+
+      <ul>
+        <li><strong>NVR/VMS</strong>: still connects to every camera and records, and serves the video wall and operator PCs for live monitoring and recorded search and playback. The guard-post and resident feeds come off it.</li>
+        <li><strong>NOX Relay Server</strong>: connects to the cameras directly by RTSP address or ONVIF, without going through the NVR/VMS. It pulls each camera once and passes the video on to many viewers exactly as received, with no transcoding. It stores no video.</li>
+        <li><strong>Guard posts</strong>: each post gets a group holding only the cameras for its area, delivered over the complex LAN. Staff log in with an operator account, or the layout runs on an unattended display that needs no login. If the post PC reboots, it reopens at the same address.</li>
+        <li><strong>Residents' phones</strong>: a residents group holds only shared-area cameras such as the playground and parking, delivered to the NOX Mobile app. Management-area cameras stay out of sight.</li>
+      </ul>
+
+      <h3>The same complex after the change</h3>
+
+      <table>
+        <thead>
+          <tr><th>Item</th><th>Before</th><th>After</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>NVR/VMS live outbound</td><td>206–276 Mbps, 260-odd connections (swings with residents)</td><td>96 Mbps, one per control-room tile (steady)</td></tr>
+          <tr><td>NVR/VMS recording intake</td><td>640 Mbps</td><td>640 Mbps (unchanged)</td></tr>
+          <tr><td>Relay outbound</td><td>—</td><td>110–180 Mbps (posts 80 + residents 30–100)</td></tr>
+          <tr><td>Added camera connections</td><td>—</td><td>One on each camera someone is watching right now</td></tr>
+        </tbody>
+      </table>
+
+      <p>The NVR/VMS's outbound becomes a steady figure set by the number of control-room screens. Everything that used to swing with resident logins moves to the relay, which is sized from the start to absorb that swing.</p>
+
+      <p>Check the camera side too. If 30 residents watch the playground camera at once, that camera still carries only the relay's single connection. Adding up the four posts' 64 tiles and the shared-area cameras, the relay takes in only as many streams as there are distinct cameras, at most around 80 sub streams for this complex, roughly 80 Mbps. Cameras nobody is watching are not pulled at all.</p>
+
+      <h2>Stability is about more than lowering the load</h2>
+
+      <p>Splitting the load does not just lower the numbers. It also limits how far a problem can spread. For a monitoring system, that often matters more.</p>
+
+      <!-- fig:fig5:en -->
+<figure class="relay-usecase-fig">
+<div class="relay-usecase-panel">
+<p class="relay-usecase-k"><span >How far a problem spreads</span></p>
+<div class="relay-usecase-scroll">
+<svg class="relay-usecase relay-chart" viewBox="0 0 800 322" role="img" aria-labelledby="fig-scope-title-en">
+<title id="fig-scope-title-en" class="en-only">How far a problem spreads — in a resident surge, all four are affected before but normal after; during NVR/VMS maintenance everything stops before, while guard-post and resident live video continue after; if the relay stops, only guard-post and resident live video stop and recording and monitoring stay normal</title>
+<g class="uc-zone-k"><text  x="330" y="34" text-anchor="middle">Recording</text></g>
+<g class="uc-zone-k"><text  x="448" y="34" text-anchor="middle">Control room</text></g>
+<g class="uc-zone-k"><text  x="566" y="34" text-anchor="middle">Guard posts</text></g>
+<g class="uc-zone-k"><text  x="684" y="34" text-anchor="middle">Resident app</text></g>
+<line class="ch-grid" x1="16" y1="56" x2="784" y2="56" />
+<line class="ch-grid" x1="16" y1="158" x2="784" y2="158" />
+<line class="ch-grid" x1="16" y1="264" x2="784" y2="264" />
+<g class="uc-text"><text class="ch-row" x="16" y="84">Resident surge</text></g>
+<g class=" uc-tag uc-tag--warn"><rect x="209" y="74" width="53" height="20" rx="4" /><text x="236" y="84" text-anchor="middle">Before</text></g>
+<g class="st st-warn"><rect x="284" y="71" width="92" height="26" rx="13" /><text  x="330" y="84" text-anchor="middle">Affected</text></g>
+<g class="st st-warn"><rect x="402" y="71" width="92" height="26" rx="13" /><text  x="448" y="84" text-anchor="middle">Affected</text></g>
+<g class="st st-warn"><rect x="520" y="71" width="92" height="26" rx="13" /><text  x="566" y="84" text-anchor="middle">Affected</text></g>
+<g class="st st-warn"><rect x="638" y="71" width="92" height="26" rx="13" /><text  x="684" y="84" text-anchor="middle">Affected</text></g>
+<g class=" uc-tag uc-tag--gain"><rect x="215" y="114" width="47" height="20" rx="4" /><text x="239" y="124" text-anchor="middle">After</text></g>
+<g class="st st-ok"><rect x="284" y="111" width="92" height="26" rx="13" /><text  x="330" y="124" text-anchor="middle">Normal</text></g>
+<g class="st st-ok"><rect x="402" y="111" width="92" height="26" rx="13" /><text  x="448" y="124" text-anchor="middle">Normal</text></g>
+<g class="st st-ok"><rect x="520" y="111" width="92" height="26" rx="13" /><text  x="566" y="124" text-anchor="middle">Normal</text></g>
+<g class="st st-ok"><rect x="638" y="111" width="92" height="26" rx="13" /><text  x="684" y="124" text-anchor="middle">Normal</text></g>
+<g class="uc-text"><text class="ch-row" x="16" y="190">NVR/VMS maintenance</text></g>
+<g class=" uc-tag uc-tag--warn"><rect x="209" y="180" width="53" height="20" rx="4" /><text x="236" y="190" text-anchor="middle">Before</text></g>
+<g class="st st-stop"><rect x="284" y="177" width="92" height="26" rx="13" /><text  x="330" y="190" text-anchor="middle">Down</text></g>
+<g class="st st-stop"><rect x="402" y="177" width="92" height="26" rx="13" /><text  x="448" y="190" text-anchor="middle">Down</text></g>
+<g class="st st-stop"><rect x="520" y="177" width="92" height="26" rx="13" /><text  x="566" y="190" text-anchor="middle">Down</text></g>
+<g class="st st-stop"><rect x="638" y="177" width="92" height="26" rx="13" /><text  x="684" y="190" text-anchor="middle">Down</text></g>
+<g class=" uc-tag uc-tag--gain"><rect x="215" y="220" width="47" height="20" rx="4" /><text x="239" y="230" text-anchor="middle">After</text></g>
+<g class="st st-stop"><rect x="284" y="217" width="92" height="26" rx="13" /><text  x="330" y="230" text-anchor="middle">Down</text></g>
+<g class="st st-stop"><rect x="402" y="217" width="92" height="26" rx="13" /><text  x="448" y="230" text-anchor="middle">Down</text></g>
+<g class="st st-ok"><rect x="520" y="217" width="92" height="26" rx="13" /><text  x="566" y="230" text-anchor="middle">Normal</text></g>
+<g class="st st-ok"><rect x="638" y="217" width="92" height="26" rx="13" /><text  x="684" y="230" text-anchor="middle">Normal</text></g>
+<g class="uc-text"><text class="ch-row" x="16" y="296">Relay server down</text></g>
+<g class=" uc-tag uc-tag--gain"><rect x="215" y="286" width="47" height="20" rx="4" /><text x="239" y="296" text-anchor="middle">After</text></g>
+<g class="st st-ok"><rect x="284" y="283" width="92" height="26" rx="13" /><text  x="330" y="296" text-anchor="middle">Normal</text></g>
+<g class="st st-ok"><rect x="402" y="283" width="92" height="26" rx="13" /><text  x="448" y="296" text-anchor="middle">Normal</text></g>
+<g class="st st-stop"><rect x="520" y="283" width="92" height="26" rx="13" /><text  x="566" y="296" text-anchor="middle">Down</text></g>
+<g class="st st-stop"><rect x="638" y="283" width="92" height="26" rx="13" /><text  x="684" y="296" text-anchor="middle">Down</text></g>
+</svg>
+</div>
+</div>
+<figcaption><span >Figure 6. After-deployment guard-post live assumes cameras are registered on the relay directly. 'Affected' means screen and search delays can appear depending on headroom.</span></figcaption>
+</figure>
+<!-- /fig:fig5:en -->
+
+      <ul>
+        <li><strong>A rush of residents does not touch recording.</strong> The relay takes the surge, and the NVR/VMS uses its resources only for recording and monitoring. Even when every resident logs in on the day of an incident, the recordings you actually need stay steady.</li>
+        <li><strong>Guard-post screens stay on while the NVR/VMS is serviced.</strong> Because the relay connects to cameras directly, guard-post live video keeps running while the NVR/VMS restarts for a firmware update or disk replacement. NVR or VMS channels can also be registered as sources, but registering the cameras directly is what keeps this benefit.</li>
+        <li><strong>Recording carries on if the relay has a problem.</strong> The relay stores no video and handles live delivery only, so if it stops, recording and control-room monitoring are unaffected.</li>
+        <li><strong>Dead cameras show up first.</strong> The relay checks the connection to every camera every 60 seconds, even ones nobody is watching, so a camera that has gone down appears in the operations console before a guard opens it. A camera that rejects authentication is no longer checked, so repeated attempts do not lock the camera account.</li>
+        <li><strong>Operations in numbers.</strong> The operations console refreshes each source's connection state and failure reason, viewer count, and per-stream outbound and inbound Mbps every 5 seconds. You can check the calculation above against real figures after deployment.</li>
+      </ul>
+
+      <h2>What the management office worries about with resident access</h2>
+
+      <p>Showing video to residents often raises management questions before load questions. Which cameras to open is for the complex's bylaws and residents' council to decide; the relay makes sure that decision holds.</p>
+
+      <ul>
+        <li><strong>Only the chosen cameras are shown.</strong> Users see only the cameras in their own groups. Put only shared-area cameras in the residents group, and building entrances and management areas never appear in the app.</li>
+        <li><strong>Households that move out are cut off at once.</strong> Disabling an account or removing it from the group ends its live viewing immediately. There is no shared password to change and send to every household again.</li>
+        <li><strong>Camera credentials never leak.</strong> Camera addresses and accounts are not shown to viewers, and camera passwords are stored encrypted and never appear again on screen or in logs.</li>
+        <li><strong>Who watched and when is kept.</strong> Logins, admin actions, and viewing start and end are kept in an audit log that cannot be edited or deleted from the screen.</li>
+        <li><strong>Keep internet-facing ports to a minimum.</strong> For residents to connect from outside the complex, open HTTPS (443) and WebRTC (8189 UDP) to the internet and apply a publicly trusted certificate. Keep the RTSP and RTSPS restream ports closed to the outside. On mobile networks that block UDP, playback switches to HTTPS-based LL-HLS automatically.</li>
+      </ul>
+
+      <h2>Does this apply to your complex? Five signs</h2>
+
+      <p>If two or more of these apply, it is worth looking at taking live viewing off the NVR/VMS.</p>
+
+      <ol>
+        <li>Guard-post screens often freeze or load slowly in the evening.</li>
+        <li>Recorded search and playback in the control room slow down on days when resident logins pile up.</li>
+        <li>One NVR account is shared by several guard posts or outside contractors.</li>
+        <li>Requests to add guard posts or open more cameras to residents have been put off because of the load on the equipment.</li>
+        <li>You are getting quotes for a higher-end NVR for performance reasons even though it is not due for replacement.</li>
+      </ol>
+
+      <p>The last one deserves a closer look. If recording performance is fine and the upgrade is really about live streaming, keeping the existing NVR/VMS and adding a box that handles only live video gets the job done without a replacement project. NOX Relay Server is licensed by registered channel and does not count viewers, so the license stays the same as resident users grow.</p>
+
+      <h2>How deployment works</h2>
+
+      <p>NOX Relay Server is delivered as an appliance: server hardware sized for the site, with software installation, certificate setup, license activation and a start-up check completed before it ships. No one on site has to source a server or run installation commands.</p>
+
+      <ol>
+        <li><strong>Site review</strong>: confirm the camera count and existing NVR/VMS setup, the number of guard posts and screen splits, the expected number of concurrent residents, stream bitrates, and the complex's internet upload bandwidth.</li>
+        <li><strong>Sizing and build</strong>: size the outbound bandwidth with the method above to choose the hardware, then apply the host name, certificates and license and confirm start-up.</li>
+        <li><strong>On-site install</strong>: connect power and network in the control room and open only the needed firewall ports. The existing NVR/VMS is not touched.</li>
+        <li><strong>Cameras and go-live</strong>: register cameras by ONVIF discovery or RTSP address, create guard-post and resident groups and users, and start live delivery. Once the posts and the app point to the relay, that much outbound comes off the NVR/VMS.</li>
+      </ol>
+
+      <p>Check two things before deployment. First, resident viewing uses the complex's internet upload. In the example above, a busy day sends out 100 Mbps, so the line's upload needs comfortable headroom above that. At many complexes the real ceiling is the line, not the server. Second, browser and app playback depends on the camera codec. Setting sub streams to H.264 plays in most environments, and we recommend a connection test with a few of the actual cameras before deployment.</p>
+
+      <h2>Frequently asked questions</h2>
+
+      <h3>Do I have to replace my existing NVR/VMS to use NOX Relay Server?</h3>
+      <p>No. NOX Relay Server runs on its own without a NOX NVR and connects to cameras directly by RTSP address or ONVIF. Whatever brand your NVR/VMS is, recording and monitoring stay where they are, and only live viewing by guard posts and residents moves to the relay.</p>
+
+      <h3>Does the license cost rise as more residents watch?</h3>
+      <p>No. Licensing is based on the number of registered channels; viewers and RTSP access accounts are not counted. What grows with viewers is the relay's outbound bandwidth, so the hardware and the complex's internet upload are sized for the number of concurrent viewers.</p>
+
+      <h3>Doesn't adding a relay increase the load on the cameras?</h3>
+      <p>Each camera gets only one added connection, from the relay. Even when guard posts and dozens of residents watch the same camera, it carries one connection. A camera nobody is watching is not pulled; the relay only checks its connection every 60 seconds.</p>
+
+      <h3>If the relay stops, does recording stop too?</h3>
+      <p>No. The NVR/VMS keeps receiving directly from the cameras for recording and monitoring, while the relay stores no video and handles live delivery only. Conversely, with cameras registered directly as sources, guard-post live video continues while the NVR/VMS restarts or is serviced.</p>
+
+      <h3>How do I limit which cameras residents can see?</h3>
+      <p>With group viewing rights. Put only shared-area cameras such as the playground and parking in the residents group; disabling an account or removing it from the group ends its live viewing at once. Camera addresses and credentials are never shown to viewers, and viewing start and end are kept in the audit log.</p>
+
+      <p>Tell us your complex's camera count, existing NVR/VMS setup, number of guard posts and expected concurrent residents, and we will work out the outbound load the same way and reply with hardware sizing and a quote. Send a <strong><a href="/en/contact/">NOX Relay Server consultation request</a></strong>. Specifications are on the <a href="/en/products/#relay">NOX Relay Server product page</a>.</p>
+
+      <hr />
+
+      <h2>Related Posts</h2>
+
+      <ul>
+        <li><a href="/en/blog/headless-nvr-monitor-output-hardware-cost.html">What Is a Headless NVR? Specs and Cost Structure of an NVR Without Monitor Output</a> — Another way to take display load off the recorder</li>
+        <li><a href="/en/blog/onvif-camera-retain-nvr-swap.html">Keep Your IP Cameras and Replace Only the NVR: How to Make the Proposal</a> — The steps when the recorder itself has to be replaced</li>
+        <li><a href="/en/blog/iptime-ip-camera-isolation-nox-vms.html">How to Isolate Chinese IP Cameras from the Internet and Use Them Safely with NOX</a> — Keeping cameras on the internal network with outside access through a single point</li>
+      </ul>
+
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="/en/company/"><span class="en-only">Company</span></a>
+            <a href="/en/products/"><span class="en-only">Products</span></a>
+            <a href="/en/services/"><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="en-only">API Docs</span></a>
+            <a href="/en/blog/"><span class="en-only">Blog</span></a>
+            <a href="/en/contact/"><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          
+          <span class="en-only">Business Registration 186-34-01502</span>
+          
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+  <script src="/assets/js/i18n.js?v=6"></script>
+</body>
+</html>

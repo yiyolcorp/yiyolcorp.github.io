@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- 생성 파일 — 원본은 src/blog/storage-calculator.html. 고친 뒤 make i18n -->
 <html lang="ko" data-lang-fixed="ko">
   <head>
     <!-- Google tag (gtag.js) -->
@@ -28,7 +29,7 @@
   <meta property="og:site_name" content="YIYOL" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:locale:alternate" content="en_US" />
-    <meta property="article:published_time" content="2026-07-01" />
+    <meta property="article:published_time" content="2026-03-29" />
     <meta property="article:modified_time" content="2026-11-26" />
     <meta property="article:publisher" content="https://yiyol.com/" />
 
@@ -53,7 +54,7 @@
     />
     <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="/assets/css/site.css?v=3" />
-    <link rel="stylesheet" href="/assets/css/blog.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/blog.css?v=4" />
 
     <style>
       /* Calculator Page Styles */
@@ -415,7 +416,7 @@
       "applicationCategory": "UtilityApplication",
       "operatingSystem": "Web Browser",
       "description": "Calculate CCTV recording storage capacity based on camera count, resolution, FPS, and recording hours.",
-      "datePublished": "2026-07-01",
+      "datePublished": "2026-03-29",
       "dateModified": "2026-11-26",
       "provider": {
         "@type": "Organization",
@@ -424,7 +425,7 @@
       "author": {
         "@type": "Organization",
         "name": "YIYOL",
-        "url": "https://yiyol.com"
+        "url": "https://yiyol.com/company/"
       },
       "publisher": {
         "@type": "Organization",
@@ -527,12 +528,12 @@
         </a>
         <div class="site-nav-right">
           <ul class="site-nav-links">
-            <li><a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a></li>
-            <li><a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a></li>
-            <li><a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a></li>
-            <li><a href="/blog/" class="nav-active"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a></li>
-            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="ko-only">개인·매장용</span><span class="en-only">For home &amp; shop</span><span aria-hidden="true"> ↗</span></a></li>
-            <li><a href="/contact/" class="nav-cta"><span class="ko-only">문의</span><span class="en-only">Contact</span></a></li>
+            <li><a href="/company/"><span class="ko-only">회사</span></a></li>
+            <li><a href="/products/"><span class="ko-only">제품</span></a></li>
+            <li><a href="/services/"><span class="ko-only">서비스</span></a></li>
+            <li><a href="/blog/" class="nav-active"><span class="ko-only">블로그</span></a></li>
+            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="ko-only">개인·매장용</span><span aria-hidden="true"> ↗</span></a></li>
+            <li><a href="/contact/" class="nav-cta"><span class="ko-only">문의</span></a></li>
           </ul>
           <div class="lang-switch">
             <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
@@ -556,15 +557,15 @@
           <span>›</span>
           <a href="/blog/">
             <span class="ko-only">블로그</span>
-            <span class="en-only">Blog</span>
+            
           </a>
           <span>›</span>
           <span class="ko-only">저장 용량 계산기</span>
-          <span class="en-only">Storage Calculator</span>
+          
         </div>
-        <h1><span class="ko-only">CCTV 저장 용량 계산기</span><span class="en-only">CCTV Storage Calculator</span></h1>
+        <h1><span class="ko-only">CCTV 저장 용량 계산기</span></h1>
         <p class="ko-only">카메라 수, 해상도, FPS, 녹화 시간으로 필요한 저장 용량을 계산하세요</p>
-        <p class="en-only">Calculate required storage based on camera count, resolution, FPS, and recording hours</p>
+        
       </div>
     </section>
 
@@ -575,11 +576,11 @@
       <div class="calc-tabs">
         <button class="calc-tab active" data-mode="duration" onclick="switchMode('duration')">
           <span class="ko-only">저장 기간 계산</span>
-          <span class="en-only">Retention Period</span>
+          
         </button>
         <button class="calc-tab" data-mode="capacity" onclick="switchMode('capacity')">
           <span class="ko-only">필요 용량 계산</span>
-          <span class="en-only">Required Capacity</span>
+          
         </button>
       </div>
 
@@ -590,7 +591,7 @@
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">카메라 채널 수</span>
-                <span class="en-only">Camera Channels</span>
+                
               </label>
               <input type="number" class="calc-input" id="dur-channels" min="1" max="256" value="4" oninput="calcDuration()">
               <span class="calc-input-hint">1 ~ 256</span>
@@ -598,7 +599,7 @@
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">해상도 / 품질</span>
-                <span class="en-only">Resolution / Quality</span>
+                
               </label>
               <select class="calc-select" id="dur-preset" onchange="onPresetChange('dur'); calcDuration();">
                 <option value="25">4K (25 Mbps)</option>
@@ -608,39 +609,39 @@
                 <option value="2">720p (2 Mbps)</option>
                 <option value="custom">
                   <span class="ko-only">커스텀 비트레이트</span>
-                  <span class="en-only">Custom Bitrate</span>
+                  
                 </option>
               </select>
             </div>
             <div class="calc-field custom-bitrate-row" id="dur-custom-row">
               <label class="calc-label">
                 <span class="ko-only">비트레이트 (Mbps)</span>
-                <span class="en-only">Bitrate (Mbps)</span>
+                
               </label>
               <input type="number" class="calc-input" id="dur-custom-bitrate" min="0.5" max="100" step="0.5" value="4" oninput="calcDuration()">
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">일일 녹화 시간</span>
-                <span class="en-only">Recording Hours/Day</span>
+                
               </label>
               <input type="number" class="calc-input" id="dur-hours" min="1" max="24" value="24" oninput="calcDuration()">
               <span class="calc-input-hint ko-only">1 ~ 24시간 (기본: 24시간 연속 녹화)</span>
-              <span class="calc-input-hint en-only">1 ~ 24 hours (default: 24h continuous)</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">프레임 레이트 (FPS)</span>
-                <span class="en-only">Frame Rate (FPS)</span>
+                
               </label>
               <input type="number" class="calc-input" id="dur-fps" min="1" max="60" value="20" oninput="calcDuration()">
               <span class="calc-input-hint ko-only">1 ~ 60 (기본: 20fps, 프리셋 기준: 30fps)</span>
-              <span class="calc-input-hint en-only">1 ~ 60 (default: 20fps, preset basis: 30fps)</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">총 저장 용량 (TB)</span>
-                <span class="en-only">Total Storage (TB)</span>
+                
               </label>
               <input type="number" class="calc-input" id="dur-storage" min="0.1" max="1000" step="0.1" value="4" oninput="calcDuration()">
             </div>
@@ -650,18 +651,18 @@
         <div class="calc-results" id="dur-results">
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">예상 저장 기간</div>
-            <div class="calc-result-label en-only">Retention Period</div>
-            <div class="calc-result-value"><span id="dur-days">0</span><span class="calc-result-unit ko-only">일</span><span class="calc-result-unit en-only">days</span></div>
+            
+            <div class="calc-result-value"><span id="dur-days">0</span><span class="calc-result-unit ko-only">일</span></div>
             <div class="calc-result-sub" id="dur-days-detail"></div>
           </div>
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">일일 데이터량</div>
-            <div class="calc-result-label en-only">Daily Data</div>
+            
             <div class="calc-result-value"><span id="dur-daily">0</span><span class="calc-result-unit">GB</span></div>
           </div>
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">월간 데이터량</div>
-            <div class="calc-result-label en-only">Monthly Data</div>
+            
             <div class="calc-result-value"><span id="dur-monthly">0</span><span class="calc-result-unit">GB</span></div>
           </div>
         </div>
@@ -674,7 +675,7 @@
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">카메라 채널 수</span>
-                <span class="en-only">Camera Channels</span>
+                
               </label>
               <input type="number" class="calc-input" id="cap-channels" min="1" max="256" value="4" oninput="calcCapacity()">
               <span class="calc-input-hint">1 ~ 256</span>
@@ -682,7 +683,7 @@
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">해상도 / 품질</span>
-                <span class="en-only">Resolution / Quality</span>
+                
               </label>
               <select class="calc-select" id="cap-preset" onchange="onPresetChange('cap'); calcCapacity();">
                 <option value="25">4K (25 Mbps)</option>
@@ -692,43 +693,43 @@
                 <option value="2">720p (2 Mbps)</option>
                 <option value="custom">
                   <span class="ko-only">커스텀 비트레이트</span>
-                  <span class="en-only">Custom Bitrate</span>
+                  
                 </option>
               </select>
             </div>
             <div class="calc-field custom-bitrate-row" id="cap-custom-row">
               <label class="calc-label">
                 <span class="ko-only">비트레이트 (Mbps)</span>
-                <span class="en-only">Bitrate (Mbps)</span>
+                
               </label>
               <input type="number" class="calc-input" id="cap-custom-bitrate" min="0.5" max="100" step="0.5" value="4" oninput="calcCapacity()">
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">일일 녹화 시간</span>
-                <span class="en-only">Recording Hours/Day</span>
+                
               </label>
               <input type="number" class="calc-input" id="cap-hours" min="1" max="24" value="24" oninput="calcCapacity()">
               <span class="calc-input-hint ko-only">1 ~ 24시간</span>
-              <span class="calc-input-hint en-only">1 ~ 24 hours</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">프레임 레이트 (FPS)</span>
-                <span class="en-only">Frame Rate (FPS)</span>
+                
               </label>
               <input type="number" class="calc-input" id="cap-fps" min="1" max="60" value="20" oninput="calcCapacity()">
               <span class="calc-input-hint ko-only">1 ~ 60 (기본: 20fps, 프리셋 기준: 30fps)</span>
-              <span class="calc-input-hint en-only">1 ~ 60 (default: 20fps, preset basis: 30fps)</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">보관 기간 (일)</span>
-                <span class="en-only">Retention Period (days)</span>
+                
               </label>
               <input type="number" class="calc-input" id="cap-days" min="1" max="365" value="30" oninput="calcCapacity()">
               <span class="calc-input-hint ko-only">원하는 녹화 보관 일수</span>
-              <span class="calc-input-hint en-only">Desired retention days</span>
+              
             </div>
           </div>
         </div>
@@ -736,17 +737,17 @@
         <div class="calc-results" id="cap-results">
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">필요 저장 용량</div>
-            <div class="calc-result-label en-only">Required Storage</div>
+            
             <div class="calc-result-value"><span id="cap-total">0</span><span class="calc-result-unit">TB</span></div>
           </div>
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">일일 데이터량</div>
-            <div class="calc-result-label en-only">Daily Data</div>
+            
             <div class="calc-result-value"><span id="cap-daily">0</span><span class="calc-result-unit">GB</span></div>
           </div>
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">월간 데이터량</div>
-            <div class="calc-result-label en-only">Monthly Data</div>
+            
             <div class="calc-result-value"><span id="cap-monthly">0</span><span class="calc-result-unit">GB</span></div>
           </div>
         </div>
@@ -755,7 +756,7 @@
         <div class="calc-hdd-rec" id="cap-hdd-rec">
           <div class="calc-hdd-title">
             <span class="ko-only">권장 HDD 구성</span>
-            <span class="en-only">Recommended HDD Configuration</span>
+            
           </div>
           <div class="calc-hdd-list" id="cap-hdd-list"></div>
         </div>
@@ -772,15 +773,7 @@
             <li>1080p 카메라 1대를 30fps로 24시간 녹화하면 하루 43.2~86.4GB가 쌓입니다.</li>
           </ul>
         </aside>
-        <aside class="post-summary en-only" aria-label="Key takeaways">
-          <p class="post-summary-label">Key takeaways</p>
-          <ul>
-            <li>This calculator estimates the storage CCTV recording needs from camera channels, resolution (bitrate), FPS, and daily recording hours.</li>
-            <li>"Retention Period" tells you how many days your disks can hold; "Required Capacity" gives the TB needed for a target number of days and a recommended HDD configuration.</li>
-            <li>Daily data (GB) = Bitrate (Mbps) × (FPS ÷ 30) × 3,600 × Hours (h) × Channels ÷ 8 ÷ 1,000.</li>
-            <li>One 1080p camera recording 24 hours a day at 30fps produces 43.2–86.4 GB per day.</li>
-          </ul>
-        </aside>
+        
       </div>
 
       <!-- Reference Table -->
@@ -788,20 +781,18 @@
         <h2 class="calc-ref-title ko-only">
           해상도별 비트레이트 참고표
         </h2>
-        <h2 class="calc-ref-title en-only">
-          Bitrate Reference by Resolution
-        </h2>
+        
         <table class="calc-ref-table">
           <thead>
             <tr>
               <th class="ko-only">해상도</th>
-              <th class="en-only">Resolution</th>
+              
               <th class="ko-only">화소수</th>
-              <th class="en-only">Pixels</th>
+              
               <th class="ko-only">일반 비트레이트</th>
-              <th class="en-only">Typical Bitrate</th>
+              
               <th class="ko-only">1채널 일일 용량 (24h, 30fps)</th>
-              <th class="en-only">1ch Daily (24h, 30fps)</th>
+              
             </tr>
           </thead>
           <tbody>
@@ -841,7 +832,7 @@
         <div class="calc-formula">
           <div class="calc-formula-title">
             <span class="ko-only">계산 공식</span>
-            <span class="en-only">Formula</span>
+            
           </div>
           <code>
             <span class="ko-only">
@@ -851,13 +842,7 @@
               <br>
               ※ 비트레이트 프리셋은 30fps 기준입니다. FPS 변경 시 비트레이트가 비례 조정됩니다.
             </span>
-            <span class="en-only">
-              Daily(GB) = Bitrate(Mbps) × (FPS ÷ 30) × 3,600 × Hours(h) × Channels ÷ 8 ÷ 1,000<br>
-              Retention Days = Total(TB) × 1,000 ÷ Daily(GB)<br>
-              Required(TB) = Daily(GB) × Days ÷ 1,000<br>
-              <br>
-              ※ Bitrate presets are based on 30fps. Changing FPS scales the bitrate proportionally.
-            </span>
+            
           </code>
         </div>
       </div>
@@ -865,7 +850,7 @@
       <!-- FAQ -->
       <div class="calc-ref-section calc-faq">
         <h2 class="calc-ref-title ko-only">자주 묻는 질문</h2>
-        <h2 class="calc-ref-title en-only">Frequently asked questions</h2>
+        
         <div class="ko-only">
           <h3>CCTV 저장 용량은 어떻게 계산하나요?</h3>
           <p>일일 용량(GB) = 비트레이트(Mbps) × (FPS ÷ 30) × 3,600 × 녹화시간(h) × 채널수 ÷ 8 ÷ 1,000으로 하루치 데이터량을 구한 뒤, 보관 일수를 곱하고 1,000으로 나누면 필요한 TB가 나옵니다. 위 계산기에 채널 수, 해상도, FPS, 녹화 시간, 보관 기간을 넣으면 같은 공식으로 바로 계산합니다.</p>
@@ -882,43 +867,28 @@
           <h3>보관 기간을 먼저 정했다면 어떤 탭을 써야 하나요?</h3>
           <p>'필요 용량 계산' 탭을 쓰세요. 원하는 보관 일수를 넣으면 필요한 저장 용량(TB), 일일·월간 데이터량, 권장 HDD 구성을 보여 줍니다. 반대로 디스크가 이미 정해져 있다면 '저장 기간 계산' 탭에 총 저장 용량을 넣어 예상 보관 일수를 확인합니다.</p>
         </div>
-        <div class="en-only">
-          <h3>How do you calculate CCTV storage capacity?</h3>
-          <p>Compute daily data with Daily (GB) = Bitrate (Mbps) × (FPS ÷ 30) × 3,600 × Hours (h) × Channels ÷ 8 ÷ 1,000, then multiply by the retention days and divide by 1,000 to get the TB required. Enter channels, resolution, FPS, recording hours, and retention in the calculator above and it applies the same formula instantly.</p>
-
-          <h3>How many GB per day does one 1080p CCTV camera use?</h3>
-          <p>Recording 24 hours a day at 30fps, it uses 43.2–86.4 GB per day, because the typical bitrate for 1080p is 4–8 Mbps. Fewer recording hours or a lower FPS reduce that proportionally.</p>
-
-          <h3>How much more storage does 4K CCTV need than 1080p?</h3>
-          <p>The typical bitrate for 4K is 16–25 Mbps, far higher than 1080p (4–8 Mbps). Recording 24 hours at 30fps needs 172.8–270.0 GB per channel per day, so compared with 43.2–86.4 GB for 1080p you need disks several times larger.</p>
-
-          <h3>Does lowering FPS reduce CCTV storage?</h3>
-          <p>Yes. The calculator's bitrate presets are based on 30fps, and changing FPS scales the bitrate by FPS ÷ 30. Halving the FPS at the same resolution halves the calculated storage.</p>
-
-          <h3>Which tab should I use if I already know the retention period?</h3>
-          <p>Use the "Required Capacity" tab. Enter the desired retention days and it shows the required storage (TB), daily and monthly data, and a recommended HDD configuration. If your disks are already fixed, enter the total storage in the "Retention Period" tab to see how many days it will hold.</p>
-        </div>
+        
       </div>
 
       <!-- Related posts -->
       <div class="calc-ref-section calc-related">
         <h2 class="calc-ref-title ko-only">관련 글</h2>
-        <h2 class="calc-ref-title en-only">Related posts</h2>
+        
         <ul>
           <li>
-            <a href="/blog/nvr-disk-calculator.html"><span class="ko-only">NVR 디스크 용량 계산기 (시스템 + 데이터)</span><span class="en-only">NVR Disk Calculator (System + Data)</span></a>
+            <a href="/blog/nvr-disk-calculator.html"><span class="ko-only">NVR 디스크 용량 계산기 (시스템 + 데이터)</span></a>
             <p class="ko-only">영상용 데이터 디스크와 OS·DB 메타데이터용 시스템 디스크를 나눠 계산합니다.</p>
-            <p class="en-only">Sizes the video data disk and the OS/DB metadata system disk separately.</p>
+            
           </li>
           <li>
-            <a href="/blog/headless-nvr-monitor-output-hardware-cost.html"><span class="ko-only">헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조</span><span class="en-only">What is a headless NVR? Specification and cost when local output is removed</span></a>
+            <a href="/blog/headless-nvr-monitor-output-hardware-cost.html"><span class="ko-only">헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조</span></a>
             <p class="ko-only">저장 용량을 정한 다음 결정해야 하는 NVR 본체 사양과 원가 구조를 다룹니다.</p>
-            <p class="en-only">The NVR specification and cost structure to settle once capacity is decided.</p>
+            
           </li>
           <li>
-            <a href="/blog/iptime-ip-camera-isolation-nox-vms.html"><span class="ko-only">중국산 IP카메라, 인터넷 차단으로 격리하고 NOX를 이용해서 안전하게 쓰는 법</span><span class="en-only">Isolating Chinese IP cameras from the internet and running them safely through NOX</span></a>
+            <a href="/blog/iptime-ip-camera-isolation-nox-vms.html"><span class="ko-only">중국산 IP카메라, 인터넷 차단으로 격리하고 NOX를 이용해서 안전하게 쓰는 법</span></a>
             <p class="ko-only">녹화를 시작하기 전에 카메라 네트워크를 격리하는 단계별 절차입니다.</p>
-            <p class="en-only">Step-by-step isolation of the camera network before recording starts.</p>
+            
           </li>
         </ul>
       </div>
@@ -932,31 +902,31 @@
           <div>
             <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
             <p class="yl-foot-tag ko-only">영상을 저장하고 관리하는 NVR·VMS,<br />그 위에서 판단하고 실행하는 AI 자동화</p>
-            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+            
           </div>
           <nav class="yl-foot-links" aria-label="Footer navigation">
-            <a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a>
-            <a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a>
-            <a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a>
-            <a href="/api/"><span class="ko-only">API 문서</span><span class="en-only">API Docs</span></a>
-            <a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a>
-            <a href="/contact/"><span class="ko-only">문의</span><span class="en-only">Contact</span></a>
+            <a href="/company/"><span class="ko-only">회사</span></a>
+            <a href="/products/"><span class="ko-only">제품</span></a>
+            <a href="/services/"><span class="ko-only">서비스</span></a>
+            <a href="/api/"><span class="ko-only">API 문서</span></a>
+            <a href="/blog/"><span class="ko-only">블로그</span></a>
+            <a href="/contact/"><span class="ko-only">문의</span></a>
           </nav>
         </div>
         <div class="yl-foot-meta">
           <span class="ko-only">서울특별시 금천구 가산디지털1로 75-15, 하우스디 와이즈타워 326호</span>
-          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          
           <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
           <span class="ko-only">사업자등록번호 186-34-01502</span>
-          <span class="en-only">Business Registration 186-34-01502</span>
+          
           <span class="ko-only">통신판매업 제2024-서울금천-1806호</span>
-          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+          
         </div>
         <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
       </div>
     </footer>
 
-    <script src="/assets/js/i18n.js?v=5"></script>
+    <script src="/assets/js/i18n.js?v=6"></script>
     <script>
       // Mode switching
       function switchMode(mode) {

@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- 생성 파일 — 원본은 src/blog/nvr-disk-calculator.html. 고친 뒤 make i18n -->
 <html lang="ko" data-lang-fixed="ko">
   <head>
     <!-- Google tag (gtag.js) -->
@@ -53,7 +54,7 @@
     />
     <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="/assets/css/site.css?v=3" />
-    <link rel="stylesheet" href="/assets/css/blog.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/blog.css?v=4" />
 
     <style>
       /* Calculator Page Styles */
@@ -580,7 +581,7 @@
       "author": {
         "@type": "Organization",
         "name": "YIYOL",
-        "url": "https://yiyol.com"
+        "url": "https://yiyol.com/company/"
       },
       "publisher": {
         "@type": "Organization",
@@ -683,12 +684,12 @@
         </a>
         <div class="site-nav-right">
           <ul class="site-nav-links">
-            <li><a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a></li>
-            <li><a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a></li>
-            <li><a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a></li>
-            <li><a href="/blog/" class="nav-active"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a></li>
-            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="ko-only">개인·매장용</span><span class="en-only">For home &amp; shop</span><span aria-hidden="true"> ↗</span></a></li>
-            <li><a href="/contact/" class="nav-cta"><span class="ko-only">문의</span><span class="en-only">Contact</span></a></li>
+            <li><a href="/company/"><span class="ko-only">회사</span></a></li>
+            <li><a href="/products/"><span class="ko-only">제품</span></a></li>
+            <li><a href="/services/"><span class="ko-only">서비스</span></a></li>
+            <li><a href="/blog/" class="nav-active"><span class="ko-only">블로그</span></a></li>
+            <li><a href="https://nox.yiyol.com/?utm_source=yiyol.com&amp;utm_medium=referral&amp;utm_campaign=nav" target="_blank" rel="noopener"><span class="ko-only">개인·매장용</span><span aria-hidden="true"> ↗</span></a></li>
+            <li><a href="/contact/" class="nav-cta"><span class="ko-only">문의</span></a></li>
           </ul>
           <div class="lang-switch">
             <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
@@ -712,15 +713,15 @@
           <span>›</span>
           <a href="/blog/">
             <span class="ko-only">블로그</span>
-            <span class="en-only">Blog</span>
+            
           </a>
           <span>›</span>
           <span class="ko-only">NVR 디스크 용량 계산기</span>
-          <span class="en-only">NVR Disk Calculator</span>
+          
         </div>
-        <h1><span class="ko-only">NVR 디스크 용량 계산기</span><span class="en-only">NVR Disk Calculator</span></h1>
+        <h1><span class="ko-only">NVR 디스크 용량 계산기</span></h1>
         <p class="ko-only">영상용 <b>데이터 디스크</b>와 OS·DB용 <b>시스템 디스크</b>의 필요 용량을 각각 계산하세요</p>
-        <p class="en-only">Size the video <b>Data Disk</b> and the OS/DB <b>System Disk</b> separately</p>
+        
       </div>
     </section>
 
@@ -730,14 +731,14 @@
       <!-- Concept intro -->
       <div class="calc-intro">
         <div class="calc-intro-card data">
-          <h3><span class="ko-only">데이터 디스크 (영상)</span><span class="en-only">Data Disk (Video)</span></h3>
+          <h3><span class="ko-only">데이터 디스크 (영상)</span></h3>
           <p class="ko-only">카메라 RTSP 스트림을 녹화한 <b>영상 파일</b>이 저장됩니다. 채널·비트레이트·보관 기간에 비례해 수 TB~수십 TB로 커집니다. 보통 대용량 HDD를 씁니다.</p>
-          <p class="en-only">Holds the recorded <b>video files</b> from camera RTSP streams. Grows to many TB with channels, bitrate and retention. Usually large HDDs.</p>
+          
         </div>
         <div class="calc-intro-card sys">
-          <h3><span class="ko-only">시스템 디스크 (OS · DB)</span><span class="en-only">System Disk (OS · DB)</span></h3>
+          <h3><span class="ko-only">시스템 디스크 (OS · DB)</span></h3>
           <p class="ko-only">OS·Docker 이미지와 <b>PostgreSQL 메타데이터</b>(녹화 세그먼트 인덱스·이벤트 등)가 저장됩니다. 영상이 아니라 색인이므로 수십 GB 규모입니다. 보통 SSD를 씁니다.</p>
-          <p class="en-only">Holds the OS/Docker images and <b>PostgreSQL metadata</b> (segment index, events). It is an index, not video, so only tens of GB. Usually an SSD.</p>
+          
         </div>
       </div>
 
@@ -745,11 +746,11 @@
       <div class="calc-tabs">
         <button class="calc-tab active" data-mode="disk" onclick="switchMode('disk')">
           <span class="ko-only">디스크 용량 산정</span>
-          <span class="en-only">Disk Sizing</span>
+          
         </button>
         <button class="calc-tab" data-mode="retention" onclick="switchMode('retention')">
           <span class="ko-only">저장 기간 계산</span>
-          <span class="en-only">Retention Period</span>
+          
         </button>
       </div>
 
@@ -760,7 +761,7 @@
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">카메라 채널 수</span>
-                <span class="en-only">Camera Channels</span>
+                
               </label>
               <input type="number" class="calc-input" id="d-channels" min="1" max="256" value="32" oninput="calcDisk()">
               <span class="calc-input-hint">1 ~ 256</span>
@@ -768,7 +769,7 @@
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">해상도 / 품질</span>
-                <span class="en-only">Resolution / Quality</span>
+                
               </label>
               <select class="calc-select" id="d-preset" onchange="onPresetChange('d'); calcDisk();">
                 <option value="25">4K (25 Mbps)</option>
@@ -782,62 +783,62 @@
             <div class="calc-field custom-bitrate-row" id="d-custom-row">
               <label class="calc-label">
                 <span class="ko-only">비트레이트 (Mbps)</span>
-                <span class="en-only">Bitrate (Mbps)</span>
+                
               </label>
               <input type="number" class="calc-input" id="d-custom-bitrate" min="0.5" max="100" step="0.5" value="4" oninput="calcDisk()">
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">일일 녹화 시간</span>
-                <span class="en-only">Recording Hours/Day</span>
+                
               </label>
               <input type="number" class="calc-input" id="d-hours" min="1" max="24" value="24" oninput="calcDisk()">
               <span class="calc-input-hint ko-only">1 ~ 24시간 (기본: 24시간 연속 녹화)</span>
-              <span class="calc-input-hint en-only">1 ~ 24 hours (default: 24h continuous)</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">프레임 레이트 (FPS)</span>
-                <span class="en-only">Frame Rate (FPS)</span>
+                
               </label>
               <input type="number" class="calc-input" id="d-fps" min="1" max="60" value="30" oninput="calcDisk()">
               <span class="calc-input-hint ko-only">1 ~ 60 (프리셋 기준: 30fps)</span>
-              <span class="calc-input-hint en-only">1 ~ 60 (preset basis: 30fps)</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">보관 기간 (일)</span>
-                <span class="en-only">Retention Period (days)</span>
+                
               </label>
               <input type="number" class="calc-input" id="d-days" min="1" max="1095" value="60" oninput="calcDisk()">
               <span class="calc-input-hint ko-only">원하는 녹화 보관 일수 (예: 2개월 = 60일)</span>
-              <span class="calc-input-hint en-only">Desired retention days (e.g. 2 months = 60)</span>
+              
             </div>
 
             <!-- System disk options -->
             <div class="calc-subhead">
               <span class="ko-only">시스템 디스크 세부 옵션</span>
-              <span class="en-only">System Disk Options</span>
+              
             </div>
 
             <div class="calc-field calc-check">
               <input type="checkbox" id="d-encrypt" checked onchange="calcDisk()">
               <label for="d-encrypt">
                 <span class="ko-only">녹화 암호화 (NOXV / NIS) — 메타데이터 행 크기 증가</span>
-                <span class="en-only">Encrypted recording (NOXV / NIS) — larger metadata rows</span>
+                
               </label>
             </div>
             <div class="calc-field calc-check">
               <input type="checkbox" id="d-audio" onchange="calcDisk()">
               <label for="d-audio">
                 <span class="ko-only">오디오 트랙 함께 녹화</span>
-                <span class="en-only">Record audio track as well</span>
+                
               </label>
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">이벤트 / 분석 활동량</span>
-                <span class="en-only">Event / Analytics Activity</span>
+                
               </label>
               <select class="calc-select" id="d-activity" onchange="calcDisk()">
                 <option value="0" data-ko="없음 (분석·이벤트 미사용)" data-en="None (no analytics/events)">없음 (분석·이벤트 미사용)</option>
@@ -845,25 +846,25 @@
                 <option value="1" data-ko="많음 (분석 상시·객체 밀집)" data-en="Heavy (always-on analytics)">많음 (분석 상시·객체 밀집)</option>
               </select>
               <span class="calc-input-hint ko-only">이벤트·ONVIF 메타데이터·썸네일·인물 색인 여유분</span>
-              <span class="calc-input-hint en-only">Headroom for events, metadata, thumbnails, indexes</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">시스템 기본 용량 (GB)</span>
-                <span class="en-only">Base OS/Docker (GB)</span>
+                
               </label>
               <input type="number" class="calc-input" id="d-base" min="5" max="500" value="40" oninput="calcDisk()">
               <span class="calc-input-hint ko-only">OS + Docker 이미지 + 로그 여유 (기본 40GB)</span>
-              <span class="calc-input-hint en-only">OS + Docker images + log headroom (default 40GB)</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">시스템 디스크 여유 마진 (%)</span>
-                <span class="en-only">System Disk Safety Margin (%)</span>
+                
               </label>
               <input type="number" class="calc-input" id="d-margin" min="0" max="100" value="30" oninput="calcDisk()">
               <span class="calc-input-hint ko-only">시스템 디스크는 가득 채우지 않도록 여유 확보</span>
-              <span class="calc-input-hint en-only">Never fill a system disk; keep free space</span>
+              
             </div>
           </div>
         </div>
@@ -871,31 +872,31 @@
         <!-- Data Disk results -->
         <h2 class="calc-section-heading">
           <span class="ko-only">데이터 디스크 (영상)</span>
-          <span class="en-only">Data Disk (Video)</span>
+          
           <span class="pill data">Video</span>
         </h2>
         <div class="calc-results">
           <div class="calc-result-card hero-card">
             <div class="calc-result-label ko-only">필요 저장 용량</div>
-            <div class="calc-result-label en-only">Required Storage</div>
+            
             <div class="calc-result-value"><span id="d-video-tb">0</span><span class="calc-result-unit">TB</span></div>
             <div class="calc-result-sub" id="d-video-sub"></div>
           </div>
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">일일 데이터량</div>
-            <div class="calc-result-label en-only">Daily Data</div>
+            
             <div class="calc-result-value"><span id="d-video-daily">0</span><span class="calc-result-unit">GB</span></div>
           </div>
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">월간 데이터량</div>
-            <div class="calc-result-label en-only">Monthly Data</div>
+            
             <div class="calc-result-value"><span id="d-video-monthly">0</span><span class="calc-result-unit">GB</span></div>
           </div>
         </div>
         <div class="calc-hdd-rec">
           <div class="calc-hdd-title">
             <span class="ko-only">권장 HDD 구성 (데이터 디스크)</span>
-            <span class="en-only">Recommended HDD Configuration (Data Disk)</span>
+            
           </div>
           <div class="calc-hdd-list" id="d-hdd-list"></div>
         </div>
@@ -903,24 +904,24 @@
         <!-- System Disk results -->
         <h2 class="calc-section-heading">
           <span class="ko-only">시스템 디스크 (OS · PostgreSQL)</span>
-          <span class="en-only">System Disk (OS · PostgreSQL)</span>
+          
           <span class="pill sys">OS · DB</span>
         </h2>
         <div class="calc-results">
           <div class="calc-result-card sys hero-card">
             <div class="calc-result-label ko-only">필요 시스템 디스크 용량</div>
-            <div class="calc-result-label en-only">Required System Disk</div>
+            
             <div class="calc-result-value"><span id="d-sys-total">0</span><span class="calc-result-unit">GB</span></div>
             <div class="calc-result-sub" id="d-sys-sub"></div>
           </div>
           <div class="calc-result-card sys">
             <div class="calc-result-label ko-only">시스템 기본 (OS·Docker)</div>
-            <div class="calc-result-label en-only">Base (OS·Docker)</div>
+            
             <div class="calc-result-value"><span id="d-sys-base">0</span><span class="calc-result-unit">GB</span></div>
           </div>
           <div class="calc-result-card sys">
             <div class="calc-result-label ko-only">PostgreSQL 메타데이터</div>
-            <div class="calc-result-label en-only">PostgreSQL Metadata</div>
+            
             <div class="calc-result-value"><span id="d-sys-db">0</span><span class="calc-result-unit">GB</span></div>
             <div class="calc-result-sub" id="d-sys-rows"></div>
           </div>
@@ -928,7 +929,7 @@
         <div class="calc-hdd-rec">
           <div class="calc-hdd-title">
             <span class="ko-only">권장 SSD 구성 (시스템 디스크)</span>
-            <span class="en-only">Recommended SSD (System Disk)</span>
+            
           </div>
           <div class="calc-hdd-list" id="d-ssd-list"></div>
         </div>
@@ -939,11 +940,7 @@
             그래서 시스템 디스크는 데이터 디스크의 <span id="d-ratio">-</span> 수준에 불과합니다. 실제 사용량은 PostgreSQL의 압축(TOAST)으로 더 작을 수 있으며,
             분석 썸네일을 DB에 인라인 저장하는 구성에서는 활동량에 따라 더 커질 수 있어 '활동량' 옵션으로 보정합니다.
           </span>
-          <span class="en-only">
-            <b>Note</b> — Video is stored only on the Data Disk (or separate storage). PostgreSQL keeps <b>metadata only</b> (segment index, events),
-            so the System Disk is just <span id="d-ratio-en">-</span> of the Data Disk. Actual usage may be smaller thanks to PostgreSQL TOAST compression,
-            and larger if analytics thumbnails are stored inline in the DB — adjust with the "Activity" option.
-          </span>
+          
         </div>
       </div>
 
@@ -954,7 +951,7 @@
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">카메라 채널 수</span>
-                <span class="en-only">Camera Channels</span>
+                
               </label>
               <input type="number" class="calc-input" id="r-channels" min="1" max="256" value="32" oninput="calcRetention()">
               <span class="calc-input-hint">1 ~ 256</span>
@@ -962,7 +959,7 @@
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">해상도 / 품질</span>
-                <span class="en-only">Resolution / Quality</span>
+                
               </label>
               <select class="calc-select" id="r-preset" onchange="onPresetChange('r'); calcRetention();">
                 <option value="25">4K (25 Mbps)</option>
@@ -976,32 +973,32 @@
             <div class="calc-field custom-bitrate-row" id="r-custom-row">
               <label class="calc-label">
                 <span class="ko-only">비트레이트 (Mbps)</span>
-                <span class="en-only">Bitrate (Mbps)</span>
+                
               </label>
               <input type="number" class="calc-input" id="r-custom-bitrate" min="0.5" max="100" step="0.5" value="4" oninput="calcRetention()">
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">일일 녹화 시간</span>
-                <span class="en-only">Recording Hours/Day</span>
+                
               </label>
               <input type="number" class="calc-input" id="r-hours" min="1" max="24" value="24" oninput="calcRetention()">
               <span class="calc-input-hint ko-only">1 ~ 24시간</span>
-              <span class="calc-input-hint en-only">1 ~ 24 hours</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">프레임 레이트 (FPS)</span>
-                <span class="en-only">Frame Rate (FPS)</span>
+                
               </label>
               <input type="number" class="calc-input" id="r-fps" min="1" max="60" value="30" oninput="calcRetention()">
               <span class="calc-input-hint ko-only">1 ~ 60 (프리셋 기준: 30fps)</span>
-              <span class="calc-input-hint en-only">1 ~ 60 (preset basis: 30fps)</span>
+              
             </div>
             <div class="calc-field">
               <label class="calc-label">
                 <span class="ko-only">데이터 디스크 용량 (TB)</span>
-                <span class="en-only">Data Disk Capacity (TB)</span>
+                
               </label>
               <input type="number" class="calc-input" id="r-storage" min="0.1" max="2000" step="0.1" value="80" oninput="calcRetention()">
             </div>
@@ -1011,24 +1008,24 @@
         <div class="calc-results">
           <div class="calc-result-card hero-card">
             <div class="calc-result-label ko-only">예상 저장 기간</div>
-            <div class="calc-result-label en-only">Retention Period</div>
-            <div class="calc-result-value"><span id="r-days">0</span><span class="calc-result-unit ko-only">일</span><span class="calc-result-unit en-only">days</span></div>
+            
+            <div class="calc-result-value"><span id="r-days">0</span><span class="calc-result-unit ko-only">일</span></div>
             <div class="calc-result-sub" id="r-days-detail"></div>
           </div>
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">일일 데이터량</div>
-            <div class="calc-result-label en-only">Daily Data</div>
+            
             <div class="calc-result-value"><span id="r-daily">0</span><span class="calc-result-unit">GB</span></div>
           </div>
           <div class="calc-result-card">
             <div class="calc-result-label ko-only">월간 데이터량</div>
-            <div class="calc-result-label en-only">Monthly Data</div>
+            
             <div class="calc-result-value"><span id="r-monthly">0</span><span class="calc-result-unit">GB</span></div>
           </div>
         </div>
         <div class="calc-note">
           <span class="ko-only">이 탭은 <b>데이터 디스크(영상)</b> 기준 저장 기간을 계산합니다. 시스템 디스크 용량은 <b>디스크 용량 산정</b> 탭에서 확인하세요.</span>
-          <span class="en-only">This tab computes retention for the <b>Data Disk (video)</b>. For the System Disk, use the <b>Disk Sizing</b> tab.</span>
+          
         </div>
       </div>
 
@@ -1043,15 +1040,7 @@
             <li>녹화 암호화, 오디오 녹화, 이벤트·분석 활동량에 따라 메타데이터 크기가 달라지며, 계산기 옵션으로 반영합니다.</li>
           </ul>
         </aside>
-        <aside class="post-summary en-only" aria-label="Key takeaways">
-          <p class="post-summary-label">Key takeaways</p>
-          <ul>
-            <li>NVR storage should be sized as two disks: a Data Disk for video files and a System Disk for the OS, Docker, and PostgreSQL metadata.</li>
-            <li>The Data Disk grows to many TB with channels, bitrate, and retention, and usually uses large HDDs.</li>
-            <li>The System Disk holds only an index such as recording segment entries and events, not video, so it is only tens of GB and usually an SSD.</li>
-            <li>Encrypted recording, audio recording, and event/analytics activity change the metadata size, and the calculator accounts for them as options.</li>
-          </ul>
-        </aside>
+        
       </div>
 
       <!-- Reference Table -->
@@ -1059,20 +1048,18 @@
         <h2 class="calc-ref-title ko-only">
           해상도별 비트레이트 참고표
         </h2>
-        <h2 class="calc-ref-title en-only">
-          Bitrate Reference by Resolution
-        </h2>
+        
         <table class="calc-ref-table">
           <thead>
             <tr>
               <th class="ko-only">해상도</th>
-              <th class="en-only">Resolution</th>
+              
               <th class="ko-only">화소수</th>
-              <th class="en-only">Pixels</th>
+              
               <th class="ko-only">일반 비트레이트</th>
-              <th class="en-only">Typical Bitrate</th>
+              
               <th class="ko-only">1채널 일일 용량 (24h, 30fps)</th>
-              <th class="en-only">1ch Daily (24h, 30fps)</th>
+              
             </tr>
           </thead>
           <tbody>
@@ -1112,7 +1099,7 @@
         <div class="calc-formula">
           <div class="calc-formula-title">
             <span class="ko-only">계산 공식</span>
-            <span class="en-only">Formula</span>
+            
           </div>
           <code>
             <span class="ko-only">
@@ -1129,20 +1116,7 @@
               ※ 비트레이트 프리셋은 30fps 기준이며 FPS 변경 시 비례 조정됩니다.<br>
               ※ 영상 원본은 PostgreSQL에 저장되지 않습니다(메타데이터만 기록).
             </span>
-            <span class="en-only">
-              <b>[Data Disk · Video]</b><br>
-              Daily(GB) = Bitrate(Mbps) × (FPS ÷ 30) × 3,600 × Hours(h) × Channels ÷ 8 ÷ 1,000<br>
-              Data Disk(TB) = Daily(GB) × Days ÷ 1,000<br>
-              <br>
-              <b>[System Disk · PostgreSQL metadata]</b><br>
-              Segment rows = 60 × Hours(h) × Days × Channels  &nbsp;(1-minute segments, per track)<br>
-              Metadata(GB) = rows × rowSize(enc 5KB / plain 3KB) ÷ 10⁹ × (1 + activity%) × 1.25<br>
-              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(+1.5KB/row per track if audio · 1.25 = WAL/index/VACUUM headroom)<br>
-              System Disk(GB) = (Base + Metadata) × (1 + margin%)<br>
-              <br>
-              ※ Bitrate presets are based on 30fps; changing FPS scales proportionally.<br>
-              ※ Video is never stored in PostgreSQL (metadata only).
-            </span>
+            
           </code>
         </div>
       </div>
@@ -1150,7 +1124,7 @@
       <!-- FAQ -->
       <div class="calc-ref-section calc-faq">
         <h2 class="calc-ref-title ko-only">자주 묻는 질문</h2>
-        <h2 class="calc-ref-title en-only">Frequently asked questions</h2>
+        
         <div class="ko-only">
           <h3>NVR 시스템 디스크와 데이터 디스크는 무엇이 다른가요?</h3>
           <p>데이터 디스크에는 카메라 RTSP 스트림을 녹화한 영상 파일이 저장되고, 시스템 디스크에는 OS·Docker 이미지와 PostgreSQL 메타데이터가 저장됩니다. 영상 원본은 PostgreSQL에 들어가지 않고 세그먼트 인덱스·이벤트 같은 메타데이터만 기록되므로 시스템 디스크는 데이터 디스크보다 훨씬 작습니다. 그래서 데이터 디스크는 대용량 HDD, 시스템 디스크는 SSD를 쓰는 것이 일반적입니다.</p>
@@ -1167,43 +1141,28 @@
           <h3>NVR 데이터 디스크 용량은 어떻게 정하나요?</h3>
           <p>일일 용량(GB) = 비트레이트(Mbps) × (FPS ÷ 30) × 3,600 × 녹화시간(h) × 채널수 ÷ 8 ÷ 1,000으로 하루치를 구하고, 보관 일수를 곱한 뒤 1,000으로 나누면 필요한 TB가 나옵니다. 예를 들어 1080p 카메라 1대를 30fps로 24시간 녹화하면 하루 43.2~86.4GB가 쌓입니다. 계산기의 '디스크 용량 산정' 탭은 이 값과 권장 HDD 구성을 함께 보여 줍니다.</p>
         </div>
-        <div class="en-only">
-          <h3>What is the difference between an NVR system disk and data disk?</h3>
-          <p>The Data Disk stores the video files recorded from camera RTSP streams, while the System Disk stores the OS/Docker images and PostgreSQL metadata. Video is never stored in PostgreSQL, only metadata such as the segment index and events, so the System Disk is far smaller than the Data Disk. That is why the Data Disk usually uses large HDDs and the System Disk an SSD.</p>
-
-          <h3>How many GB does an NVR system disk (SSD) need?</h3>
-          <p>Usually only tens of GB. The calculator adds PostgreSQL metadata to the base OS/Docker size (default 40GB) and applies a safety margin so the system disk never fills up. Metadata grows as channels, recording hours, and retention days increase.</p>
-
-          <h3>How is NVR PostgreSQL metadata size calculated?</h3>
-          <p>Count rows on a 1-minute segment basis (60 × Hours × Days × Channels) and multiply by the row size (5KB encrypted, 3KB plain). Then multiply by the event/analytics activity ratio and by 1.25 for WAL, index, and VACUUM headroom, adding 1.5KB per row per track if audio is recorded. Actual usage may be smaller thanks to PostgreSQL TOAST compression.</p>
-
-          <h3>Does encrypted recording need a larger system disk?</h3>
-          <p>Yes. With encrypted recording (NOXV / NIS) turned on, each metadata row grows from 3KB to 5KB. Selecting the encrypted recording option in the calculator reflects that difference in the System Disk size.</p>
-
-          <h3>How do you size an NVR data disk?</h3>
-          <p>Compute daily data with Daily (GB) = Bitrate (Mbps) × (FPS ÷ 30) × 3,600 × Hours (h) × Channels ÷ 8 ÷ 1,000, then multiply by retention days and divide by 1,000 to get the TB required. For example, one 1080p camera recording 24 hours at 30fps produces 43.2–86.4 GB per day. The calculator's Disk Sizing tab shows this value together with a recommended HDD configuration.</p>
-        </div>
+        
       </div>
 
       <!-- Related posts -->
       <div class="calc-ref-section calc-related">
         <h2 class="calc-ref-title ko-only">관련 글</h2>
-        <h2 class="calc-ref-title en-only">Related posts</h2>
+        
         <ul>
           <li>
-            <a href="/blog/storage-calculator.html"><span class="ko-only">CCTV 녹화 저장 용량 계산기</span><span class="en-only">CCTV Storage Calculator</span></a>
+            <a href="/blog/storage-calculator.html"><span class="ko-only">CCTV 녹화 저장 용량 계산기</span></a>
             <p class="ko-only">카메라 수·해상도·녹화 시간만으로 필요한 저장 용량을 빠르게 추산합니다.</p>
-            <p class="en-only">A quicker estimate of required capacity from camera count, resolution, and recording hours.</p>
+            
           </li>
           <li>
-            <a href="/blog/headless-nvr-monitor-output-hardware-cost.html"><span class="ko-only">헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조</span><span class="en-only">What is a headless NVR? Specification and cost when local output is removed</span></a>
+            <a href="/blog/headless-nvr-monitor-output-hardware-cost.html"><span class="ko-only">헤드리스 NVR이란? 모니터 출력을 걷어낸 NVR의 사양과 원가 구조</span></a>
             <p class="ko-only">디스크 다음으로 NVR 사양을 좌우하는 요소인 화면 출력 부하를 단계별로 분해합니다.</p>
-            <p class="en-only">After disk, the next factor that sets NVR specification: the display output path, broken down stage by stage.</p>
+            
           </li>
           <li>
-            <a href="/blog/why-nvr-hardware-makers-need-software-partner.html"><span class="ko-only">NVR 하드웨어 제조사가 소프트웨어 파트너를 선택해야 하는 이유</span><span class="en-only">Why NVR hardware makers choose a software partner</span></a>
+            <a href="/blog/why-nvr-hardware-makers-need-software-partner.html"><span class="ko-only">NVR 하드웨어 제조사가 소프트웨어 파트너를 선택해야 하는 이유</span></a>
             <p class="ko-only">하드웨어 구성을 마친 뒤 마주치는 소프트웨어 개발 비용과 인증 기간을 정리합니다.</p>
-            <p class="en-only">The software development cost and certification timeline that follow once the hardware is settled.</p>
+            
           </li>
         </ul>
       </div>
@@ -1217,31 +1176,31 @@
           <div>
             <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
             <p class="yl-foot-tag ko-only">영상을 저장하고 관리하는 NVR·VMS,<br />그 위에서 판단하고 실행하는 AI 자동화</p>
-            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+            
           </div>
           <nav class="yl-foot-links" aria-label="Footer navigation">
-            <a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a>
-            <a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a>
-            <a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a>
-            <a href="/api/"><span class="ko-only">API 문서</span><span class="en-only">API Docs</span></a>
-            <a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a>
-            <a href="/contact/"><span class="ko-only">문의</span><span class="en-only">Contact</span></a>
+            <a href="/company/"><span class="ko-only">회사</span></a>
+            <a href="/products/"><span class="ko-only">제품</span></a>
+            <a href="/services/"><span class="ko-only">서비스</span></a>
+            <a href="/api/"><span class="ko-only">API 문서</span></a>
+            <a href="/blog/"><span class="ko-only">블로그</span></a>
+            <a href="/contact/"><span class="ko-only">문의</span></a>
           </nav>
         </div>
         <div class="yl-foot-meta">
           <span class="ko-only">서울특별시 금천구 가산디지털1로 75-15, 하우스디 와이즈타워 326호</span>
-          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          
           <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
           <span class="ko-only">사업자등록번호 186-34-01502</span>
-          <span class="en-only">Business Registration 186-34-01502</span>
+          
           <span class="ko-only">통신판매업 제2024-서울금천-1806호</span>
-          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+          
         </div>
         <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
       </div>
     </footer>
 
-    <script src="/assets/js/i18n.js?v=5"></script>
+    <script src="/assets/js/i18n.js?v=6"></script>
     <script>
       // Mode switching
       function switchMode(mode) {
