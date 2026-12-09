@@ -110,17 +110,6 @@
           },
           {
             "@type": "Offer",
-            "name": "NOX Standard monthly subscription (homes and shops)",
-            "url": "https://nox.yiyol.com/pricing",
-            "description": "Up to four cameras free; monthly subscriptions for 8 or 16 cameras. Pricing is listed on nox.yiyol.com.",
-            "itemOffered": {
-              "@type": "SoftwareApplication",
-              "name": "NOX NVR/VMS",
-              "applicationCategory": "BusinessApplication"
-            }
-          },
-          {
-            "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
               "name": "AI process anomaly detection and automated response",
@@ -294,11 +283,6 @@
             "price": "0",
             "priceCurrency": "KRW",
             "url": "https://nox.yiyol.com/install"
-          },
-          {
-            "@type": "Offer",
-            "name": "Standard monthly subscription (homes and shops; pricing on nox.yiyol.com)",
-            "url": "https://nox.yiyol.com/pricing"
           },
           {
             "@type": "Offer",
