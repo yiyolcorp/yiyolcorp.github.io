@@ -102,8 +102,7 @@
   </url>
 
   <!-- NOX Product
-       NOX 홈(/nox/)은 nox.yiyol.com 으로 이동하는 noindex 페이지라 넣지 않는다.
-       제품 홈은 https://nox.yiyol.com/sitemap.xml 에 들어 있다. -->
+       NOX 홈(/nox/)은 /products/ 로 이동하는 noindex 페이지라 넣지 않는다. -->
   <url>
     <loc>https://yiyol.com/nox/intro.html</loc>
     <lastmod>2026-12-01</lastmod>
