@@ -530,13 +530,24 @@ a.sv-case-card:hover, a.sv-product-card:hover { background: var(--color-paper-2)
 .sv-path { padding-top: var(--space-md); min-width: 0; }
 .sv-path h4 { font-size: var(--text-md); font-weight: 600; color: var(--color-ink); }
 .sv-path p { margin-top: var(--space-3xs); color: var(--color-ink-2); }
+/* 목록 표시는 sv-check-list 와 같은 짧은 선 — 글머리가 제목·본문 왼쪽 선에 맞는다 */
 .sv-path ul {
   margin-top: var(--space-xs);
-  padding-left: 1.1em;
-  list-style: disc;
+  padding-left: 0;
+  list-style: none;
   color: var(--color-ink-2);
 }
+.sv-path li { position: relative; padding-left: var(--space-md); }
+.sv-path li::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0.8em;
+  width: 8px; height: var(--rule-hair);
+  background: var(--color-accent);
+}
 .sv-path li + li { margin-top: var(--space-3xs); }
+/* 길이 하나뿐이면 두 칸으로 나누지 않는다 */
+.sv-paths:has(> .sv-path:only-child) { grid-template-columns: minmax(0, 1fr); }
 .sv-path .sv-more-wrap { margin-top: var(--space-sm); }
 @media (max-width: 760px) {
   .sv-paths { grid-template-columns: minmax(0, 1fr); gap: 0; }

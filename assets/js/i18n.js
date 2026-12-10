@@ -11,7 +11,7 @@
   }
 
   // 언어별 URL 이 따로 있는 경로 (scripts/build_i18n.py 의 PAGES 와 블로그)
-  var SPLIT_PATHS = ['/', '/products/', '/services/', '/solutions/', '/company/', '/contact/', '/blog/'];
+  var SPLIT_PATHS = ['/', '/products/', '/products/nox-a08/', '/products/relay/', '/products/export/', '/products/mobile/', '/services/', '/solutions/', '/company/', '/contact/', '/blog/'];
   function isSplitPath(path) {
     return SPLIT_PATHS.indexOf(path) !== -1 || (path.indexOf('/blog/') === 0 && /\.html$/.test(path));
   }

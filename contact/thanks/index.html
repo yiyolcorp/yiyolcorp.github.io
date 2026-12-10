@@ -71,9 +71,6 @@
             <p class="ko-only" data-for="default">검토 후 입력하신 이메일로 회신드립니다. 급한 내용은 <a href="mailto:yiyol@yiyol.com" style="color:var(--color-accent);font-weight:600">yiyol@yiyol.com</a>으로 알려 주십시오.</p>
             <p class="en-only" data-for="default">We will review it and reply to the email address you gave. For anything urgent, write to <a href="mailto:yiyol@yiyol.com" style="color:var(--color-accent);font-weight:600">yiyol@yiyol.com</a>.</p>
 
-            <p class="ko-only" data-for="trial" hidden>입력하신 이메일로 <strong>접수번호와 안내 메일</strong>을 보냈습니다. 담당자가 확인한 뒤 <strong>설치 이미지를 받는 방법</strong>을 메일로 보내 드립니다. 설치한 뒤 <strong>설정 &gt; 시스템 &gt; 라이선스</strong> 화면에서 받은 <code>license-request.json</code> 을 그 메일에 답장으로 보내 주시면 평가 라이선스(최대 16채널 · 30일)를 발급해 드립니다. 라이선스를 받기 전에도 Free 모드(4채널)로 바로 써 보실 수 있습니다. 메일이 보이지 않으면 스팸함을 확인해 주세요.</p>
-            <p class="en-only" data-for="trial" hidden>We have emailed your request number. Once we review your request, we will email you how to download the installer image. After installing, reply to that email with the <code>license-request.json</code> from <strong>Settings &gt; System &gt; License</strong> and we will issue the evaluation license (up to 16 channels, 30 days). Until then, NOX runs in Free mode on four channels. If the email is missing, check your spam folder.</p>
-
             <p class="ko-only" data-for="brochure" hidden>제품 소개서, 기능 상세, 규격서를 입력하신 이메일로 보내 드립니다. 적어 주신 현장 조건에 맞춰 필요한 자료를 함께 준비합니다.</p>
             <p class="en-only" data-for="brochure" hidden>We will email the product overview, detailed feature list, and spec sheet, prepared for the site conditions you described.</p>
           </div>
@@ -83,10 +80,10 @@
       <section class="sv-cta">
         <h2 class="ko-only">기다리시는 동안</h2>
         <h2 class="en-only">While you wait</h2>
-        <p class="ko-only">설치 이미지는 제품 페이지에서 바로 받을 수 있고, 블로그에는 현장 적용 사례가 있습니다.</p>
-        <p class="en-only">The installer image is on the products page, and the blog covers how NOX is used on site.</p>
+        <p class="ko-only">제품 페이지에서 NOX 어플라이언스의 사양과 공급 방식을, 블로그에서 현장 적용 사례를 보실 수 있습니다.</p>
+        <p class="en-only">The products page covers the NOX appliance and how it is supplied, and the blog covers how NOX is used on site.</p>
         <div class="sv-more-wrap" style="display:flex;flex-wrap:wrap;gap:var(--space-sm)">
-          <a href="/products/#trial" class="sv-btn sv-btn-primary" data-split><span class="ko-only">설치와 평가 절차</span><span class="en-only">Install and evaluate</span></a>
+          <a href="/products/nox-a08/" class="sv-btn sv-btn-primary" data-split><span class="ko-only">NOX-A08 시리즈</span><span class="en-only">NOX-A08 Series</span></a>
           <a href="/blog/" class="sv-btn sv-btn-ghost" data-split><span class="ko-only">블로그</span><span class="en-only">Blog</span></a>
           <a href="/api/" class="sv-btn sv-btn-ghost"><span class="ko-only">API 문서</span><span class="en-only">API docs</span></a>
         </div>
@@ -120,15 +117,14 @@
           });
         }
 
-        // 유형별 문구: 평가·자료 요청이면 기본 문단 대신 그 안내를 보인다.
-        var variant = type === "trial" || type === "brochure" ? type : "default";
+        // 유형별 문구: 자료 요청이면 기본 문단 대신 그 안내를 보인다.
+        var variant = type === "brochure" ? type : "default";
         if (variant !== "default") {
           document.querySelectorAll('[data-for="default"]').forEach(function (el) {
             if (el.tagName === "P") el.hidden = true;
           });
           document.querySelectorAll('[data-for="' + variant + '"]').forEach(function (el) { el.hidden = false; });
           var title = {
-            trial: { ko: "평가 라이선스 요청이 접수되었습니다", en: "We have received your evaluation request" },
             brochure: { ko: "자료 요청이 접수되었습니다", en: "We have received your request for materials" }
           }[variant];
           document.querySelector("#t-title .ko-only").textContent = title.ko;
@@ -145,13 +141,12 @@
         } catch (e) { lead = null; }
         if (!lead || Date.now() - lead.t > 10 * 60 * 1000) return;
 
-        // 유형별 상대 가치(원). 자동 입찰이 평가·상담을 자료 요청보다 무겁게 보게 하는 값이며, 계약 데이터가 쌓이면 고친다.
-        var VALUES = { trial: 100000, platform: 100000, relay: 100000, redact: 100000, quote: 100000,
+        // 유형별 상대 가치(원). 자동 입찰이 도입 상담을 자료 요청보다 무겁게 보게 하는 값이며, 계약 데이터가 쌓이면 고친다.
+        var VALUES = { platform: 100000, relay: 100000, redact: 100000, quote: 100000,
                        service: 50000, oem: 50000, brochure: 30000, etc: 10000 };
         // Google Ads 전환 액션(계정 「이욜」 560-329-9572, 목표 「리드 양식 제출」)의 send_to.
         // 비어 있으면 GA4 이벤트만 보낸다(GA4 주요 이벤트를 Ads 로 가져오는 방식도 이것만으로 된다).
         var ADS_SEND_TO = {
-          trial: "AW-348183685/FtgqCOq6hcQdEIW5g6YB",    // yiyol 평가 라이선스 신청
           brochure: "AW-348183685/yvAPCPC6hcQdEIW5g6YB", // yiyol 자료 요청
           other: "AW-348183685/a8B7CO26hcQdEIW5g6YB"     // yiyol 도입 문의(그 밖의 유형 전부)
         };

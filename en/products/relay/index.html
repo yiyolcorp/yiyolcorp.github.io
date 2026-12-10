@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<!-- 생성 파일 — 원본은 src/products/relay/index.html. 고친 뒤 make i18n -->
+<html lang="en" data-lang-fixed="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-CKJ4GX2KHS");
+      gtag("config", "AW-348183685");
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NOX Relay Server — Live Video Relay Appliance | YIYOL</title>
+
+    <meta name="description" content="NOX Relay Server connects to cameras directly and handles live video only. Your NVR/VMS stays on recording and monitoring while the relay serves live-only viewers such as guard posts and residents, taking the outbound load off it. Example, specifications and deployment." />
+    <meta name="keywords" content="NOX Relay Server,media relay,video relay server,RTSP relay,RTSP restream,WebRTC,LL-HLS,ONVIF,streaming appliance,apartment CCTV,NVR load,air-gapped,YIYOL" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yiyol.com/en/products/relay/" />
+    <meta property="og:title" content="NOX Relay Server — Live Video Relay Appliance | YIYOL" />
+    <meta property="og:description" content="Live-only viewers go to the relay, so the NVR/VMS can stay on recording and monitoring. Each camera is pulled once and fanned out to browsers, mobile and outside VMS." />
+    <meta property="og:site_name" content="YIYOL" />
+
+    <!-- hreflang:start -->
+    <link rel="alternate" hreflang="ko" href="https://yiyol.com/products/relay/" />
+    <link rel="alternate" hreflang="en" href="https://yiyol.com/en/products/relay/" />
+    <link rel="alternate" hreflang="x-default" href="https://yiyol.com/products/relay/" />
+    <!-- hreflang:end -->
+    <link rel="canonical" href="https://yiyol.com/en/products/relay/" />
+
+    <meta property="og:image" content="https://yiyol.com/img/og/nox-products.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="NOX Control Center screen with a four-way live view and recording timeline" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NOX Relay Server — Live Video Relay Appliance | YIYOL" />
+    <meta name="twitter:description" content="Live-only viewers go to the relay, so the NVR/VMS can stay on recording and monitoring. Each camera is pulled once and fanned out to browsers, mobile and outside VMS." />
+    <meta name="twitter:image" content="https://yiyol.com/img/og/nox-products.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://yiyol.com/en/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "NOX Relay Server",
+            "item": "https://yiyol.com/en/products/relay/"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "NOX Relay Server",
+        "description": "A media relay server that connects to cameras directly and handles live video only. The NVR/VMS you already run stays on recording and monitoring, while viewers who only need live video, such as guard posts and residents' phones, are served by the relay, taking that outbound load off the NVR/VMS. It pulls each camera once and passes it on to browsers (WebRTC, LL-HLS), NOX Mobile and outside VMS (RTSP, RTSPS). Supplied as an appliance with software installed and verified on server hardware; it runs alongside any NVR/VMS and works on closed networks without internet access.",
+        "url": "https://yiyol.com/en/products/relay/",
+        "category": "Media relay appliance",
+        "brand": {
+          "@type": "Brand",
+          "name": "YIYOL"
+        },
+        "manufacturer": {
+          "@type": "Organization",
+          "name": "YIYOL",
+          "url": "https://yiyol.com/"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can it be used without a NOX NVR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. NOX Relay Server works on its own, with no NOX NVR. It connects to the cameras directly by RTSP address or ONVIF, so whatever NVR/VMS you already run stays in place alongside it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does load on the NVR/VMS or cameras grow with more live viewers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Live viewers connect to the relay, so the NVR/VMS carries no extra outbound load, and each camera gains just one connection — the relay's. What grows is the relay's outbound traffic, and the unit is sized on concurrent viewers and bitrate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does supplied as an appliance mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It means the unit arrives as server hardware sized to your site with the software installed, certificates configured and start-up checked. On site you connect power and the network and register sources in the console."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I connect an outside VMS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Create an RTSP account for that VMS in the console and register the rtsp:// or rtsps:// address it gives you in the VMS as an ordinary RTSP camera. The VMS must support RTSP Basic authentication and TCP transport."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it record?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. NOX Relay Server stores no video and handles live relay only. Recording stays with the NVR/VMS you already run; new sites use NOX NVR for recording, search and AI analysis."
+            }
+          }
+        ]
+      }
+    </script>
+    <meta name="theme-color" content="#f9fcfe" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/page.css?v=14" />
+    <link rel="stylesheet" href="/assets/css/products.css?v=11" />
+  </head>
+  <body class="yl">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="/en/" class="site-nav-brand">
+          <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
+        </a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="/en/company/"><span class="en-only">Company</span></a></li>
+            <li><a href="/en/products/" class="nav-active"><span class="en-only">Products</span></a></li>
+            <li><a href="/en/services/"><span class="en-only">Services</span></a></li>
+            <li><a href="/en/blog/"><span class="en-only">Blog</span></a></li>
+            <li><a href="/en/contact/" class="nav-cta"><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">English</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <header class="pd-hero">
+        <div class="sv-wrap">
+          <nav class="pd-crumb" aria-label="Breadcrumb"><a href="/en/products/"><span class="en-only">Products</span></a><span aria-hidden="true">/</span><span><span class="en-only">NOX Relay Server</span></span></nav>
+          <div class="pd-hero-grid">
+            <div class="pd-hero-body">
+              <p class="yl-label yl-label--accent">Media Relay Appliance</p>
+              <h1><span class="en-only">NOX Relay Server</span></h1>
+              
+              <p class="pd-lede en-only">A relay unit that connects to the cameras directly and <strong>handles live video only</strong>. The NVR/VMS you already run stays on recording and monitoring, while viewers who only need live video — guard posts, residents' phones — are served by NOX Relay Server, taking that outbound load off the NVR/VMS. It pulls each camera once and fans it out to many viewers, and it runs alongside any existing NVR/VMS.</p>
+              <ul class="pd-models"><li>RTSP · ONVIF</li><li>WebRTC · LL-HLS</li><li>RTSPS</li></ul>
+              <div class="pd-actions">
+                <a href="/en/contact/?type=relay" class="sv-btn sv-btn-primary"><span class="en-only">Talk to us</span></a>
+                <a href="#relay-specs" class="sv-more"><span class="en-only">See specifications</span></a>
+              </div>
+            </div>
+            <figure class="pd-hero-media pd-media--diagram">
+                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX Relay Server diagram — it connects to cameras directly, pulls each live stream once and passes it on to browsers, NOX Mobile and outside VMS">
+                    <g class="rl-wire">
+                      <path d="M92 86 H150" /><path d="M92 150 H150" /><path d="M92 214 H150" />
+                      <path d="M250 150 C276 150 280 80 308 80" /><path d="M250 150 H308" /><path d="M250 150 C276 150 280 220 308 220" />
+                      <path d="M250 140 C280 140 284 68 308 68" /><path d="M250 160 C280 160 284 232 308 232" />
+                    </g>
+                    <g class="rl-node">
+                      <rect x="20" y="68" width="72" height="36" rx="4" /><rect x="20" y="132" width="72" height="36" rx="4" /><rect x="20" y="196" width="72" height="36" rx="4" />
+                      <rect x="308" y="58" width="72" height="44" rx="4" /><rect x="308" y="128" width="72" height="44" rx="4" /><rect x="308" y="198" width="72" height="44" rx="4" />
+                    </g>
+                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
+                    <g class="rl-text">
+                      <text x="56" y="86">CAM</text><text x="56" y="150">CAM</text><text x="56" y="214">CAM</text>
+                      <text x="344" y="80">WebRTC</text><text x="344" y="150">MOBILE</text><text x="344" y="220">RTSP</text>
+                    </g>
+                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">RELAY</text></g>
+                  </svg>
+                </figure>
+          </div>
+        </div>
+      </header>
+
+      <!-- 상세 목차 -->
+      <nav class="sv-subnav pd-jump" aria-label="Product sections">
+        <div class="sv-subnav-inner">
+        <a class="pd-jump-link" href="#features"><span class="en-only">Features</span></a>
+        <a class="pd-jump-link" href="#relay-example"><span class="en-only">Example</span></a>
+        <a class="pd-jump-link" href="#relay-appliance"><span class="en-only">Appliance</span></a>
+        <a class="pd-jump-link" href="#relay-specs"><span class="en-only">Specifications</span></a>
+        <a class="pd-jump-link" href="#downloads"><span class="en-only">Resources</span></a>
+        <a class="pd-jump-link" href="#relay-faq"><span class="en-only">FAQ</span></a>
+        </div>
+      </nav>
+
+      <section class="sv-section pd-body">
+        <div class="sv-wrap">
+
+          <section class="pd-sec sv-anchor" id="features">
+            <h2 class="pd-sec-title"><span class="en-only">Features</span></h2>
+            <ul class="pd-feats pd-feats--desc sv-fade">
+              <li><strong><span class="en-only">Pulls each camera once and fans it out to browsers, NOX Mobile and outside VMS</span></strong><p class="en-only">It connects to the cameras directly by RTSP address or ONVIF, bypassing the NVR/VMS, and passes video on exactly as received with no transcoding. It runs alongside any NVR/VMS.</p></li>
+              <li><strong><span class="en-only">More live viewers, no extra load on the NVR/VMS</span></strong><p class="en-only">Live-only viewers connect to the relay, so the NVR/VMS carries no extra outbound load. Each camera gains just one connection — the relay's — and as viewers grow only the relay's outbound traffic grows. Cameras nobody watches are not pulled; instead the relay tests the connection every 60 seconds so a dead camera shows up before anyone opens it, and a camera that rejects the login is left alone so its account does not get locked out.</p></li>
+              <li><strong><span class="en-only">Live split-screen viewing with nothing to install</span></strong><p class="en-only">Sign in and watch in a 1, 4, 9 or 16-way split. Small tiles pick the sub stream and large tiles the main stream automatically, and each user saves their own layouts. Low-latency WebRTC is the default; where UDP is blocked the view switches to LL-HLS over HTTPS on its own.</p></li>
+              <li><strong><span class="en-only">A layout on a guard-post monitor, always on, no login</span></strong><p class="en-only">Put an administrator-issued display address into the monitor's browser and it keeps playing that layout. It reopens after a reboot, follows edits to the layout, and stops within 60 seconds once the address is revoked. Up to 100 displays can be issued.</p></li>
+              <li><strong><span class="en-only">Restreamed to outside VMS like an ordinary RTSP camera</span></strong><p class="en-only">Each outside system gets its own RTSP account and receives only the sources in its group. The server generates the password and shows it once; disabling or reissuing the account cuts its live sessions immediately. Across untrusted links, an encryption-only mode closes the plain port and serves RTSPS alone.</p></li>
+              <li><strong><span class="en-only">Group permissions, instant revocation, camera credentials kept hidden</span></strong><p class="en-only">Users see only the sources in their groups. Disabling an account or removing it from a group cuts its live viewing at once. The web console and browser video travel over HTTPS only, camera passwords are stored encrypted and never shown again on screen or in logs, and no video is written to disk.</p></li>
+              <li><strong><span class="en-only">Per-source status, traffic and viewing history on one console</span></strong><p class="en-only">The operations console refreshes every five seconds with each source's connection state and failure reason, viewer count, and per-stream outbound and inbound Mbps and codec. Logins, administrative actions, viewing start and end, and RTSP authentication failures go to an audit log that cannot be edited or deleted from the console.</p></li>
+            </ul>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="relay-example">
+            <h2 class="pd-sec-title"><span class="en-only">Example</span></h2>
+            
+            <p class="pd-sec-lede en-only">In many complexes the guard posts pull their video from the control center's NVR/VMS, so a single NVR/VMS carries recording, monitoring and the post feeds at once, and the load grows with every post. Add one NOX Relay Server in the same control center and it takes over live video for the posts and residents' phones, leaving the NVR/VMS with recording and monitoring alone.</p>
+
+          <figure class="relay-usecase-fig sv-fade">
+            <div class="relay-usecase-panel">
+              <p class="relay-usecase-k relay-usecase-k--before"><span class="en-only">Before — the guard posts pull video from the NVR/VMS</span></p>
+              <div class="relay-usecase-scroll">
+                <svg class="relay-usecase" viewBox="0 0 1120 420" role="img" aria-labelledby="relay-uc-before-title">
+                <title id="relay-uc-before-title">Before — the control center's NVR/VMS connects to every camera for recording and monitoring, and the guard posts also pull video from it, so the NVR/VMS carries the post feeds too</title>
+                <g class="uc-zone">
+                <rect x="24" y="24" width="232" height="372" rx="10" />
+                <rect x="356" y="24" width="360" height="372" rx="10" />
+                <rect x="812" y="24" width="284" height="172" rx="10" />
+                </g>
+                <g class="uc-zone-k">
+                <text class="en-only" x="48" y="56">Cameras</text>
+                <text class="en-only" x="380" y="56">Control center</text>
+                <text class="en-only" x="836" y="56">Guard posts</text>
+                </g>
+                <g class="uc-wire">
+                <path d="M232 98 H300" />
+                <path d="M232 158 H300" />
+                <path d="M232 218 H300" />
+                <path d="M232 278 H300" />
+                <path d="M300 98 V278" />
+                <path d="M300 128 H380" />
+                <path d="M454 180 V196" /><path d="M618 180 V196" />
+                </g>
+                <path class="uc-wire uc-wire--load" d="M692 128 H812" />
+                <g class="uc-dot"><circle cx="300" cy="128" r="3.5" /></g>
+                <g class="uc-card">
+                <rect x="48" y="76" width="184" height="44" rx="6" />
+                <rect x="48" y="136" width="184" height="44" rx="6" />
+                <rect x="48" y="196" width="184" height="44" rx="6" />
+                <rect x="48" y="256" width="184" height="44" rx="6" />
+                </g><g class="uc-lens">
+                <circle cx="68" cy="98" r="5" />
+                <circle cx="68" cy="158" r="5" />
+                <circle cx="68" cy="218" r="5" />
+                <circle cx="68" cy="278" r="5" />
+                </g><g class="uc-text">
+                <text class="en-only" x="84" y="98">Gates</text>
+                <text class="en-only" x="84" y="158">Parking garage</text>
+                <text class="en-only" x="84" y="218">Playground</text>
+                <text class="en-only" x="84" y="278">Lobbies · elevators</text>
+                </g>
+                <text class="uc-mono" x="48" y="340">ONVIF · RTSP</text>
+                <g class="uc-text uc-muted">
+                <text class="en-only" x="48" y="364">Direct to every camera</text>
+                </g>
+                <rect class="uc-card-load" x="380" y="76" width="312" height="104" rx="8" />
+                <text class="uc-title" x="400" y="104">NVR / VMS</text>
+                <g class="uc-text">
+                <text class="en-only" x="400" y="128">Recording · monitoring + post feeds</text>
+                </g>
+                <g class="en-only uc-tag uc-tag--warn"><rect x="558" y="94" width="118" height="20" rx="4" /><text x="617" y="104" text-anchor="middle">Feeds the posts</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="400" y="158">Load</text></g>
+                <rect class="uc-meter" x="448" y="154" width="224" height="8" rx="4" /><rect class="uc-meter-high" x="448" y="154" width="206" height="8" rx="4" />
+                <g class="uc-card"><rect x="380" y="196" width="148" height="40" rx="6" /><rect x="544" y="196" width="148" height="40" rx="6" /></g>
+                <g class="uc-text"><text class="en-only" x="454" y="216" text-anchor="middle">Video wall</text><text class="en-only" x="618" y="216" text-anchor="middle">Operator PCs</text></g>
+                <rect class="uc-card-warn" x="380" y="268" width="312" height="104" rx="8" />
+                <g class="uc-text uc-warn">
+                <text class="en-only" x="400" y="302">Every added post</text>
+                <text class="en-only" x="400" y="326">adds outbound load on the NVR/VMS</text>
+                </g>
+                <g class="uc-text uc-muted"><text class="en-only" x="400" y="352">Recording, monitoring and post feeds on one box</text></g>
+                <g class="uc-card">
+                <rect x="836" y="76" width="76" height="40" rx="6" />
+                <rect x="920" y="76" width="76" height="40" rx="6" />
+                <rect x="1004" y="76" width="76" height="40" rx="6" />
+                </g><g class="uc-text">
+                <text class="en-only" x="874" y="96" text-anchor="middle">Main</text>
+                <text class="en-only" x="958" y="96" text-anchor="middle">Rear</text>
+                <text class="en-only" x="1042" y="96" text-anchor="middle">Parking</text>
+                </g>
+                <g class="uc-text uc-warn"><text class="en-only" x="836" y="148">Pulled from the NVR/VMS</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="836" y="172">One more NVR/VMS session per post</text></g>
+                <g class="en-only uc-pill uc-pill--warn"><rect x="702" y="118.0" width="100" height="20" rx="10" /><text x="752" y="128" text-anchor="middle">Post viewing</text></g>
+                </svg>
+              </div>
+            </div>
+            <div class="relay-usecase-panel">
+              <p class="relay-usecase-k"><span class="en-only">After — NOX Relay Server takes over live video for the posts and residents</span></p>
+              <div class="relay-usecase-scroll">
+                <svg class="relay-usecase" viewBox="0 0 1120 420" role="img" aria-labelledby="relay-uc-title">
+                <title id="relay-uc-title">After — the NVR/VMS and NOX Relay Server in the control center each connect to the cameras directly. The NVR/VMS serves the video wall and operator PCs, and the relay serves live video to the guard posts and residents' phones (NOX Mobile), taking the post feeds off the NVR/VMS</title>
+                <g class="uc-zone">
+                <rect x="24" y="24" width="232" height="372" rx="10" />
+                <rect x="356" y="24" width="360" height="372" rx="10" />
+                <rect x="812" y="24" width="284" height="172" rx="10" />
+                <rect x="812" y="224" width="284" height="172" rx="10" />
+                </g>
+                <g class="uc-zone-k">
+                <text class="en-only" x="48" y="56">Cameras</text>
+                <text class="en-only" x="380" y="56">Control center</text>
+                <text class="en-only" x="836" y="56">Guard posts</text>
+                <text class="en-only" x="836" y="256">Residents' phones</text>
+                </g>
+                <g class="uc-wire">
+                <path d="M232 98 H300" />
+                <path d="M232 158 H300" />
+                <path d="M232 218 H300" />
+                <path d="M232 278 H300" />
+                <path d="M300 98 V320" />
+                <path d="M300 128 H380" />
+                <path d="M300 320 H380" />
+                <path d="M454 180 V196" /><path d="M618 180 V196" />
+                <path d="M692 290 H740 Q752 290 752 278 V122 Q752 110 764 110 H812" />
+                </g>
+                <path class="uc-wire uc-wire--net" d="M692 330 H812" />
+                <g class="uc-dot"><circle cx="300" cy="128" r="3.5" /><circle cx="300" cy="320" r="3.5" /></g>
+                <g class="uc-card">
+                <rect x="48" y="76" width="184" height="44" rx="6" />
+                <rect x="48" y="136" width="184" height="44" rx="6" />
+                <rect x="48" y="196" width="184" height="44" rx="6" />
+                <rect x="48" y="256" width="184" height="44" rx="6" />
+                </g><g class="uc-lens">
+                <circle cx="68" cy="98" r="5" />
+                <circle cx="68" cy="158" r="5" />
+                <circle cx="68" cy="218" r="5" />
+                <circle cx="68" cy="278" r="5" />
+                </g><g class="uc-text">
+                <text class="en-only" x="84" y="98">Gates</text>
+                <text class="en-only" x="84" y="158">Parking garage</text>
+                <text class="en-only" x="84" y="218">Playground</text>
+                <text class="en-only" x="84" y="278">Lobbies · elevators</text>
+                </g>
+                <text class="uc-mono" x="48" y="340">ONVIF · RTSP</text>
+                <g class="uc-text uc-muted">
+                <text class="en-only" x="48" y="364">Direct to every camera</text>
+                </g>
+                <rect class="uc-card-plain" x="380" y="76" width="312" height="104" rx="8" />
+                <text class="uc-title" x="400" y="104">NVR / VMS</text>
+                <g class="uc-text">
+                <text class="en-only" x="400" y="128">Recording · monitoring</text>
+                </g>
+                <g class="en-only uc-tag uc-tag--gain"><rect x="537" y="94" width="139" height="20" rx="4" /><text x="606" y="104" text-anchor="middle">Post feeds removed</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="400" y="158">Load</text></g>
+                <rect class="uc-meter" x="448" y="154" width="224" height="8" rx="4" /><rect class="uc-meter-low" x="448" y="154" width="64" height="8" rx="4" />
+                <g class="uc-card"><rect x="380" y="196" width="148" height="40" rx="6" /><rect x="544" y="196" width="148" height="40" rx="6" /></g>
+                <g class="uc-text"><text class="en-only" x="454" y="216" text-anchor="middle">Video wall</text><text class="en-only" x="618" y="216" text-anchor="middle">Operator PCs</text></g>
+                <rect class="uc-core" x="380" y="268" width="312" height="104" rx="8" />
+                <g class="uc-core-text">
+                <text class="uc-title en-only" x="400" y="298">NOX Relay Server</text>
+                <text class="en-only" x="400" y="322">Live relay · one pull per camera</text>
+                <text class="en-only uc-soft" x="400" y="350">Group rights — posts · residents</text>
+                </g>
+                <g class="uc-card">
+                <rect x="836" y="76" width="76" height="40" rx="6" />
+                <rect x="920" y="76" width="76" height="40" rx="6" />
+                <rect x="1004" y="76" width="76" height="40" rx="6" />
+                </g><g class="uc-text">
+                <text class="en-only" x="874" y="96" text-anchor="middle">Main</text>
+                <text class="en-only" x="958" y="96" text-anchor="middle">Rear</text>
+                <text class="en-only" x="1042" y="96" text-anchor="middle">Parking</text>
+                </g>
+                <g class="uc-text"><text class="en-only" x="836" y="148">Own-area cameras · live</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="836" y="172">Fed by NOX Relay Server</text></g>
+                <g class="uc-phone"><rect x="836" y="280" width="38" height="68" rx="7" /><rect x="882" y="280" width="38" height="68" rx="7" /></g><g class="uc-screen">
+                <rect x="841" y="289" width="13" height="12" rx="1.5" />
+                <rect x="856" y="289" width="13" height="12" rx="1.5" />
+                <rect x="841" y="304" width="13" height="12" rx="1.5" />
+                <rect x="856" y="304" width="13" height="12" rx="1.5" />
+                <rect x="841" y="319" width="13" height="12" rx="1.5" />
+                <rect x="856" y="319" width="13" height="12" rx="1.5" />
+                <rect x="887" y="289" width="13" height="12" rx="1.5" />
+                <rect x="902" y="289" width="13" height="12" rx="1.5" />
+                <rect x="887" y="304" width="13" height="12" rx="1.5" />
+                <rect x="902" y="304" width="13" height="12" rx="1.5" />
+                <rect x="887" y="319" width="13" height="12" rx="1.5" />
+                <rect x="902" y="319" width="13" height="12" rx="1.5" />
+                </g>
+                <text class="uc-title uc-title--sm en-only" x="940" y="292">NOX Mobile</text>
+                <g class="uc-text"><text class="en-only" x="940" y="316">Shared-area live</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="940" y="338">Playground · parking</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="836" y="372">Residents group · over the internet</text></g>
+                <g class="en-only uc-pill"><rect x="706" y="190.0" width="93" height="20" rx="10" /><text x="752" y="200" text-anchor="middle">Complex LAN</text></g>
+                <g class="en-only uc-pill"><rect x="716" y="320.0" width="73" height="20" rx="10" /><text x="752" y="330" text-anchor="middle">Internet</text></g>
+                </svg>
+              </div>
+            </div>
+            <figcaption><span class="en-only">Apartment complex example — post feeds taken off the NVR/VMS</span></figcaption>
+          </figure>
+
+          <div class="sv-product-grid" style="margin-top:var(--space-xl)">
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Before</p>
+              
+              <h3 class="en-only">Recording, monitoring and post feeds on one box</h3>
+              
+              <p class="en-only">The control center's NVR/VMS connects to every camera, records, and drives the video wall and operator PCs. The guard posts connect to the same NVR/VMS for their video, so each added post adds another session and more outbound load on it.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Control center · NVR/VMS</p>
+              
+              <h3 class="en-only">Post feeds removed, left to recording and monitoring</h3>
+              
+              <p class="en-only">After the change the NVR/VMS still connects to every camera and records, serving the video wall and operator PCs for live monitoring and recorded search and playback. The monitoring setup stays as it is, and its load drops by the post feeds it no longer carries.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Control center · NOX Relay Server</p>
+              
+              <h3 class="en-only">One unit added in the same control center, for live video only</h3>
+              
+              <p class="en-only">NOX Relay Server also connects to every camera directly, pulling each one once and fanning it out to the posts and residents. However many people watch, the only connection added to a camera is the relay's, and who sees which camera is set by group viewing rights.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Guard posts</p>
+              
+              <h3 class="en-only">Live video of each post's own area over the complex LAN</h3>
+              
+              <p class="en-only">Each gate and parking post gets a group holding only the cameras for its area, viewed with an operator account or kept on an unattended display. Adding posts has no effect on the NVR/VMS.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Residents' phones</p>
+              
+              <h3 class="en-only">Shared-area live video in NOX Mobile</h3>
+              
+              <p class="en-only">The relay sends live video of shared areas such as the playground and parking over the internet to the NOX Mobile app on residents' phones. The residents group holds only shared-area cameras, so management-area cameras stay out of sight. The outbound bandwidth that grows with concurrent viewers is accounted for when the unit is sized.</p>
+            </div>
+          </div>
+          <p class="sv-note">
+            
+            <span class="en-only">※ The load bars in the drawing are illustrative, not measurements. For residents to connect from outside the complex, the relay's HTTPS and WebRTC ports must be reachable from the internet, in which case a publicly trusted certificate is recommended. Keep the RTSP and RTSPS restream ports closed to the outside.</span>
+          </p>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="relay-appliance">
+            <h2 class="pd-sec-title"><span class="en-only">Appliance</span></h2>
+          <div class="sv-product-detail">
+            <div class="sv-product-detail-media">
+              <figure>
+              <div class="sv-stackdiagram relay-stack" role="img" aria-label="NOX Relay Server appliance stack — NOX Relay software on top (web server, management service, media server, database), with the server hardware, operating system and certificates prepared before shipping underneath">
+                <div class="sv-stack-layer sv-stack-layer--site">
+                  <p class="sv-stack-k"><span class="en-only">NOX Relay Software</span></p>
+                  <ul>
+                    <li><span class="en-only">Web server · HTTPS</span></li>
+                    <li><span class="en-only">Management · access</span></li>
+                    <li><span class="en-only">Media server</span></li>
+                    <li><span class="en-only">Accounts · audit DB</span></li>
+                  </ul>
+                </div>
+                <div class="sv-stack-layer sv-stack-layer--base">
+                  <p class="sv-stack-k"><span class="en-only">Prepared before shipping · YIYOL</span></p>
+                  <ul>
+                    <li><span class="en-only">Server hardware</span></li>
+                    <li><span class="en-only">OS · containers</span></li>
+                    <li><span class="en-only">HTTPS · RTSPS certificates</span></li>
+                  </ul>
+                </div>
+              </div>
+              <figcaption><span class="en-only">Appliance build — installed and verified before shipping</span></figcaption>
+              </figure>
+            </div>
+            <div class="sv-product-detail-body">
+              <div class="sv-rank"><span class="en-only">Supplied as an appliance</span></div>
+              
+              <h2 class="en-only">Delivered installed and verified</h2>
+              
+              <p class="en-only">The CPU, memory and network bandwidth a relay needs depend on the channel count, stream bitrates and the number of concurrent viewers. We size the hardware to your site and <strong>finish software installation and a start-up check before the unit ships</strong>. Nobody on site has to source a server or run install commands.</p>
+              <ul class="sv-check-list">
+                <li><span class="en-only">Hardware sized on channel count, bitrate and concurrent viewers</span></li>
+                <li><span class="en-only">Software installed and start-up checked before shipping</span></li>
+                <li><span class="en-only">HTTPS and RTSPS set up with your certificate or one issued by the internal CA</span></li>
+                <li><span class="en-only">No internet connection required; runs on air-gapped networks</span></li>
+                <li><span class="en-only">Updates applied from signature-checked offline bundles, keeping settings, accounts and sources</span></li>
+              </ul>
+            </div>
+          </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="relay-specs">
+            <h2 class="pd-sec-title"><span class="en-only">Specifications</span></h2>
+
+          <div class="relay-spec-wrap sv-fade">
+            <table class="relay-spec">
+              <caption><span class="en-only">NOX Relay Server key specifications</span></caption>
+              <tbody>
+                <tr><th scope="row"><span class="en-only">Input</span></th><td><span class="en-only">Direct camera connection — RTSP/RTSPS address entry, ONVIF cameras (same-network discovery or by address), bulk registration of ONVIF NVR/VMS channels. Main and sub stream per source</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Output</span></th><td><span class="en-only">Browser WebRTC (falls back to LL-HLS automatically when UDP is blocked), NOX Mobile, RTSP/RTSPS restreaming (Basic auth, TCP transport)</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Viewing</span></th><td><span class="en-only">1/4/9/16 split, tile zoom, full screen and pop-out windows, 50 layouts per user, 100 unattended displays</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Video handling</span></th><td><span class="en-only">Passed through as received with no transcoding; no video stored</span></td></tr>
+                <tr><th scope="row"><span class="en-only">External ports</span></th><td><span class="en-only">443 TCP (HTTPS) · 80 TCP (redirect to HTTPS) · 8189 UDP (WebRTC) · 8554 TCP (RTSP) · 8322 TCP (RTSPS). Management, database and internal media ports are not exposed</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Accounts &amp; access</span></th><td><span class="en-only">Administrator and operator roles, group-based viewing rights, RTSP accounts for outside systems</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Security</span></th><td><span class="en-only">HTTPS-only web, RTSPS encryption-only mode, password complexity, 10-minute lock after 5 failed logins, forced change at first login, live sessions cut on revocation, audit log</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Network</span></th><td><span class="en-only">No internet connection required; air-gapped operation supported</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="sv-note">
+            
+            <span class="en-only">※ NOX Relay Server handles live relay only; it does not record or play back, analyse video, control PTZ, or transcode. Recording and monitoring stay with the NVR/VMS you already run, and new sites pair it with NOX NVR. Whether a browser can play a stream depends on the camera codec (H.264, for example), so we recommend a connection test with your actual cameras before adoption.</span>
+          </p>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="downloads">
+            <h2 class="pd-sec-title"><span class="en-only">Resources</span></h2>
+            <div class="relay-spec-wrap sv-fade">
+              <table class="relay-spec pd-dl">
+                <caption><span class="en-only">Resources</span></caption>
+                <thead><tr><th scope="col"><span class="en-only">Type</span></th><th scope="col"><span class="en-only">How to get it</span></th></tr></thead>
+                <tbody>
+                <tr><th scope="row"><span class="en-only">Product overview and spec sheet</span></th><td><a class="sv-more" href="/en/contact/?type=relay"><span class="en-only">Ask for them with your inquiry</span></a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="relay-faq">
+            <h2 class="pd-sec-title"><span class="en-only">FAQ</span></h2>
+          <div class="sv-faq sv-fade">
+            <div class="sv-faq-list">
+              <details class="sv-faq-item">
+                <summary><span class="en-only">Can it be used without a NOX NVR?</span></summary>
+                
+                <p class="en-only">Yes. NOX Relay Server works on its own, with no NOX NVR. It connects to the cameras directly by RTSP address or ONVIF, so whatever NVR/VMS you already run stays in place alongside it.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">Does load on the NVR/VMS or cameras grow with more live viewers?</span></summary>
+                
+                <p class="en-only">No. Live viewers connect to the relay, so the NVR/VMS carries no extra outbound load, and each camera gains just one connection — the relay's. What grows is the relay's outbound traffic, and the unit is sized on concurrent viewers and bitrate.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">What does supplied as an appliance mean?</span></summary>
+                
+                <p class="en-only">It means the unit arrives as server hardware sized to your site with the software installed, certificates configured and start-up checked. On site you connect power and the network and register sources in the console.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">How do I connect an outside VMS?</span></summary>
+                
+                <p class="en-only">Create an RTSP account for that VMS in the console and register the rtsp:// or rtsps:// address it gives you in the VMS as an ordinary RTSP camera. The VMS must support RTSP Basic authentication and TCP transport.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">Does it record?</span></summary>
+                
+                <p class="en-only">No. NOX Relay Server stores no video and handles live relay only. Recording stays with the NVR/VMS you already run; new sites use NOX NVR for recording, search and AI analysis.</p>
+              </details>
+            </div>
+          </div>
+          </section>
+
+          <div class="sv-request sv-fade">
+            <div class="sv-request-body">
+              
+              <h3 class="en-only">Talk to us about NOX Relay Server</h3>
+              
+              <p class="en-only">Tell us the camera count and your existing NVR/VMS, where live video is needed (guard posts, residents and so on) and how many watch at once, and we will reply with a hardware specification and a quote.</p>
+            </div>
+            <a href="/en/contact/?type=relay" class="sv-btn sv-btn-primary">
+              <span class="en-only">Request a consultation</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 다른 제품 -->
+      <section class="sv-section alt pd-related-section">
+        <div class="sv-wrap">
+          <h2 class="pd-related-title"><span class="en-only">Other NOX products</span></h2>
+          <ul class="pd-related">
+            <li><a href="/en/products/nox-a08/"><span class="yl-label">NVR · 32CH · 64CH</span><strong><span class="en-only">NOX-A08 Series</span></strong></a></li>
+            <li><a href="/en/products/export/"><span class="yl-label">Video Redaction Server</span><strong><span class="en-only">NOX Export Server</span></strong></a></li>
+            <li><a href="/en/products/mobile/"><span class="yl-label">Android · iOS</span><strong><span class="en-only">NOX Mobile</span></strong></a></li>
+          </ul>
+          <p class="sv-more-wrap"><a href="/en/products/" class="sv-more"><span class="en-only">All products</span></a></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="/en/company/"><span class="en-only">Company</span></a>
+            <a href="/en/products/"><span class="en-only">Products</span></a>
+            <a href="/en/services/"><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="en-only">API Docs</span></a>
+            <a href="/en/blog/"><span class="en-only">Blog</span></a>
+            <a href="/en/contact/"><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          
+          <span class="en-only">Business Registration 186-34-01502</span>
+          
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="/assets/js/i18n.js?v=6"></script>
+    <script src="/assets/js/yiyol-tabs.js?v=2"></script>
+  </body>
+</html>

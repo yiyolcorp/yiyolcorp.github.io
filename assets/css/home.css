@@ -781,6 +781,11 @@ body.yl .yl-notice:focus-visible { outline: none; }
 }
 
 .yl-notice-items { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* 소식이 하나뿐이면 한 칸으로 좁힌다 */
+@media (min-width: 641px) {
+  .yl-notice:has(.yl-notice-item:only-child) { width: min(26rem, calc(100vw - 2 * var(--space-md))); }
+}
+.yl-notice-items:has(> .yl-notice-item:only-child) { grid-template-columns: minmax(0, 1fr); }
 .yl-notice-item { display: flex; flex-direction: column; min-width: 0; }
 .yl-notice-item + .yl-notice-item { border-left: var(--rule-hair) solid var(--color-rule); }
 .yl-notice-media {
