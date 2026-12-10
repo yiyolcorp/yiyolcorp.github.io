@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-CKJ4GX2KHS");
+      gtag("config", "AW-348183685");
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" data-src-only /><!-- 원본(src/): 직접 색인하지 않는다. make i18n 이 지운다 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NOX 반출 서버 — CCTV 영상 비식별·암호화 반출 | YIYOL</title>
+
+    <meta name="description" content="CCTV 영상 속 다른 사람의 얼굴과 차량 번호판을 가려 안전하게 내보내는 NOX 반출 서버. 검출·검수·가림, 비밀번호와 열람 기한을 건 NOXV 반출, 처리 증명서와 열람·제공 관리대장까지. 특징, 사용 예시, 사양." />
+    <meta name="keywords" content="NOX 반출 서버,영상 비식별,CCTV 모자이크,얼굴 모자이크,번호판 가림,개인영상정보 관리대장,CCTV 열람 요청,처리 증명서,NOXV,암호화 반출,폐쇄망,YIYOL" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yiyol.com/products/export/" />
+    <meta property="og:title" content="NOX 반출 서버 — CCTV 영상 비식별·암호화 반출 | YIYOL" />
+    <meta property="og:description" content="얼굴·번호판을 가리고, 비밀번호를 건 파일로만 내보내고, 처리 증명서와 관리대장을 남깁니다. 기관 내부망에 두는 어플라이언스." />
+    <meta property="og:site_name" content="YIYOL" />
+
+    <link rel="canonical" href="https://yiyol.com/products/export/" />
+
+    <meta property="og:image" content="https://yiyol.com/img/og/nox-products.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="NOX Control Center 화면 — 4분할 라이브 영상과 녹화 타임라인" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NOX 반출 서버 — CCTV 영상 비식별·암호화 반출 | YIYOL" />
+    <meta name="twitter:description" content="CCTV 영상 비식별·암호화 반출 서버. 검수 후 가림, NOXV 반출, 처리 증명서·관리대장." />
+    <meta name="twitter:image" content="https://yiyol.com/img/og/nox-products.jpg" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://yiyol.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "제품",
+      "item": "https://yiyol.com/products/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "NOX 반출 서버",
+      "item": "https://yiyol.com/products/export/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "NOX 반출 서버",
+  "alternateName": "NOX Export Server",
+  "description": "CCTV 영상을 외부에 보여 주거나 넘겨야 할 때 영상 속 다른 사람의 얼굴과 차량 번호판을 가려서 안전하게 내보내는 영상 비식별 서버. 서버가 얼굴·사람·번호판을 찾아 두고 담당자가 검수·승인하면 가린 영상을 만들며, 비밀번호와 열람 기한을 건 암호화 파일(NOXV)로만 내보낸다. 처리 증명서(PDF)를 자동 발급하고 개인영상정보 열람·제공 관리대장에 기록한다. NOX NVR 없이 단독으로 동작하며, 서버 하드웨어에 소프트웨어를 설치·검증한 어플라이언스로 공급해 기관 내부망에 두고 인터넷 연결 없이 폐쇄망에서 운영할 수 있다.",
+  "url": "https://yiyol.com/products/export/",
+  "applicationCategory": "SecurityApplication",
+  "applicationSubCategory": "영상 비식별",
+  "operatingSystem": "x86-64 Linux (Docker, 어플라이언스에 설치되어 공급)",
+  "publisher": {
+    "@type": "Organization",
+    "name": "YIYOL",
+    "url": "https://yiyol.com/"
+  },
+  "potentialAction": {
+    "@type": "Action",
+    "name": "NOX 반출 서버 도입 상담",
+    "target": "https://yiyol.com/contact/?type=redact"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "다른 회사 NVR에서 받은 영상도 처리할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. NOX NVR 없이 단독으로 동작하며, MP4·MOV·MKV·AVI 같은 일반 영상 파일이면 어느 장비에서 나온 것이든 처리합니다. NVR 제조사 전용 내보내기 형식은 일반 MP4 등으로 바꿔서 올려야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "자동으로 다 가려 주나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "서버가 얼굴·사람·번호판을 찾아 가릴 대상을 제안하지만, 작거나 멀리 있는 대상은 놓칠 수 있습니다. 그래서 웹 화면으로 올린 영상은 항상 사람이 검수하고 승인한 뒤에 결과가 만들어집니다. 검수 화면은 놓쳤을 가능성이 큰 구간만 골라 보여 줍니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "민원인 본인은 가리지 않고 남길 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 검수 화면에서 그 사람의 스위치를 끄면 영상 전 구간에서 가리지 않습니다. 의도적으로 남긴 대상은 처리 증명서에 따로 기록됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "원본 영상은 서버에 남나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 원본과 검수용 미리보기는 작업이 끝나면 바로 지우고, 가린 결과와 반출 파일은 기본 72시간 뒤에 지웁니다. 처리 증명서와 관리대장은 계속 남습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "받는 사람은 어떻게 영상을 보나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "함께 제공하는 NOXV Player(Windows·macOS·Linux)에 파일을 열고 비밀번호를 넣으면 재생됩니다. 열람 기한이 지났거나 파일이 고쳐졌으면 열리지 않습니다. 비밀번호는 파일과 다른 경로로 전달하십시오."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "인터넷이 연결되지 않은 폐쇄망에서도 쓸 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 필요한 프로그램을 모두 설치·검증한 어플라이언스로 납품하므로 인터넷 연결 없이 운영합니다. 영상을 외부 클라우드로 보내지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NOX NVR의 영상 반출 비식별과는 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NOX NVR은 자체 녹화 영상을 반출할 때 비식별을 적용합니다. NOX 반출 서버는 어느 장비에서 나온 영상 파일이든 받아 처리하는 별도 서버로, 접수·검수·관리 역할 분리, 처리 증명서, 열람·제공 관리대장, 업무 시스템 연동 API를 더했습니다."
+      }
+    }
+  ]
+}
+    </script>
+    <meta name="theme-color" content="#f9fcfe" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="../../assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="../../assets/css/page.css?v=14" />
+    <link rel="stylesheet" href="../../assets/css/products.css?v=11" />
+  </head>
+  <body class="yl">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="../../" class="site-nav-brand">
+          <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
+        </a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="../../company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a></li>
+            <li><a href="../../products/" class="nav-active"><span class="ko-only">제품</span><span class="en-only">Products</span></a></li>
+            <li><a href="../../services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a></li>
+            <li><a href="../../blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a></li>
+            <li><a href="../../contact/" class="nav-cta"><span class="ko-only">문의</span><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">한국어</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <header class="pd-hero">
+        <div class="sv-wrap">
+          <nav class="pd-crumb" aria-label="Breadcrumb"><a href="../"><span class="ko-only">제품</span><span class="en-only">Products</span></a><span aria-hidden="true">/</span><span><span class="ko-only">NOX 반출 서버</span><span class="en-only">NOX Export Server</span></span></nav>
+          <div class="pd-hero-grid">
+            <div class="pd-hero-body">
+              <p class="yl-label yl-label--accent">Video Redaction Server</p>
+              <h1><span class="ko-only">NOX 반출 서버</span><span class="en-only">NOX Export Server</span></h1>
+              <p class="pd-lede ko-only">CCTV 영상을 외부에 보여 주거나 넘겨야 할 때, 영상 속 <strong>다른 사람의 얼굴과 차량 번호판을 가려서 안전하게 내보내는 서버</strong>입니다. 영상을 올리면 서버가 가릴 대상을 찾아 두고, 담당자가 화면에서 확인한 뒤 승인하면 가린 영상이 만들어집니다. 밖으로 보낼 때는 비밀번호를 건 파일로 내보내고, 누가 무엇을 가렸고 누구에게 제공했는지는 처리 증명서와 관리대장으로 남습니다. NOX NVR 없이 기관 내부 서버 한 대에 설치해 씁니다.</p>
+              <p class="pd-lede en-only">When CCTV footage has to be shown or handed to someone outside, this server <strong>hides other people's faces and vehicle plates so the footage can go out safely</strong>. Upload a video and the server finds what needs hiding; a reviewer checks it on screen and approves, and the redacted video is produced. It leaves as a password-protected file, and a processing certificate and a disclosure register record what was hidden, who approved it and who received it. It runs on a single in-house server, with no NOX NVR required.</p>
+              <ul class="pd-models"><li>MP4 · MOV · MKV · AVI</li><li>NOXV</li><li>PDF</li></ul>
+              <div class="pd-actions">
+                <a href="../../contact/?type=redact" class="sv-btn sv-btn-primary"><span class="ko-only">도입 문의하기</span><span class="en-only">Talk to us</span></a>
+                <a href="#redact-specs" class="sv-more"><span class="ko-only">사양 보기</span><span class="en-only">See specifications</span></a>
+              </div>
+            </div>
+            <figure class="pd-hero-media pd-media--diagram">
+                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX 반출 서버 처리 흐름 — 올린 영상에서 얼굴·번호판을 찾아 검수한 뒤, 가린 영상을 비밀번호를 건 NOXV 파일로 내보낸다">
+                    <g class="rl-wire"><path d="M110 150 H150" /><path d="M250 150 H290" /></g>
+                    <g class="rl-node"><rect x="20" y="96" width="90" height="108" rx="4" /><rect x="290" y="96" width="90" height="108" rx="4" /></g>
+                    <g class="rl-mark"><rect x="34" y="112" width="26" height="30" rx="2" /><rect x="70" y="160" width="28" height="14" rx="2" /></g>
+                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
+                    <g class="rl-text">
+                      <text x="65" y="190">VIDEO</text><text x="335" y="132">NOXV</text><text x="335" y="160">PASSWORD</text><text x="335" y="182">EXPIRY</text>
+                      <text x="200" y="232">FACE · PLATE</text>
+                    </g>
+                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">EXPORT</text></g>
+                  </svg>
+                </figure>
+          </div>
+        </div>
+      </header>
+
+      <!-- 상세 목차 -->
+      <nav class="sv-subnav pd-jump" aria-label="Product sections">
+        <div class="sv-subnav-inner">
+        <a class="pd-jump-link" href="#features"><span class="ko-only">특징</span><span class="en-only">Features</span></a>
+        <a class="pd-jump-link" href="#redact-example"><span class="ko-only">사용 예시</span><span class="en-only">Example</span></a>
+        <a class="pd-jump-link" href="#redact-appliance"><span class="ko-only">장비 구성</span><span class="en-only">Appliance</span></a>
+        <a class="pd-jump-link" href="#redact-specs"><span class="ko-only">사양</span><span class="en-only">Specifications</span></a>
+        <a class="pd-jump-link" href="#downloads"><span class="ko-only">자료</span><span class="en-only">Resources</span></a>
+        <a class="pd-jump-link" href="#redact-faq"><span class="ko-only">자주 묻는 질문</span><span class="en-only">FAQ</span></a>
+        </div>
+      </nav>
+
+      <section class="sv-section pd-body">
+        <div class="sv-wrap">
+
+          <section class="pd-sec sv-anchor" id="features">
+            <h2 class="pd-sec-title"><span class="ko-only">특징</span><span class="en-only">Features</span></h2>
+            <ul class="pd-feats pd-feats--desc sv-fade">
+              <li><strong><span class="ko-only">올리면 찾아 두고, 사람이 확인·승인하면 가린 영상을 만듦</span><span class="en-only">Upload, review, approve — then the masked video is produced</span></strong><p class="ko-only">서버가 얼굴·사람·번호판을 찾아 가릴 대상을 제안하고, 담당자가 검수 화면에서 확인·승인하면 가린 영상이 만들어집니다. NOX NVR 없이 단독으로 동작합니다.</p><p class="en-only">The server proposes faces, people and plates to hide; a reviewer checks and approves them on screen and the masked video is produced. It runs on its own, without a NOX NVR.</p></li>
+              <li><strong><span class="ko-only">영상을 다 보지 않고, 확인할 곳만 봅니다</span><span class="en-only">Check only the parts that need checking</span></strong><p class="ko-only">서버가 찾은 대상을 사람·차량별로 묶어 목록으로 보여 주고, 놓치거나 잘못 가렸을 가능성이 큰 구간만 따로 표시합니다. 한 사람을 끄거나 켜면 영상 전 구간에 한꺼번에 적용되고, 편집은 자동 저장됩니다. 확인하지 않은 의심 구간이 남아 있으면 그 사실을 확인해야 승인됩니다.</p><p class="en-only">What the server finds is grouped per person and vehicle in a list, and the stretches most likely to have been missed or wrongly hidden are flagged separately. Switching one person off or on applies across the whole video, and edits save themselves. If flagged stretches remain unchecked, the reviewer must acknowledge that before approving.</p></li>
+              <li><strong><span class="ko-only">다 가리지 못하면 내보내지 않습니다</span><span class="en-only">If it cannot hide everything, nothing goes out</span></strong><p class="ko-only">고른 대상을 처리하지 못하는 문제가 생기면 일부만 가린 영상을 만들지 않고 작업 전체를 실패로 끝냅니다. 웹 화면에서는 관리자를 포함해 누구도 가리지 않은 영상을 내려받을 수 없으며, 결과를 밖으로 보내는 길은 암호화 반출 하나뿐입니다.</p><p class="en-only">If a chosen target cannot be processed, the server does not produce a partly hidden video; the whole job fails instead. No one in the web console, administrators included, can download unredacted footage, and the only way out is an encrypted release.</p></li>
+              <li><strong><span class="ko-only">비밀번호와 열람 기한을 건 파일로 제공</span><span class="en-only">Released as a file with a password and a deadline</span></strong><p class="ko-only">결과 영상은 비밀번호로 암호화한 파일로만 내보내고, 열람 기한을 1일부터 365일까지 정합니다. 비밀번호는 서버 어디에도 저장하지 않습니다. 비밀번호를 받은 사람도 기한을 고치거나 지울 수 없고, 내용을 고친 파일은 플레이어가 열지 않습니다.</p><p class="en-only">The result leaves only as a password-encrypted file with a viewing deadline from 1 to 365 days. The password is never stored on the server. Even someone who has the password cannot change or remove the deadline, and the player refuses any file that has been altered.</p></li>
+              <li><strong><span class="ko-only">무엇을 어떻게 가렸는지 증명서로 남습니다</span><span class="en-only">A certificate records what was hidden and how</span></strong><p class="ko-only">작업이 끝나면 PDF 증명서가 자동으로 발급됩니다. 가린 대상과 방식, 검수자와 승인 시각, 의도적으로 가리지 않은 부분이 담깁니다. 결과 파일의 고유 지문(해시)도 적혀 있어, 받은 파일이 증명서가 설명하는 그 파일인지 확인할 수 있습니다.</p><p class="en-only">A PDF certificate is issued automatically when a job finishes. It lists what was hidden and how, the reviewer and approval time, and anything deliberately left visible. It also carries the result file's fingerprint (hash), so anyone can check that a file is the one the certificate describes.</p></li>
+              <li><strong><span class="ko-only">열람·제공 관리대장을 반출과 함께 작성</span><span class="en-only">The disclosure register filled in as you release</span></strong><p class="ko-only">「표준 개인정보 보호지침」의 개인영상정보 관리대장 서식에 맞춘 열람·제공 기록부를 제공합니다. 반출하면서 바로 기록되고, 잘못 적은 항목은 지우지 않고 사유와 함께 취소 표시를 남깁니다. 기간을 정해 CSV·PDF로 내보냅니다.</p><p class="en-only">A viewing and disclosure log follows the personal video information register form of Korea's Standard Personal Information Protection Guidelines. Entries are made as files are released, mistaken entries are cancelled with a reason rather than deleted, and any date range exports to CSV or PDF.</p></li>
+              <li><strong><span class="ko-only">올리는 사람과 승인하는 사람을 나눕니다</span><span class="en-only">The uploader and the approver are different people</span></strong><p class="ko-only">사용자는 접수·검수·관리 중 한 역할을 맡고, 영상을 올린 사람은 스스로 승인할 수 없습니다. 로그인, 원본 미리보기, 증명서 발급, 반출 내려받기 같은 주요 동작은 지울 수 없는 기록으로 남습니다. 원본 영상은 작업이 끝나면 바로 지우고, 결과 파일은 72시간 뒤 지웁니다.</p><p class="en-only">Each user holds one role — intake, review or admin — and whoever uploaded a video cannot approve it. Key actions such as sign-ins, viewing the unredacted preview, certificate issue and release downloads go to a record that cannot be deleted. Originals are deleted as soon as a job ends, and results after 72 hours.</p></li>
+            </ul>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-example">
+            <h2 class="pd-sec-title"><span class="ko-only">사용 예시</span><span class="en-only">Example</span></h2>
+            <p class="pd-sec-lede ko-only">주차장 접촉 사고를 당한 민원인이 기관에 CCTV 영상을 요청했습니다. 영상에는 민원인 말고도 지나가던 사람과 다른 차량이 찍혀 있어, 그대로 넘기면 다른 사람의 개인영상정보까지 내보내게 됩니다. NOX 반출 서버에서는 민원인만 남기고 나머지를 가린 뒤, 비밀번호를 건 파일로 넘기고 제공 기록을 남기는 일까지 한 화면 흐름으로 끝납니다.</p>
+            <p class="pd-sec-lede en-only">A citizen whose car was scraped in a car park asks the agency for the CCTV footage. Passers-by and other vehicles are in the shot too, so handing it over as it is would release other people's personal footage. In NOX Export Server, keeping the requester visible, hiding everyone else, sending a password-locked file and recording the release all happen in one flow.</p>
+
+          <figure class="relay-usecase-fig sv-fade">
+            <div class="relay-usecase-scroll">
+              <svg class="relay-usecase rd-usecase" viewBox="0 0 1120 400" role="img" aria-labelledby="redact-uc-title">
+                <title id="redact-uc-title">민원인 영상 요청 처리 예 — ① 올린 원본에는 민원인, 지나가던 사람, 다른 차량 번호판이 모두 보인다. ② 검수 화면에서 서버가 찾은 대상에 박스가 쳐지고, 민원인은 남김으로 바꾼다. ③ 결과 영상에서는 지나가던 사람의 얼굴과 번호판이 가려지고 민원인만 보인다. 결과는 비밀번호를 건 암호화 파일로 내보내고, 처리 증명서와 관리대장 기록이 함께 남는다</title>
+                <!-- step labels -->
+                <g class="uc-zone-k">
+                  <text class="ko-only" x="24" y="44">① 원본 영상</text><text class="en-only" x="24" y="44">① Original video</text>
+                  <text class="ko-only" x="324" y="44">② 검수 화면</text><text class="en-only" x="324" y="44">② Review screen</text>
+                  <text class="ko-only" x="624" y="44">③ 가린 결과</text><text class="en-only" x="624" y="44">③ Redacted result</text>
+                  <text class="ko-only" x="924" y="44">④ 내보내기</text><text class="en-only" x="924" y="44">④ Release</text>
+                </g>
+                <!-- connectors -->
+                <g class="uc-wire">
+                  <path d="M284 165 H324" /><path d="M584 165 H624" /><path d="M884 165 H924" />
+                </g>
+
+                <!-- frame ① original -->
+                <rect class="rd-frame" x="24" y="64" width="260" height="200" rx="8" />
+                <path class="rd-ground" d="M24 232 H284" />
+                <g class="rd-fig"><circle cx="84" cy="128" r="14" /><rect x="66" y="146" width="36" height="72" rx="14" /></g>
+                <g class="rd-fig rd-fig--soft"><circle cx="140" cy="140" r="12" /><rect x="125" y="156" width="30" height="62" rx="12" /></g>
+                <g class="rd-car"><rect x="176" y="160" width="92" height="42" rx="9" /><rect x="190" y="140" width="62" height="26" rx="7" /></g>
+                <rect class="rd-plate" x="207" y="186" width="30" height="11" rx="2" />
+                <g class="rd-wheel"><circle cx="196" cy="204" r="8" /><circle cx="248" cy="204" r="8" /></g>
+
+                <!-- frame ② review -->
+                <rect class="rd-frame" x="324" y="64" width="260" height="200" rx="8" />
+                <path class="rd-ground" d="M324 232 H584" />
+                <g class="rd-fig"><circle cx="384" cy="128" r="14" /><rect x="366" y="146" width="36" height="72" rx="14" /></g>
+                <g class="rd-fig rd-fig--soft"><circle cx="440" cy="140" r="12" /><rect x="425" y="156" width="30" height="62" rx="12" /></g>
+                <g class="rd-car"><rect x="476" y="160" width="92" height="42" rx="9" /><rect x="490" y="140" width="62" height="26" rx="7" /></g>
+                <rect class="rd-plate" x="507" y="186" width="30" height="11" rx="2" />
+                <g class="rd-wheel"><circle cx="496" cy="204" r="8" /><circle cx="548" cy="204" r="8" /></g>
+                <rect class="rd-box rd-box--keep" x="364" y="108" width="40" height="40" rx="3" />
+                <rect class="rd-box" x="422" y="122" width="36" height="36" rx="3" />
+                <rect class="rd-box" x="501" y="180" width="42" height="23" rx="3" />
+                <path class="rd-lead" d="M522 203 V242" />
+                <g class="ko-only uc-tag uc-tag--warn"><rect x="344" y="80" width="80" height="20" rx="4" /><text x="384" y="90" text-anchor="middle">민원인 · 남김</text></g><g class="en-only uc-tag uc-tag--warn"><rect x="332" y="80" width="104" height="20" rx="4" /><text x="384" y="90" text-anchor="middle">Requester · keep</text></g>
+                <g class="ko-only uc-tag uc-tag--gain"><rect x="436" y="96" width="40" height="20" rx="4" /><text x="456" y="106" text-anchor="middle">가림</text></g><g class="en-only uc-tag uc-tag--gain"><rect x="434" y="96" width="44" height="20" rx="4" /><text x="456" y="106" text-anchor="middle">Hide</text></g>
+                <g class="ko-only uc-tag uc-tag--gain"><rect x="502" y="242" width="40" height="20" rx="4" /><text x="522" y="252" text-anchor="middle">가림</text></g><g class="en-only uc-tag uc-tag--gain"><rect x="500" y="242" width="44" height="20" rx="4" /><text x="522" y="252" text-anchor="middle">Hide</text></g>
+
+                <!-- frame ③ result -->
+                <rect class="rd-frame" x="624" y="64" width="260" height="200" rx="8" />
+                <path class="rd-ground" d="M624 232 H884" />
+                <g class="rd-fig"><circle cx="684" cy="128" r="14" /><rect x="666" y="146" width="36" height="72" rx="14" /></g>
+                <g class="rd-fig rd-fig--soft"><rect x="725" y="156" width="30" height="62" rx="12" /></g>
+                <g class="rd-mosaic">
+                  <rect x="726" y="126" width="14" height="14" /><rect x="740" y="126" width="14" height="14" />
+                  <rect x="726" y="140" width="14" height="14" /><rect x="740" y="140" width="14" height="14" />
+                </g>
+                <g class="rd-mosaic rd-mosaic--alt"><rect x="740" y="126" width="14" height="14" /><rect x="726" y="140" width="14" height="14" /></g>
+                <g class="rd-car"><rect x="776" y="160" width="92" height="42" rx="9" /><rect x="790" y="140" width="62" height="26" rx="7" /></g>
+                <g class="rd-mosaic">
+                  <rect x="806" y="184" width="11" height="15" /><rect x="817" y="184" width="11" height="15" /><rect x="828" y="184" width="11" height="15" />
+                </g>
+                <g class="rd-mosaic rd-mosaic--alt"><rect x="817" y="184" width="11" height="15" /></g>
+                <g class="rd-wheel"><circle cx="796" cy="204" r="8" /><circle cx="848" cy="204" r="8" /></g>
+
+                <!-- captions under frames -->
+                <g class="uc-text">
+                  <text class="ko-only" x="24" y="294">접수 담당이 영상을 올림</text><text class="en-only" x="24" y="294">Intake staff upload the video</text>
+                  <text class="ko-only" x="324" y="294">검수 담당이 확인·보정 후 승인</text><text class="en-only" x="324" y="294">The reviewer checks, fixes, approves</text>
+                  <text class="ko-only" x="624" y="294">서버가 가린 영상을 만듦</text><text class="en-only" x="624" y="294">The server renders the redacted video</text>
+                </g>
+                <g class="uc-text uc-muted">
+                  <text class="ko-only" x="24" y="318">민원인 · 행인 · 다른 차량이 모두 보임</text><text class="en-only" x="24" y="318">Requester, passer-by and car all visible</text>
+                  <text class="ko-only" x="324" y="318">찾은 대상에 박스, 민원인은 남김</text><text class="en-only" x="324" y="318">Boxes on what was found; requester kept</text>
+                  <text class="ko-only" x="624" y="318">행인 얼굴과 번호판만 가려짐</text><text class="en-only" x="624" y="318">Only the passer-by and the plate hidden</text>
+                  <text class="ko-only" x="24" y="342">원본은 작업이 끝나면 서버에서 바로 삭제</text><text class="en-only" x="24" y="342">Original deleted once the job ends</text>
+                  <text class="ko-only" x="324" y="342">놓친 대상은 직접 그려서 더함</text><text class="en-only" x="324" y="342">Anything missed is drawn in by hand</text>
+                  <text class="ko-only" x="624" y="342">촬영 위치·장비 정보도 결과에서 뺌</text><text class="en-only" x="624" y="342">Location and device data stripped too</text>
+                </g>
+
+                <!-- outputs column -->
+                <rect class="uc-core" x="924" y="64" width="172" height="80" rx="8" />
+                <g class="uc-core-text">
+                  <text class="uc-title uc-title--sm" x="940" y="90">.noxv</text>
+                  <text class="ko-only" x="940" y="112">암호화 파일</text><text class="en-only" x="940" y="112">Encrypted file</text>
+                  <text class="ko-only uc-soft" x="940" y="130">비밀번호 · 열람 기한</text><text class="en-only uc-soft" x="940" y="130">Password · deadline</text>
+                </g>
+                <rect class="uc-card-plain" x="924" y="156" width="172" height="52" rx="8" />
+                <g class="uc-text"><text class="ko-only" x="940" y="176">처리 증명서 PDF</text><text class="en-only" x="940" y="176">Certificate PDF</text></g>
+                <g class="uc-text uc-muted"><text class="ko-only" x="940" y="196">자동 발급</text><text class="en-only" x="940" y="196">Issued automatically</text></g>
+                <rect class="uc-card-plain" x="924" y="220" width="172" height="52" rx="8" />
+                <g class="uc-text"><text class="ko-only" x="940" y="240">관리대장 기록</text><text class="en-only" x="940" y="240">Register entry</text></g>
+                <g class="uc-text uc-muted"><text class="ko-only" x="940" y="260">누구에게 · 왜 제공</text><text class="en-only" x="940" y="260">Who received it · why</text></g>
+                <g class="uc-text"><text class="ko-only" x="924" y="294">민원인은 NOXV Player로 열람</text><text class="en-only" x="924" y="294">Opened in NOXV Player</text></g>
+                <g class="uc-text uc-muted"><text class="ko-only" x="924" y="318">비밀번호는 다른 경로로 전달</text><text class="en-only" x="924" y="318">Password sent separately</text></g>
+              </svg>
+            </div>
+            <figcaption><span class="ko-only">민원인 영상 요청 처리 예 — 본인만 남기고 가린 뒤 암호화 파일로 제공</span><span class="en-only">Footage request example — requester kept, others hidden, released as an encrypted file</span></figcaption>
+          </figure>
+
+          <div class="sv-product-grid" style="margin-top:var(--space-xl)">
+            <div class="sv-product-card">
+              <p class="sv-product-sub ko-only">접수 담당</p><p class="sv-product-sub en-only">Intake staff</p>
+              <h3 class="ko-only">영상을 올리고 가릴 대상만 고르면 끝</h3>
+              <h3 class="en-only">Upload the video and pick what to hide</h3>
+              <p class="ko-only">요청받은 구간의 영상 파일을 웹 화면에서 올리고 얼굴·사람·번호판 중 가릴 대상을 고릅니다. 기관 내부 접수 번호를 함께 적어 두면 나중에 찾기 쉽습니다. 서버가 대상을 다 찾으면 작업이 검수 대기로 넘어갑니다.</p>
+              <p class="en-only">Upload the requested footage in the browser and choose faces, people or plates. Adding your internal request number makes the job easy to find later. Once the server has found everything, the job moves to the review queue.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub ko-only">검수 담당</p><p class="sv-product-sub en-only">Reviewer</p>
+              <h3 class="ko-only">의심 구간만 확인하고 민원인은 남김</h3>
+              <h3 class="en-only">Check the flagged stretches, keep the requester</h3>
+              <p class="ko-only">영상 전체를 처음부터 끝까지 보지 않아도 됩니다. 서버가 놓쳤거나 잘못 가렸을 수 있는 구간을 골라 보여 주므로 그 구간만 확인합니다. 민원인은 스위치를 꺼 전 구간에서 남기고, 확인을 마치면 승인합니다.</p>
+              <p class="en-only">There is no need to watch the whole video. The server picks out the stretches where something may have been missed or wrongly hidden, so only those need checking. The requester is switched off for the entire video, and the reviewer approves when done.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub ko-only">접수 담당 · 반출</p><p class="sv-product-sub en-only">Intake staff · release</p>
+              <h3 class="ko-only">비밀번호를 걸어 내보내면 관리대장에도 기록</h3>
+              <h3 class="en-only">Lock it with a password and the register is filled in</h3>
+              <p class="ko-only">완료된 작업에서 비밀번호와 열람 기한을 정해 파일을 내려받습니다. 같은 창에서 요청자와 목적을 적으면 관리대장에 제공 기록이 함께 만들어지고, 그 작업의 처리 증명서 번호가 연결됩니다.</p>
+              <p class="en-only">From the finished job, set a password and a viewing deadline and download the file. Enter the requester and the purpose in the same window and a release entry is created in the register, linked to that job's certificate number.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub ko-only">민원인</p><p class="sv-product-sub en-only">Requester</p>
+              <h3 class="ko-only">전용 플레이어로 열고, 기한이 지나면 열리지 않음</h3>
+              <h3 class="en-only">Opened in the player, closed after the deadline</h3>
+              <p class="ko-only">민원인은 파일과 함께 받은 NOXV Player에 비밀번호를 넣어 봅니다. Windows·macOS·Linux용을 제공합니다. 정한 열람 기한이 지나면 파일이 열리지 않고, 내용을 고친 파일도 열리지 않습니다.</p>
+              <p class="en-only">The requester opens the file in the NOXV Player supplied with it, using the password. Windows, macOS and Linux versions are provided. After the deadline the file no longer opens, and neither does a file that has been altered.</p>
+            </div>
+          </div>
+          <p class="sv-note">
+            <span class="ko-only">※ 그림은 이해를 돕기 위한 개념도입니다. 비밀번호는 파일과 다른 경로(전화·대면 등)로 전달하십시오. 같은 메일이나 매체로 보내면 암호화의 의미가 없어집니다.</span>
+            <span class="en-only">※ The drawing is illustrative. Send the password by a different route from the file (phone, in person and so on); sending both in the same email or on the same media defeats the encryption.</span>
+          </p>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-appliance">
+            <h2 class="pd-sec-title"><span class="ko-only">장비 구성</span><span class="en-only">Appliance</span></h2>
+          <div class="sv-product-detail">
+            <div class="sv-product-detail-media">
+              <figure>
+                <div class="sv-stackdiagram relay-stack" role="img" aria-label="NOX 반출 서버 구성 — 위층은 기관 내부망에 두는 어플라이언스 한 대에서 동작하는 기능(웹 화면, 검출·검수·가림, 증명서·관리대장, 암호화 반출), 아래층은 YIYOL이 출고 전에 마치는 설치와 함께 제공하는 NOXV Player·매뉴얼">
+                  <div class="sv-stack-layer sv-stack-layer--site">
+                    <p class="sv-stack-k"><span class="ko-only">기관 내부망의 어플라이언스 한 대</span><span class="en-only">One appliance on the agency network</span></p>
+                    <ul>
+                      <li><span class="ko-only">웹 화면 · 접수 · 검수 · 관리</span><span class="en-only">Web console · intake · review · admin</span></li>
+                      <li><span class="ko-only">자동 검출 · 가림</span><span class="en-only">Detection · redaction</span></li>
+                      <li><span class="ko-only">처리 증명서 · 관리대장</span><span class="en-only">Certificates · register</span></li>
+                      <li><span class="ko-only">암호화 반출</span><span class="en-only">Encrypted release</span></li>
+                    </ul>
+                  </div>
+                  <div class="sv-stack-layer sv-stack-layer--base">
+                    <p class="sv-stack-k"><span class="ko-only">출고 전 · YIYOL</span><span class="en-only">Before shipping · YIYOL</span></p>
+                    <ul>
+                      <li><span class="ko-only">소프트웨어 설치 · 기동 확인</span><span class="en-only">Software installed · start-up checked</span></li>
+                      <li><span class="ko-only">전자 서명 · 무결성 확인</span><span class="en-only">Signed and checksummed</span></li>
+                      <li><span class="ko-only">NOXV Player 설치 파일</span><span class="en-only">NOXV Player installers</span></li>
+                      <li><span class="ko-only">사용자 매뉴얼 · 한국어 · 영어</span><span class="en-only">User manual · Korean · English</span></li>
+                    </ul>
+                  </div>
+                </div>
+                <figcaption><span class="ko-only">어플라이언스 구성 — 출고 전 설치·검증</span><span class="en-only">Appliance build — installed and verified before shipping</span></figcaption>
+              </figure>
+            </div>
+            <div class="sv-product-detail-body">
+              <div class="sv-rank"><span class="ko-only">공급 형태</span><span class="en-only">How it is supplied</span></div>
+              <h2 class="ko-only">영상이 기관 밖으로 나가지 않는 어플라이언스</h2>
+              <h2 class="en-only">An on-site appliance, so footage never leaves the agency</h2>
+              <p class="ko-only">영상을 외부 클라우드에 올려 처리하지 않습니다. 기관 내부망에 어플라이언스 한 대를 두어, <strong>원본 영상이 처음부터 끝까지 기관 안에만 머뭅니다</strong>. YIYOL이 서버 하드웨어에 소프트웨어 설치와 기동 확인까지 마쳐 납품하므로 인터넷이 연결되지 않은 폐쇄망에서도 그대로 운영할 수 있습니다. 비싼 GPU 서버가 없어도 CPU만으로 동작합니다.</p>
+              <p class="en-only">Footage is never sent to an outside cloud for processing. A single appliance sits on the agency network, so <strong>the original video stays inside the agency from start to finish</strong>. YIYOL delivers server hardware with the software installed and start-up checked, so it runs as-is on air-gapped networks with no internet connection. It runs on CPU alone, with no expensive GPU server needed.</p>
+              <ul class="sv-check-list">
+                <li><span class="ko-only">인터넷 연결 불필요, 폐쇄망 운영 가능</span><span class="en-only">No internet connection needed; runs on air-gapped networks</span></li>
+                <li><span class="ko-only">CPU만으로 처리, Intel·AMD GPU가 있으면 검출을 가속</span><span class="en-only">Processes on CPU alone, with Intel or AMD GPUs speeding up detection when present</span></li>
+                <li><span class="ko-only">외부에 여는 것은 HTTPS 접속 하나뿐</span><span class="en-only">Only one HTTPS port is open to the network</span></li>
+                <li><span class="ko-only">전자 서명을 확인한 소프트웨어만 설치, 업그레이드·백업을 같은 도구로</span><span class="en-only">Only signature-checked software is installed; upgrades and backups use the same tool</span></li>
+                <li><span class="ko-only">처리 속도는 장비 성능과 영상 해상도·길이에 따라 다르므로, 도입 전 실제 업무 영상으로 시험 처리해 장비 사양을 정함</span><span class="en-only">Speed depends on the hardware and on video resolution and length, so the appliance is sized after a test run on real case footage</span></li>
+              </ul>
+            </div>
+          </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-specs">
+            <h2 class="pd-sec-title"><span class="ko-only">사양</span><span class="en-only">Specifications</span></h2>
+
+          <div class="relay-spec-wrap sv-fade">
+            <table class="relay-spec">
+              <caption><span class="ko-only">NOX 반출 서버 주요 규격</span><span class="en-only">NOX Export Server key specifications</span></caption>
+              <tbody>
+                <tr><th scope="row"><span class="ko-only">처리할 영상</span><span class="en-only">Input video</span></th><td><span class="ko-only">MP4·MOV·MKV·AVI 파일, H.264·H.265 등 일반 코덱. 최대 8K, 파일당 기본 4GB까지</span><span class="en-only">MP4, MOV, MKV and AVI files in common codecs such as H.264 and H.265. Up to 8K, 4 GB per file by default</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">가릴 대상</span><span class="en-only">Targets</span></th><td><span class="ko-only">얼굴, 사람(전신), 차량 번호판</span><span class="en-only">Faces, people (full body), vehicle plates</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">가림 방식</span><span class="en-only">Masking</span></th><td><span class="ko-only">흐림, 모자이크, 단색 채움</span><span class="en-only">Blur, mosaic, solid fill</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">결과 영상</span><span class="en-only">Output</span></th><td><span class="ko-only">MP4(H.264). 촬영 위치·장비·제목 같은 원본 정보는 싣지 않음</span><span class="en-only">MP4 (H.264), with the original's location, device and title data left out</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">반출</span><span class="en-only">Release</span></th><td><span class="ko-only">비밀번호로 암호화한 NOXV 파일, 열람 기한 1~365일. 전용 NOXV Player(Windows·macOS·Linux) 제공</span><span class="en-only">Password-encrypted NOXV file with a 1–365 day viewing deadline; NOXV Player supplied for Windows, macOS and Linux</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">증빙</span><span class="en-only">Records</span></th><td><span class="ko-only">처리 증명서(PDF, 자동 발급), 열람·제공 관리대장(CSV·PDF 내보내기), 삭제할 수 없는 작업 기록</span><span class="en-only">Processing certificate (PDF, automatic), disclosure register (CSV and PDF export), an activity record that cannot be deleted</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">사용자</span><span class="en-only">Users</span></th><td><span class="ko-only">접수·검수·관리 역할, 비밀번호 규칙·연속 5회 실패 잠금·첫 로그인 변경</span><span class="en-only">Intake, review and admin roles; password rules, lockout after 5 failures, change at first sign-in</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">업무 시스템 연동</span><span class="en-only">Integration</span></th><td><span class="ko-only">외부 API(API 키)와 웹훅으로 영상 제출·결과 조회·반출을 자동화</span><span class="en-only">External API (API keys) and webhooks to automate submission, results and release</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">보관</span><span class="en-only">Retention</span></th><td><span class="ko-only">원본은 작업 종료 즉시 삭제, 결과·반출 파일은 72시간 뒤 삭제(설정 가능), 증명서·관리대장은 기본 무기한</span><span class="en-only">Originals deleted when a job ends, results and releases after 72 hours (configurable), certificates and register kept indefinitely by default</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">서버</span><span class="en-only">Server</span></th><td><span class="ko-only">x86-64 Linux 어플라이언스(Docker, 출고 전 설치). CPU만으로 동작, Intel·AMD GPU가 있으면 검출 가속</span><span class="en-only">x86-64 Linux appliance (Docker, installed before shipping). Runs on CPU alone; Intel or AMD GPUs speed up detection</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">네트워크</span><span class="en-only">Network</span></th><td><span class="ko-only">인터넷 연결 불필요, 폐쇄망 운영 가능. 웹 화면은 HTTPS로만 접속</span><span class="en-only">No internet connection needed; runs on air-gapped networks. The web console is HTTPS-only</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="sv-note">
+            <span class="ko-only">※ 자동 검출이 모든 대상을 찾지는 못합니다. 작거나 멀리 있는 대상은 놓칠 수 있어 사람의 검수를 거치도록 했습니다. 음성은 가리지 않으며, NVR 제조사 전용 내보내기 형식은 일반 MP4 등으로 바꿔 올려야 합니다. 반출 암호화에는 검증필 암호모듈(KCMVP)을 쓰지 않으므로, 입찰 규격에 해당 요건이 있다면 도입 상담 때 알려 주십시오.</span>
+            <span class="en-only">※ Automatic detection does not find everything; small or distant targets can be missed, which is why a person reviews every job. Audio is not redacted, and NVR vendors' proprietary export formats must be converted to an ordinary format such as MP4 first. Release encryption does not use a KCMVP-validated cryptographic module, so let us know if a tender requires one.</span>
+          </p>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="downloads">
+            <h2 class="pd-sec-title"><span class="ko-only">자료</span><span class="en-only">Resources</span></h2>
+            <div class="relay-spec-wrap sv-fade">
+              <table class="relay-spec pd-dl">
+                <caption><span class="ko-only">자료</span><span class="en-only">Resources</span></caption>
+                <thead><tr><th scope="col"><span class="ko-only">종류</span><span class="en-only">Type</span></th><th scope="col"><span class="ko-only">받는 방법</span><span class="en-only">How to get it</span></th></tr></thead>
+                <tbody>
+                <tr><th scope="row"><span class="ko-only">제품 소개서 · 규격서</span><span class="en-only">Product overview and spec sheet</span></th><td><a class="sv-more" href="../../contact/?type=redact"><span class="ko-only">도입 상담 때 함께 받기</span><span class="en-only">Ask for them with your inquiry</span></a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-faq">
+            <h2 class="pd-sec-title"><span class="ko-only">자주 묻는 질문</span><span class="en-only">FAQ</span></h2>
+          <div class="sv-faq sv-fade">
+            <div class="sv-faq-list">
+              <details class="sv-faq-item">
+                <summary><span class="ko-only">다른 회사 NVR에서 받은 영상도 처리할 수 있나요?</span><span class="en-only">Can it process footage from another vendor's NVR?</span></summary>
+                <p class="ko-only">네. NOX NVR 없이 단독으로 동작하며, MP4·MOV·MKV·AVI 같은 일반 영상 파일이면 어느 장비에서 나온 것이든 처리합니다. NVR 제조사 전용 내보내기 형식은 일반 MP4 등으로 바꿔서 올려야 합니다.</p>
+                <p class="en-only">Yes. It works on its own without a NOX NVR and processes ordinary video files — MP4, MOV, MKV, AVI — from any device. NVR vendors' proprietary export formats must be converted to an ordinary format such as MP4 first.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="ko-only">자동으로 다 가려 주나요?</span><span class="en-only">Does it hide everything automatically?</span></summary>
+                <p class="ko-only">서버가 얼굴·사람·번호판을 찾아 가릴 대상을 제안하지만, 작거나 멀리 있는 대상은 놓칠 수 있습니다. 그래서 웹 화면으로 올린 영상은 항상 사람이 검수하고 승인한 뒤에 결과가 만들어집니다. 검수 화면은 놓쳤을 가능성이 큰 구간만 골라 보여 줍니다.</p>
+                <p class="en-only">The server finds faces, people and plates and proposes what to hide, but small or distant targets can be missed. That is why every video uploaded through the web console is reviewed and approved by a person before the result is made. The review screen picks out only the stretches most likely to have been missed.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="ko-only">민원인 본인은 가리지 않고 남길 수 있나요?</span><span class="en-only">Can the requester be left visible?</span></summary>
+                <p class="ko-only">네. 검수 화면에서 그 사람의 스위치를 끄면 영상 전 구간에서 가리지 않습니다. 의도적으로 남긴 대상은 처리 증명서에 따로 기록됩니다.</p>
+                <p class="en-only">Yes. Switch that person off on the review screen and they stay visible throughout the video. Anything deliberately left visible is recorded separately on the processing certificate.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="ko-only">원본 영상은 서버에 남나요?</span><span class="en-only">Does the original video stay on the server?</span></summary>
+                <p class="ko-only">아니요. 원본과 검수용 미리보기는 작업이 끝나면 바로 지우고, 가린 결과와 반출 파일은 기본 72시간 뒤에 지웁니다. 처리 증명서와 관리대장은 계속 남습니다.</p>
+                <p class="en-only">No. The original and the review preview are deleted as soon as the job ends, and the redacted result and release files after 72 hours by default. Certificates and the register are kept.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="ko-only">받는 사람은 어떻게 영상을 보나요?</span><span class="en-only">How does the recipient watch the video?</span></summary>
+                <p class="ko-only">함께 제공하는 NOXV Player(Windows·macOS·Linux)에 파일을 열고 비밀번호를 넣으면 재생됩니다. 열람 기한이 지났거나 파일이 고쳐졌으면 열리지 않습니다. 비밀번호는 파일과 다른 경로로 전달하십시오.</p>
+                <p class="en-only">They open the file in the supplied NOXV Player (Windows, macOS, Linux) and enter the password. It will not open after the viewing deadline or if the file has been altered. Send the password by a different route from the file.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="ko-only">인터넷이 연결되지 않은 폐쇄망에서도 쓸 수 있나요?</span><span class="en-only">Can it run on an air-gapped network?</span></summary>
+                <p class="ko-only">네. 필요한 프로그램을 모두 설치·검증한 어플라이언스로 납품하므로 인터넷 연결 없이 운영합니다. 영상을 외부 클라우드로 보내지 않습니다.</p>
+                <p class="en-only">Yes. It is delivered as an appliance with everything it needs installed and verified, so it runs with no internet connection. Footage is never sent to an outside cloud.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="ko-only">NOX NVR의 영상 반출 비식별과는 무엇이 다른가요?</span><span class="en-only">How is it different from de-identified export in NOX NVR?</span></summary>
+                <p class="ko-only">NOX NVR은 자체 녹화 영상을 반출할 때 비식별을 적용합니다. NOX 반출 서버는 어느 장비에서 나온 영상 파일이든 받아 처리하는 별도 서버로, 접수·검수·관리 역할 분리, 처리 증명서, 열람·제공 관리대장, 업무 시스템 연동 API를 더했습니다.</p>
+                <p class="en-only">NOX NVR applies de-identification when exporting its own recordings. NOX Export Server is a separate server that takes video files from any device, and adds separate intake, review and admin roles, processing certificates, a disclosure register and an integration API.</p>
+              </details>
+            </div>
+          </div>
+          </section>
+
+          <div class="sv-request sv-fade">
+            <div class="sv-request-body">
+              <h3 class="ko-only">NOX 반출 서버 도입 상담</h3>
+              <h3 class="en-only">Talk to us about NOX Export Server</h3>
+              <p class="ko-only">한 달 요청 건수와 영상의 종류·길이, 쓰실 분들의 역할을 알려 주시면 시험 처리 방법과 장비 사양, 견적을 회신해 드립니다.</p>
+              <p class="en-only">Tell us your monthly request volume, the type and length of the footage and who will use it, and we will reply with a test-run plan, an appliance specification and a quote.</p>
+            </div>
+            <a href="../../contact/?type=redact" class="sv-btn sv-btn-primary">
+              <span class="ko-only">도입 상담하기</span><span class="en-only">Request a consultation</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 다른 제품 -->
+      <section class="sv-section alt pd-related-section">
+        <div class="sv-wrap">
+          <h2 class="pd-related-title"><span class="ko-only">다른 NOX 제품</span><span class="en-only">Other NOX products</span></h2>
+          <ul class="pd-related">
+            <li><a href="../nox-a08/"><span class="yl-label">NVR · 32CH · 64CH</span><strong><span class="ko-only">NOX-A08 시리즈</span><span class="en-only">NOX-A08 Series</span></strong></a></li>
+            <li><a href="../relay/"><span class="yl-label">Media Relay Appliance</span><strong><span class="ko-only">NOX 릴레이 서버</span><span class="en-only">NOX Relay Server</span></strong></a></li>
+            <li><a href="../mobile/"><span class="yl-label">Android · iOS</span><strong><span class="ko-only">NOX 모바일</span><span class="en-only">NOX Mobile</span></strong></a></li>
+          </ul>
+          <p class="sv-more-wrap"><a href="../" class="sv-more"><span class="ko-only">전체 제품 보기</span><span class="en-only">All products</span></a></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            <p class="yl-foot-tag ko-only">영상을 저장하고 관리하는 NVR·VMS,<br />그 위에서 판단하고 실행하는 AI 자동화</p>
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="../../company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a>
+            <a href="../../products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a>
+            <a href="../../services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="ko-only">API 문서</span><span class="en-only">API Docs</span></a>
+            <a href="../../blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a>
+            <a href="../../contact/"><span class="ko-only">문의</span><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          <span class="ko-only">서울특별시 금천구 가산디지털1로 75-15, 하우스디 와이즈타워 326호</span>
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          <span class="ko-only">사업자등록번호 186-34-01502</span>
+          <span class="en-only">Business Registration 186-34-01502</span>
+          <span class="ko-only">통신판매업 제2024-서울금천-1806호</span>
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="../../assets/js/i18n.js?v=6"></script>
+    <script src="../../assets/js/yiyol-tabs.js?v=2"></script>
+  </body>
+</html>

@@ -16,8 +16,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Contact YIYOL — Product, Development and Partnership Inquiries</title>
 
-    <meta name="description" content="Contact YIYOL about adopting NOX NVR/VMS and our other products, custom development on NOX, OEM and partnerships, or quotes and purchasing. Request a NOX evaluation license (up to 16 channels, 30 days) through this form as well." />
-    <meta name="keywords" content="contact YIYOL,NOX inquiry,NOX evaluation license,NVR VMS inquiry,custom development,OEM partnership,quote request" />
+    <meta name="description" content="Contact YIYOL about adopting NOX NVR/VMS and our other products, custom development on NOX, OEM and partnerships, or quotes and purchasing." />
+    <meta name="keywords" content="contact YIYOL,NOX inquiry,NVR VMS inquiry,custom development,OEM partnership,quote request" />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://yiyol.com/en/contact/" />
@@ -163,8 +163,6 @@
             <h2 class="en-only">Send us an inquiry</h2>
             
             <p class="en-only">Products, custom development, partnerships, quotes: ask us anything. Send the form below and it reaches us right away; we reply to the email address you give.</p>
-            
-            <p class="en-only">For a NOX trial (up to 16 channels, 30 days), use the <a href="/en/products/#trial" style="color:var(--color-accent);font-weight:600">trial request</a>.</p>
           </div>
 
           <form class="sv-form" id="inquiryForm" novalidate>
@@ -185,10 +183,10 @@
                 <input type="email" id="f-email" name="email" required autocomplete="email" />
               </div>
               <div class="sv-field">
-                <label for="f-phone"><span class="en-only">Phone</span><span class="req" data-trial-only hidden>*</span></label>
+                <label for="f-phone"><span class="en-only">Phone</span></label>
                 <input type="tel" id="f-phone" name="phone" autocomplete="tel" />
                 
-                <div class="sv-field-hint en-only" data-not-trial>Optional.</div>
+                <div class="sv-field-hint en-only">Optional.</div>
               </div>
             </div>
 
@@ -198,7 +196,6 @@
                 <option value="platform" data-ko="제품 문의 (NOX NVR/VMS · NOX 모바일)" data-en="Products (NOX NVR/VMS / NOX Mobile)">Products (NOX NVR/VMS / NOX Mobile)</option>
                 <option value="relay" data-ko="NOX 릴레이 서버 도입 상담 (미디어 릴레이 어플라이언스)" data-en="NOX Relay Server (media relay appliance)">NOX Relay Server (media relay appliance)</option>
                 <option value="redact" data-ko="NOX 반출 서버 도입 상담 (영상 비식별·암호화 반출)" data-en="NOX Export Server (redaction &amp; encrypted export)">NOX Export Server (redaction &amp; encrypted export)</option>
-                <option value="trial" data-ko="평가 라이선스 요청 (최대 16채널 · 30일)" data-en="Evaluation license (up to 16 channels, 30 days)">Evaluation license (up to 16 channels, 30 days)</option>
                 <option value="brochure" data-ko="소개 자료 요청 (제품 소개서 · 기능 상세 · 규격서)" data-en="Product materials (overview, feature list, spec sheet)">Product materials (overview, feature list, spec sheet)</option>
                 <option value="service" data-ko="맞춤 개발 서비스" data-en="Custom development service">Custom development service</option>
                 <option value="oem" data-ko="OEM · 파트너십" data-en="OEM / partnership">OEM / partnership</option>
@@ -208,69 +205,12 @@
             </div>
 
 
-            <!-- 평가 라이선스 요청일 때만 보이는 항목. 값은 「NOX 평가판 신청관리」 시트(구글 폼과 같은 열)의 한국어 선택지와 같아야 한다 -->
-            <fieldset id="f-trial" hidden style="border:0;padding:0;margin:0">
-              <div class="sv-form-row">
-                <div class="sv-field">
-                  <label for="f-role"><span class="en-only">You are</span><span class="req">*</span></label>
-                  <select id="f-role" name="role">
-                    <option value="" data-ko="선택해 주세요" data-en="Please choose">Please choose</option>
-                    <option value="최종 고객 (직접 운영)" data-ko="최종 고객 (직접 운영)" data-en="End customer (we operate it)">End customer (we operate it)</option>
-                    <option value="설치·유지보수 업체" data-ko="설치·유지보수 업체" data-en="Installer / maintenance company">Installer / maintenance company</option>
-                    <option value="SI·시스템 통합 업체" data-ko="SI·시스템 통합 업체" data-en="System integrator">System integrator</option>
-                    <option value="장비 제조·유통사" data-ko="장비 제조·유통사" data-en="Equipment maker / distributor">Equipment maker / distributor</option>
-                  </select>
-                </div>
-                <div class="sv-field">
-                  <label for="f-channels"><span class="en-only">Channels to evaluate</span><span class="req">*</span></label>
-                  <input type="number" id="f-channels" name="channels" min="1" max="16" step="1" inputmode="numeric" />
-                  
-                  <div class="sv-field-hint en-only">Up to 16. The 30-day license is issued for this many channels.</div>
-                </div>
-              </div>
-              <div class="sv-form-row">
-                <div class="sv-field">
-                  <label for="f-hardware"><span class="en-only">Evaluation hardware</span></label>
-                  <select id="f-hardware" name="hardware">
-                    <option value="" data-ko="선택해 주세요" data-en="Please choose">Please choose</option>
-                    <option value="권장 사양 장비 준비됨" data-ko="권장 사양 장비 준비됨" data-en="Recommended spec ready">Recommended spec ready</option>
-                    <option value="최소 사양 장비 준비됨" data-ko="최소 사양 장비 준비됨" data-en="Minimum spec ready">Minimum spec ready</option>
-                    <option value="준비 중" data-ko="준비 중" data-en="Getting it ready">Getting it ready</option>
-                    <option value="장비 추천이 필요함" data-ko="장비 추천이 필요함" data-en="Need a hardware recommendation">Need a hardware recommendation</option>
-                  </select>
-                  
-                  <div class="sv-field-hint en-only">Recommended: x86_64, 8-core CPU, 16 GB RAM, 500 GB SSD or more</div>
-                </div>
-                <div class="sv-field">
-                  <label for="f-network"><span class="en-only">Network</span></label>
-                  <select id="f-network" name="network">
-                    <option value="" data-ko="선택해 주세요" data-en="Please choose">Please choose</option>
-                    <option value="인터넷 연결 가능" data-ko="인터넷 연결 가능" data-en="Internet access">Internet access</option>
-                    <option value="폐쇄망" data-ko="폐쇄망" data-en="Air-gapped">Air-gapped</option>
-                    <option value="미정" data-ko="미정" data-en="Not decided">Not decided</option>
-                  </select>
-                </div>
-              </div>
-              <div class="sv-field">
-                <label for="f-features"><span class="en-only">Features you want to check</span></label>
-                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:0.4rem 1rem;margin-top:0.4rem">
-                    <label style="display:flex;gap:0.5rem;align-items:center;font-family:inherit;font-size:var(--text-sm);letter-spacing:normal;text-transform:none;color:var(--color-ink-2)"><input type="checkbox" id="f-features" name="features" value="AI 영상분석" /><span class="en-only">AI video analytics</span></label>
-                    <label style="display:flex;gap:0.5rem;align-items:center;font-family:inherit;font-size:var(--text-sm);letter-spacing:normal;text-transform:none;color:var(--color-ink-2)"><input type="checkbox" name="features" value="번호판 인식(LPR)" /><span class="en-only">License plate recognition (LPR)</span></label>
-                    <label style="display:flex;gap:0.5rem;align-items:center;font-family:inherit;font-size:var(--text-sm);letter-spacing:normal;text-transform:none;color:var(--color-ink-2)"><input type="checkbox" name="features" value="AI 채팅 영상 검색(VLM)" /><span class="en-only">AI chat video search (VLM)</span></label>
-                    <label style="display:flex;gap:0.5rem;align-items:center;font-family:inherit;font-size:var(--text-sm);letter-spacing:normal;text-transform:none;color:var(--color-ink-2)"><input type="checkbox" name="features" value="개인정보 마스킹 반출" /><span class="en-only">Privacy-masked export</span></label>
-                    <label style="display:flex;gap:0.5rem;align-items:center;font-family:inherit;font-size:var(--text-sm);letter-spacing:normal;text-transform:none;color:var(--color-ink-2)"><input type="checkbox" name="features" value="상위 VMS 연동(ONVIF)" /><span class="en-only">Upstream VMS integration (ONVIF)</span></label>
-                    <label style="display:flex;gap:0.5rem;align-items:center;font-family:inherit;font-size:var(--text-sm);letter-spacing:normal;text-transform:none;color:var(--color-ink-2)"><input type="checkbox" name="features" value="다중 사이트 통합(페더레이션)" /><span class="en-only">Multi-site federation</span></label>
-                </div>
-              </div>
-            </fieldset>
 
             <div class="sv-field">
-              <label for="f-problem"><span data-not-trial><span class="en-only">Your inquiry</span><span class="req">*</span></span><span data-trial-only hidden><span class="en-only">Evaluation site and purpose</span></span></label>
+              <label for="f-problem"><span class="en-only">Your inquiry</span><span class="req">*</span></label>
               <textarea id="f-problem" name="problem" required></textarea>
               
-              <div class="sv-field-hint en-only" data-trial-only hidden>Optional. Tell us the site type, the camera makes and models you use, and the features you most want to check, and we will tailor the evaluation.</div>
-              
-              <div class="sv-field-hint en-only" data-not-trial>e.g. "We are evaluating NOX NVR/VMS" / "Can NOX integrate with our access-control system?" / "Announce automatically when someone enters a restricted zone at night."</div>
+              <div class="sv-field-hint en-only">e.g. "We are evaluating NOX NVR/VMS" / "Can NOX integrate with our access-control system?" / "Announce automatically when someone enters a restricted zone at night."</div>
             </div>
 
             <div class="sv-field">
@@ -298,7 +238,7 @@
                 <span class="en-only">I agree to the collection and use of my personal information. <a href="/privacy.en.html" target="_blank" rel="noopener" style="color:var(--color-accent);font-weight:600">Privacy policy</a></span>
               </label>
               
-              <div class="sv-field-hint en-only">Collected: company, name, email, phone (optional), your inquiry. Purpose: reviewing and answering the inquiry, sending materials or an evaluation license. Retention: one year after the inquiry is handled. You may decline, but then the form cannot be sent.</div>
+              <div class="sv-field-hint en-only">Collected: company, name, email, phone (optional), your inquiry. Purpose: reviewing and answering the inquiry and sending materials. Retention: one year after the inquiry is handled. You may decline, but then the form cannot be sent.</div>
             </div>
 
             <!-- 봇 함정: 사람에게는 보이지 않는 칸. 채워져 오면 접수기가 저장하지 않는다 -->
@@ -428,8 +368,6 @@
             empty: "(미기재)",
             required: "필수 항목을 모두 입력해 주세요.",
             badEmail: "이메일 주소를 확인해 주세요.",
-            channels: "채널 수는 1에서 16 사이로 입력해 주세요.",
-            trial: "평가 정보",
             privacy: "개인정보 수집·이용에 동의해 주세요.",
             sending: "보내는 중입니다…",
             failed: "전송하지 못했습니다. 잠시 후 다시 시도하시거나 ",
@@ -447,8 +385,6 @@
             empty: "(not provided)",
             required: "Please fill in all required fields.",
             badEmail: "Please check your email address.",
-            channels: "Enter a channel count from 1 to 16.",
-            trial: "Evaluation details",
             privacy: "Please agree to the collection and use of your details.",
             sending: "Sending…",
             failed: "We could not send the form. Try again in a moment, or ",
@@ -472,7 +408,7 @@
 
         var params = new URLSearchParams(location.search);
 
-        // 제품 페이지의 「평가 라이선스 요청」·「자료 요청」 등이 ?type=trial 처럼 문의 유형을 미리 고른다.
+        // 제품 페이지의 「도입 문의」·「자료 요청」 등이 ?type=brochure 처럼 문의 유형을 미리 고른다.
         var presetType = params.get("type");
         if (presetType) {
           var typeEl = document.getElementById("f-type");
@@ -480,19 +416,6 @@
             typeEl.value = presetType;
           }
         }
-
-        // 평가 라이선스 요청이면 평가 전용 항목을 보이고, 연락처를 필수로, 문의 내용은 「평가 현장·용도」(선택)로 바꾼다.
-        // 받는 쪽(Apps Script)이 「NOX 평가판 신청관리」 시트에 구글 폼과 같은 열로 넣는다.
-        var typeSelectEl = document.getElementById("f-type");
-        function isTrial() { return typeSelectEl.value === "trial"; }
-        function syncTrial() {
-          var on = isTrial();
-          document.getElementById("f-trial").hidden = !on;
-          form.querySelectorAll("[data-trial-only]").forEach(function (el) { el.hidden = !on; });
-          form.querySelectorAll("[data-not-trial]").forEach(function (el) { el.hidden = on; });
-        }
-        syncTrial();
-        typeSelectEl.addEventListener("change", syncTrial);
 
         // i18n.js가 <html lang>을 바꾼 뒤에 동기화해야 한다. 클릭 리스너로는 등록 순서에 따라
         // 이전 언어로 동기화될 수 있어, lang 속성 변경 자체를 관찰한다.
@@ -541,14 +464,6 @@
             val("f-assets") || L.empty,
             ""
           ];
-          if (isTrial()) {
-            body.push("── " + L.trial + " ──");
-            ["f-role", "f-channels", "f-hardware", "f-network"].forEach(function (id) {
-              var label = form.querySelector('label[for="' + id + '"] .' + currentLang() + "-only");
-              body.push((label ? label.textContent : id) + ": " + (val(id) || L.empty));
-            });
-            body.push(features().join(", ") || L.empty, "");
-          }
           body = body.join("\n");
           var subject = L.subject + typeLabel() + " - " + val("f-company");
           return "mailto:yiyol@yiyol.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
@@ -566,10 +481,6 @@
           statusEl.appendChild(document.createTextNode("."));
         }
 
-        function features() {
-          return Array.prototype.map.call(form.querySelectorAll('input[name="features"]:checked'), function (c) { return c.value; });
-        }
-
         function setBusy(busy) {
           var L = LABELS[currentLang()];
           submitBtn.disabled = busy;
@@ -581,8 +492,7 @@
           e.preventDefault();
           var L = LABELS[currentLang()];
 
-          var required = ["f-company", "f-name", "f-email"].concat(
-            isTrial() ? ["f-phone", "f-role", "f-channels"] : ["f-problem"]);
+          var required = ["f-company", "f-name", "f-email", "f-problem"];
           for (var i = 0; i < required.length; i++) {
             if (!val(required[i])) {
               setStatus(L.required, true);
@@ -594,14 +504,6 @@
             setStatus(L.badEmail, true);
             document.getElementById("f-email").focus();
             return;
-          }
-          if (isTrial()) {
-            var ch = Number(val("f-channels"));
-            if (!(ch >= 1 && ch <= 16 && Math.round(ch) === ch)) {
-              setStatus(L.channels, true);
-              document.getElementById("f-channels").focus();
-              return;
-            }
           }
           if (!document.getElementById("f-privacy").checked) {
             setStatus(L.privacy, true);
@@ -626,11 +528,6 @@
             problem: val("f-problem"),
             assets: val("f-assets"),
             website: val("f-website"),
-            role: isTrial() ? val("f-role") : "",
-            channels: isTrial() ? val("f-channels") : "",
-            hardware: isTrial() ? val("f-hardware") : "",
-            network: isTrial() ? val("f-network") : "",
-            features: isTrial() ? features() : [],
             lang: lang,
             page: location.href,
             referrer: document.referrer,
@@ -659,7 +556,6 @@
                 setBusy(false);
                 if (out && out.error === "email") { setStatus(L.badEmail, true); document.getElementById("f-email").focus(); }
                 else if (out && out.error === "required") setStatus(L.required, true);
-                else if (out && out.error === "channels") { setStatus(L.channels, true); document.getElementById("f-channels").focus(); }
                 else showFailure();
                 return;
               }

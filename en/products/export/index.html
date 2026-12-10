@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<!-- 생성 파일 — 원본은 src/products/export/index.html. 고친 뒤 make i18n -->
+<html lang="en" data-lang-fixed="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag("js", new Date());
+      gtag("config", "G-CKJ4GX2KHS");
+      gtag("config", "AW-348183685");
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NOX Export Server — CCTV Video Redaction and Encrypted Export | YIYOL</title>
+
+    <meta name="description" content="NOX Export Server masks other people's faces and vehicle plates in CCTV footage before it goes out: detection, review and masking, export as a password-locked NOXV file with a viewing deadline, a processing certificate and an access log. Example and specifications." />
+    <meta name="keywords" content="NOX Export Server,video redaction,CCTV blurring,face blurring,license plate masking,personal video information log,CCTV access request,processing certificate,NOXV,encrypted export,air-gapped,YIYOL" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yiyol.com/en/products/export/" />
+    <meta property="og:title" content="NOX Export Server — CCTV Video Redaction and Encrypted Export | YIYOL" />
+    <meta property="og:description" content="Faces and plates masked, video released only as a password-locked file, with a processing certificate and access log. An appliance that stays on the agency network." />
+    <meta property="og:site_name" content="YIYOL" />
+
+    <!-- hreflang:start -->
+    <link rel="alternate" hreflang="ko" href="https://yiyol.com/products/export/" />
+    <link rel="alternate" hreflang="en" href="https://yiyol.com/en/products/export/" />
+    <link rel="alternate" hreflang="x-default" href="https://yiyol.com/products/export/" />
+    <!-- hreflang:end -->
+    <link rel="canonical" href="https://yiyol.com/en/products/export/" />
+
+    <meta property="og:image" content="https://yiyol.com/img/og/nox-products.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="NOX Control Center screen with a four-way live view and recording timeline" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NOX Export Server — CCTV Video Redaction and Encrypted Export | YIYOL" />
+    <meta name="twitter:description" content="Faces and plates masked, video released only as a password-locked file, with a processing certificate and access log. An appliance that stays on the agency network." />
+    <meta name="twitter:image" content="https://yiyol.com/img/og/nox-products.jpg" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://yiyol.com/en/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "NOX Export Server",
+            "item": "https://yiyol.com/en/products/export/"
+          }
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "NOX Export Server",
+        "description": "A video redaction server for showing or handing over CCTV video safely: it masks other people's faces and vehicle license plates before the video leaves. The server finds faces, people and plates, a staff member reviews and approves, and the masked video is exported only as an encrypted file (NOXV) with a password and viewing deadline. It issues a processing certificate (PDF) automatically and records the release in the personal video information access log. It runs on its own without a NOX NVR and is supplied as an appliance with software installed and verified on server hardware, so it sits on the agency network and works on closed networks without internet access.",
+        "url": "https://yiyol.com/en/products/export/",
+        "applicationCategory": "SecurityApplication",
+        "applicationSubCategory": "Video redaction",
+        "operatingSystem": "x86-64 Linux (Docker, installed on the appliance)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "YIYOL",
+          "url": "https://yiyol.com/"
+        },
+        "potentialAction": {
+          "@type": "Action",
+          "name": "Talk to us about NOX Export Server",
+          "target": "https://yiyol.com/en/contact/?type=redact"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can it process footage from another vendor's NVR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It works on its own without a NOX NVR and processes ordinary video files — MP4, MOV, MKV, AVI — from any device. NVR vendors' proprietary export formats must be converted to an ordinary format such as MP4 first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it hide everything automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The server finds faces, people and plates and proposes what to hide, but small or distant targets can be missed. That is why every video uploaded through the web console is reviewed and approved by a person before the result is made. The review screen picks out only the stretches most likely to have been missed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the requester be left visible?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Switch that person off on the review screen and they stay visible throughout the video. Anything deliberately left visible is recorded separately on the processing certificate."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the original video stay on the server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The original and the review preview are deleted as soon as the job ends, and the redacted result and release files after 72 hours by default. Certificates and the register are kept."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the recipient watch the video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They open the file in the supplied NOXV Player (Windows, macOS, Linux) and enter the password. It will not open after the viewing deadline or if the file has been altered. Send the password by a different route from the file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it run on an air-gapped network?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It is delivered as an appliance with everything it needs installed and verified, so it runs with no internet connection. Footage is never sent to an outside cloud."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is it different from de-identified export in NOX NVR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "NOX NVR applies de-identification when exporting its own recordings. NOX Export Server is a separate server that takes video files from any device, and adds separate intake, review and admin roles, processing certificates, a disclosure register and an integration API."
+            }
+          }
+        ]
+      }
+    </script>
+    <meta name="theme-color" content="#f9fcfe" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/page.css?v=14" />
+    <link rel="stylesheet" href="/assets/css/products.css?v=11" />
+  </head>
+  <body class="yl">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="/en/" class="site-nav-brand">
+          <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
+        </a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="/en/company/"><span class="en-only">Company</span></a></li>
+            <li><a href="/en/products/" class="nav-active"><span class="en-only">Products</span></a></li>
+            <li><a href="/en/services/"><span class="en-only">Services</span></a></li>
+            <li><a href="/en/blog/"><span class="en-only">Blog</span></a></li>
+            <li><a href="/en/contact/" class="nav-cta"><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">English</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <header class="pd-hero">
+        <div class="sv-wrap">
+          <nav class="pd-crumb" aria-label="Breadcrumb"><a href="/en/products/"><span class="en-only">Products</span></a><span aria-hidden="true">/</span><span><span class="en-only">NOX Export Server</span></span></nav>
+          <div class="pd-hero-grid">
+            <div class="pd-hero-body">
+              <p class="yl-label yl-label--accent">Video Redaction Server</p>
+              <h1><span class="en-only">NOX Export Server</span></h1>
+              
+              <p class="pd-lede en-only">When CCTV footage has to be shown or handed to someone outside, this server <strong>hides other people's faces and vehicle plates so the footage can go out safely</strong>. Upload a video and the server finds what needs hiding; a reviewer checks it on screen and approves, and the redacted video is produced. It leaves as a password-protected file, and a processing certificate and a disclosure register record what was hidden, who approved it and who received it. It runs on a single in-house server, with no NOX NVR required.</p>
+              <ul class="pd-models"><li>MP4 · MOV · MKV · AVI</li><li>NOXV</li><li>PDF</li></ul>
+              <div class="pd-actions">
+                <a href="/en/contact/?type=redact" class="sv-btn sv-btn-primary"><span class="en-only">Talk to us</span></a>
+                <a href="#redact-specs" class="sv-more"><span class="en-only">See specifications</span></a>
+              </div>
+            </div>
+            <figure class="pd-hero-media pd-media--diagram">
+                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX Export Server processing flow — faces and plates are found in the uploaded video and reviewed, and the masked video is exported as a password-locked NOXV file">
+                    <g class="rl-wire"><path d="M110 150 H150" /><path d="M250 150 H290" /></g>
+                    <g class="rl-node"><rect x="20" y="96" width="90" height="108" rx="4" /><rect x="290" y="96" width="90" height="108" rx="4" /></g>
+                    <g class="rl-mark"><rect x="34" y="112" width="26" height="30" rx="2" /><rect x="70" y="160" width="28" height="14" rx="2" /></g>
+                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
+                    <g class="rl-text">
+                      <text x="65" y="190">VIDEO</text><text x="335" y="132">NOXV</text><text x="335" y="160">PASSWORD</text><text x="335" y="182">EXPIRY</text>
+                      <text x="200" y="232">FACE · PLATE</text>
+                    </g>
+                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">EXPORT</text></g>
+                  </svg>
+                </figure>
+          </div>
+        </div>
+      </header>
+
+      <!-- 상세 목차 -->
+      <nav class="sv-subnav pd-jump" aria-label="Product sections">
+        <div class="sv-subnav-inner">
+        <a class="pd-jump-link" href="#features"><span class="en-only">Features</span></a>
+        <a class="pd-jump-link" href="#redact-example"><span class="en-only">Example</span></a>
+        <a class="pd-jump-link" href="#redact-appliance"><span class="en-only">Appliance</span></a>
+        <a class="pd-jump-link" href="#redact-specs"><span class="en-only">Specifications</span></a>
+        <a class="pd-jump-link" href="#downloads"><span class="en-only">Resources</span></a>
+        <a class="pd-jump-link" href="#redact-faq"><span class="en-only">FAQ</span></a>
+        </div>
+      </nav>
+
+      <section class="sv-section pd-body">
+        <div class="sv-wrap">
+
+          <section class="pd-sec sv-anchor" id="features">
+            <h2 class="pd-sec-title"><span class="en-only">Features</span></h2>
+            <ul class="pd-feats pd-feats--desc sv-fade">
+              <li><strong><span class="en-only">Upload, review, approve — then the masked video is produced</span></strong><p class="en-only">The server proposes faces, people and plates to hide; a reviewer checks and approves them on screen and the masked video is produced. It runs on its own, without a NOX NVR.</p></li>
+              <li><strong><span class="en-only">Check only the parts that need checking</span></strong><p class="en-only">What the server finds is grouped per person and vehicle in a list, and the stretches most likely to have been missed or wrongly hidden are flagged separately. Switching one person off or on applies across the whole video, and edits save themselves. If flagged stretches remain unchecked, the reviewer must acknowledge that before approving.</p></li>
+              <li><strong><span class="en-only">If it cannot hide everything, nothing goes out</span></strong><p class="en-only">If a chosen target cannot be processed, the server does not produce a partly hidden video; the whole job fails instead. No one in the web console, administrators included, can download unredacted footage, and the only way out is an encrypted release.</p></li>
+              <li><strong><span class="en-only">Released as a file with a password and a deadline</span></strong><p class="en-only">The result leaves only as a password-encrypted file with a viewing deadline from 1 to 365 days. The password is never stored on the server. Even someone who has the password cannot change or remove the deadline, and the player refuses any file that has been altered.</p></li>
+              <li><strong><span class="en-only">A certificate records what was hidden and how</span></strong><p class="en-only">A PDF certificate is issued automatically when a job finishes. It lists what was hidden and how, the reviewer and approval time, and anything deliberately left visible. It also carries the result file's fingerprint (hash), so anyone can check that a file is the one the certificate describes.</p></li>
+              <li><strong><span class="en-only">The disclosure register filled in as you release</span></strong><p class="en-only">A viewing and disclosure log follows the personal video information register form of Korea's Standard Personal Information Protection Guidelines. Entries are made as files are released, mistaken entries are cancelled with a reason rather than deleted, and any date range exports to CSV or PDF.</p></li>
+              <li><strong><span class="en-only">The uploader and the approver are different people</span></strong><p class="en-only">Each user holds one role — intake, review or admin — and whoever uploaded a video cannot approve it. Key actions such as sign-ins, viewing the unredacted preview, certificate issue and release downloads go to a record that cannot be deleted. Originals are deleted as soon as a job ends, and results after 72 hours.</p></li>
+            </ul>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-example">
+            <h2 class="pd-sec-title"><span class="en-only">Example</span></h2>
+            
+            <p class="pd-sec-lede en-only">A citizen whose car was scraped in a car park asks the agency for the CCTV footage. Passers-by and other vehicles are in the shot too, so handing it over as it is would release other people's personal footage. In NOX Export Server, keeping the requester visible, hiding everyone else, sending a password-locked file and recording the release all happen in one flow.</p>
+
+          <figure class="relay-usecase-fig sv-fade">
+            <div class="relay-usecase-scroll">
+              <svg class="relay-usecase rd-usecase" viewBox="0 0 1120 400" role="img" aria-labelledby="redact-uc-title">
+                <title id="redact-uc-title">Handling a requester's video request — ① the uploaded original shows the requester, a passer-by and another vehicle's license plate. ② On the review screen the server boxes the targets it found, and the requester is set to keep. ③ In the result, the passer-by's face and the plate are masked and only the requester is visible. The result is exported as a password-protected encrypted file, with a processing certificate and an access log entry.</title>
+                <!-- step labels -->
+                <g class="uc-zone-k">
+                  <text class="en-only" x="24" y="44">① Original video</text>
+                  <text class="en-only" x="324" y="44">② Review screen</text>
+                  <text class="en-only" x="624" y="44">③ Redacted result</text>
+                  <text class="en-only" x="924" y="44">④ Release</text>
+                </g>
+                <!-- connectors -->
+                <g class="uc-wire">
+                  <path d="M284 165 H324" /><path d="M584 165 H624" /><path d="M884 165 H924" />
+                </g>
+
+                <!-- frame ① original -->
+                <rect class="rd-frame" x="24" y="64" width="260" height="200" rx="8" />
+                <path class="rd-ground" d="M24 232 H284" />
+                <g class="rd-fig"><circle cx="84" cy="128" r="14" /><rect x="66" y="146" width="36" height="72" rx="14" /></g>
+                <g class="rd-fig rd-fig--soft"><circle cx="140" cy="140" r="12" /><rect x="125" y="156" width="30" height="62" rx="12" /></g>
+                <g class="rd-car"><rect x="176" y="160" width="92" height="42" rx="9" /><rect x="190" y="140" width="62" height="26" rx="7" /></g>
+                <rect class="rd-plate" x="207" y="186" width="30" height="11" rx="2" />
+                <g class="rd-wheel"><circle cx="196" cy="204" r="8" /><circle cx="248" cy="204" r="8" /></g>
+
+                <!-- frame ② review -->
+                <rect class="rd-frame" x="324" y="64" width="260" height="200" rx="8" />
+                <path class="rd-ground" d="M324 232 H584" />
+                <g class="rd-fig"><circle cx="384" cy="128" r="14" /><rect x="366" y="146" width="36" height="72" rx="14" /></g>
+                <g class="rd-fig rd-fig--soft"><circle cx="440" cy="140" r="12" /><rect x="425" y="156" width="30" height="62" rx="12" /></g>
+                <g class="rd-car"><rect x="476" y="160" width="92" height="42" rx="9" /><rect x="490" y="140" width="62" height="26" rx="7" /></g>
+                <rect class="rd-plate" x="507" y="186" width="30" height="11" rx="2" />
+                <g class="rd-wheel"><circle cx="496" cy="204" r="8" /><circle cx="548" cy="204" r="8" /></g>
+                <rect class="rd-box rd-box--keep" x="364" y="108" width="40" height="40" rx="3" />
+                <rect class="rd-box" x="422" y="122" width="36" height="36" rx="3" />
+                <rect class="rd-box" x="501" y="180" width="42" height="23" rx="3" />
+                <path class="rd-lead" d="M522 203 V242" />
+                <g class="en-only uc-tag uc-tag--warn"><rect x="332" y="80" width="104" height="20" rx="4" /><text x="384" y="90" text-anchor="middle">Requester · keep</text></g>
+                <g class="en-only uc-tag uc-tag--gain"><rect x="434" y="96" width="44" height="20" rx="4" /><text x="456" y="106" text-anchor="middle">Hide</text></g>
+                <g class="en-only uc-tag uc-tag--gain"><rect x="500" y="242" width="44" height="20" rx="4" /><text x="522" y="252" text-anchor="middle">Hide</text></g>
+
+                <!-- frame ③ result -->
+                <rect class="rd-frame" x="624" y="64" width="260" height="200" rx="8" />
+                <path class="rd-ground" d="M624 232 H884" />
+                <g class="rd-fig"><circle cx="684" cy="128" r="14" /><rect x="666" y="146" width="36" height="72" rx="14" /></g>
+                <g class="rd-fig rd-fig--soft"><rect x="725" y="156" width="30" height="62" rx="12" /></g>
+                <g class="rd-mosaic">
+                  <rect x="726" y="126" width="14" height="14" /><rect x="740" y="126" width="14" height="14" />
+                  <rect x="726" y="140" width="14" height="14" /><rect x="740" y="140" width="14" height="14" />
+                </g>
+                <g class="rd-mosaic rd-mosaic--alt"><rect x="740" y="126" width="14" height="14" /><rect x="726" y="140" width="14" height="14" /></g>
+                <g class="rd-car"><rect x="776" y="160" width="92" height="42" rx="9" /><rect x="790" y="140" width="62" height="26" rx="7" /></g>
+                <g class="rd-mosaic">
+                  <rect x="806" y="184" width="11" height="15" /><rect x="817" y="184" width="11" height="15" /><rect x="828" y="184" width="11" height="15" />
+                </g>
+                <g class="rd-mosaic rd-mosaic--alt"><rect x="817" y="184" width="11" height="15" /></g>
+                <g class="rd-wheel"><circle cx="796" cy="204" r="8" /><circle cx="848" cy="204" r="8" /></g>
+
+                <!-- captions under frames -->
+                <g class="uc-text">
+                  <text class="en-only" x="24" y="294">Intake staff upload the video</text>
+                  <text class="en-only" x="324" y="294">The reviewer checks, fixes, approves</text>
+                  <text class="en-only" x="624" y="294">The server renders the redacted video</text>
+                </g>
+                <g class="uc-text uc-muted">
+                  <text class="en-only" x="24" y="318">Requester, passer-by and car all visible</text>
+                  <text class="en-only" x="324" y="318">Boxes on what was found; requester kept</text>
+                  <text class="en-only" x="624" y="318">Only the passer-by and the plate hidden</text>
+                  <text class="en-only" x="24" y="342">Original deleted once the job ends</text>
+                  <text class="en-only" x="324" y="342">Anything missed is drawn in by hand</text>
+                  <text class="en-only" x="624" y="342">Location and device data stripped too</text>
+                </g>
+
+                <!-- outputs column -->
+                <rect class="uc-core" x="924" y="64" width="172" height="80" rx="8" />
+                <g class="uc-core-text">
+                  <text class="uc-title uc-title--sm" x="940" y="90">.noxv</text>
+                  <text class="en-only" x="940" y="112">Encrypted file</text>
+                  <text class="en-only uc-soft" x="940" y="130">Password · deadline</text>
+                </g>
+                <rect class="uc-card-plain" x="924" y="156" width="172" height="52" rx="8" />
+                <g class="uc-text"><text class="en-only" x="940" y="176">Certificate PDF</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="940" y="196">Issued automatically</text></g>
+                <rect class="uc-card-plain" x="924" y="220" width="172" height="52" rx="8" />
+                <g class="uc-text"><text class="en-only" x="940" y="240">Register entry</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="940" y="260">Who received it · why</text></g>
+                <g class="uc-text"><text class="en-only" x="924" y="294">Opened in NOXV Player</text></g>
+                <g class="uc-text uc-muted"><text class="en-only" x="924" y="318">Password sent separately</text></g>
+              </svg>
+            </div>
+            <figcaption><span class="en-only">Footage request example — requester kept, others hidden, released as an encrypted file</span></figcaption>
+          </figure>
+
+          <div class="sv-product-grid" style="margin-top:var(--space-xl)">
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Intake staff</p>
+              
+              <h3 class="en-only">Upload the video and pick what to hide</h3>
+              
+              <p class="en-only">Upload the requested footage in the browser and choose faces, people or plates. Adding your internal request number makes the job easy to find later. Once the server has found everything, the job moves to the review queue.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Reviewer</p>
+              
+              <h3 class="en-only">Check the flagged stretches, keep the requester</h3>
+              
+              <p class="en-only">There is no need to watch the whole video. The server picks out the stretches where something may have been missed or wrongly hidden, so only those need checking. The requester is switched off for the entire video, and the reviewer approves when done.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Intake staff · release</p>
+              
+              <h3 class="en-only">Lock it with a password and the register is filled in</h3>
+              
+              <p class="en-only">From the finished job, set a password and a viewing deadline and download the file. Enter the requester and the purpose in the same window and a release entry is created in the register, linked to that job's certificate number.</p>
+            </div>
+            <div class="sv-product-card">
+              <p class="sv-product-sub en-only">Requester</p>
+              
+              <h3 class="en-only">Opened in the player, closed after the deadline</h3>
+              
+              <p class="en-only">The requester opens the file in the NOXV Player supplied with it, using the password. Windows, macOS and Linux versions are provided. After the deadline the file no longer opens, and neither does a file that has been altered.</p>
+            </div>
+          </div>
+          <p class="sv-note">
+            
+            <span class="en-only">※ The drawing is illustrative. Send the password by a different route from the file (phone, in person and so on); sending both in the same email or on the same media defeats the encryption.</span>
+          </p>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-appliance">
+            <h2 class="pd-sec-title"><span class="en-only">Appliance</span></h2>
+          <div class="sv-product-detail">
+            <div class="sv-product-detail-media">
+              <figure>
+                <div class="sv-stackdiagram relay-stack" role="img" aria-label="NOX Export Server appliance stack — functions running on one appliance on the agency network on top (web interface, detection, review and masking, certificate and access log, encrypted export), with the installation YIYOL completes before shipping, plus the NOXV Player and manual, underneath">
+                  <div class="sv-stack-layer sv-stack-layer--site">
+                    <p class="sv-stack-k"><span class="en-only">One appliance on the agency network</span></p>
+                    <ul>
+                      <li><span class="en-only">Web console · intake · review · admin</span></li>
+                      <li><span class="en-only">Detection · redaction</span></li>
+                      <li><span class="en-only">Certificates · register</span></li>
+                      <li><span class="en-only">Encrypted release</span></li>
+                    </ul>
+                  </div>
+                  <div class="sv-stack-layer sv-stack-layer--base">
+                    <p class="sv-stack-k"><span class="en-only">Before shipping · YIYOL</span></p>
+                    <ul>
+                      <li><span class="en-only">Software installed · start-up checked</span></li>
+                      <li><span class="en-only">Signed and checksummed</span></li>
+                      <li><span class="en-only">NOXV Player installers</span></li>
+                      <li><span class="en-only">User manual · Korean · English</span></li>
+                    </ul>
+                  </div>
+                </div>
+                <figcaption><span class="en-only">Appliance build — installed and verified before shipping</span></figcaption>
+              </figure>
+            </div>
+            <div class="sv-product-detail-body">
+              <div class="sv-rank"><span class="en-only">How it is supplied</span></div>
+              
+              <h2 class="en-only">An on-site appliance, so footage never leaves the agency</h2>
+              
+              <p class="en-only">Footage is never sent to an outside cloud for processing. A single appliance sits on the agency network, so <strong>the original video stays inside the agency from start to finish</strong>. YIYOL delivers server hardware with the software installed and start-up checked, so it runs as-is on air-gapped networks with no internet connection. It runs on CPU alone, with no expensive GPU server needed.</p>
+              <ul class="sv-check-list">
+                <li><span class="en-only">No internet connection needed; runs on air-gapped networks</span></li>
+                <li><span class="en-only">Processes on CPU alone, with Intel or AMD GPUs speeding up detection when present</span></li>
+                <li><span class="en-only">Only one HTTPS port is open to the network</span></li>
+                <li><span class="en-only">Only signature-checked software is installed; upgrades and backups use the same tool</span></li>
+                <li><span class="en-only">Speed depends on the hardware and on video resolution and length, so the appliance is sized after a test run on real case footage</span></li>
+              </ul>
+            </div>
+          </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-specs">
+            <h2 class="pd-sec-title"><span class="en-only">Specifications</span></h2>
+
+          <div class="relay-spec-wrap sv-fade">
+            <table class="relay-spec">
+              <caption><span class="en-only">NOX Export Server key specifications</span></caption>
+              <tbody>
+                <tr><th scope="row"><span class="en-only">Input video</span></th><td><span class="en-only">MP4, MOV, MKV and AVI files in common codecs such as H.264 and H.265. Up to 8K, 4 GB per file by default</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Targets</span></th><td><span class="en-only">Faces, people (full body), vehicle plates</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Masking</span></th><td><span class="en-only">Blur, mosaic, solid fill</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Output</span></th><td><span class="en-only">MP4 (H.264), with the original's location, device and title data left out</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Release</span></th><td><span class="en-only">Password-encrypted NOXV file with a 1–365 day viewing deadline; NOXV Player supplied for Windows, macOS and Linux</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Records</span></th><td><span class="en-only">Processing certificate (PDF, automatic), disclosure register (CSV and PDF export), an activity record that cannot be deleted</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Users</span></th><td><span class="en-only">Intake, review and admin roles; password rules, lockout after 5 failures, change at first sign-in</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Integration</span></th><td><span class="en-only">External API (API keys) and webhooks to automate submission, results and release</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Retention</span></th><td><span class="en-only">Originals deleted when a job ends, results and releases after 72 hours (configurable), certificates and register kept indefinitely by default</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Server</span></th><td><span class="en-only">x86-64 Linux appliance (Docker, installed before shipping). Runs on CPU alone; Intel or AMD GPUs speed up detection</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Network</span></th><td><span class="en-only">No internet connection needed; runs on air-gapped networks. The web console is HTTPS-only</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="sv-note">
+            
+            <span class="en-only">※ Automatic detection does not find everything; small or distant targets can be missed, which is why a person reviews every job. Audio is not redacted, and NVR vendors' proprietary export formats must be converted to an ordinary format such as MP4 first. Release encryption does not use a KCMVP-validated cryptographic module, so let us know if a tender requires one.</span>
+          </p>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="downloads">
+            <h2 class="pd-sec-title"><span class="en-only">Resources</span></h2>
+            <div class="relay-spec-wrap sv-fade">
+              <table class="relay-spec pd-dl">
+                <caption><span class="en-only">Resources</span></caption>
+                <thead><tr><th scope="col"><span class="en-only">Type</span></th><th scope="col"><span class="en-only">How to get it</span></th></tr></thead>
+                <tbody>
+                <tr><th scope="row"><span class="en-only">Product overview and spec sheet</span></th><td><a class="sv-more" href="/en/contact/?type=redact"><span class="en-only">Ask for them with your inquiry</span></a></td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-faq">
+            <h2 class="pd-sec-title"><span class="en-only">FAQ</span></h2>
+          <div class="sv-faq sv-fade">
+            <div class="sv-faq-list">
+              <details class="sv-faq-item">
+                <summary><span class="en-only">Can it process footage from another vendor's NVR?</span></summary>
+                
+                <p class="en-only">Yes. It works on its own without a NOX NVR and processes ordinary video files — MP4, MOV, MKV, AVI — from any device. NVR vendors' proprietary export formats must be converted to an ordinary format such as MP4 first.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">Does it hide everything automatically?</span></summary>
+                
+                <p class="en-only">The server finds faces, people and plates and proposes what to hide, but small or distant targets can be missed. That is why every video uploaded through the web console is reviewed and approved by a person before the result is made. The review screen picks out only the stretches most likely to have been missed.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">Can the requester be left visible?</span></summary>
+                
+                <p class="en-only">Yes. Switch that person off on the review screen and they stay visible throughout the video. Anything deliberately left visible is recorded separately on the processing certificate.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">Does the original video stay on the server?</span></summary>
+                
+                <p class="en-only">No. The original and the review preview are deleted as soon as the job ends, and the redacted result and release files after 72 hours by default. Certificates and the register are kept.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">How does the recipient watch the video?</span></summary>
+                
+                <p class="en-only">They open the file in the supplied NOXV Player (Windows, macOS, Linux) and enter the password. It will not open after the viewing deadline or if the file has been altered. Send the password by a different route from the file.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">Can it run on an air-gapped network?</span></summary>
+                
+                <p class="en-only">Yes. It is delivered as an appliance with everything it needs installed and verified, so it runs with no internet connection. Footage is never sent to an outside cloud.</p>
+              </details>
+              <details class="sv-faq-item">
+                <summary><span class="en-only">How is it different from de-identified export in NOX NVR?</span></summary>
+                
+                <p class="en-only">NOX NVR applies de-identification when exporting its own recordings. NOX Export Server is a separate server that takes video files from any device, and adds separate intake, review and admin roles, processing certificates, a disclosure register and an integration API.</p>
+              </details>
+            </div>
+          </div>
+          </section>
+
+          <div class="sv-request sv-fade">
+            <div class="sv-request-body">
+              
+              <h3 class="en-only">Talk to us about NOX Export Server</h3>
+              
+              <p class="en-only">Tell us your monthly request volume, the type and length of the footage and who will use it, and we will reply with a test-run plan, an appliance specification and a quote.</p>
+            </div>
+            <a href="/en/contact/?type=redact" class="sv-btn sv-btn-primary">
+              <span class="en-only">Request a consultation</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 다른 제품 -->
+      <section class="sv-section alt pd-related-section">
+        <div class="sv-wrap">
+          <h2 class="pd-related-title"><span class="en-only">Other NOX products</span></h2>
+          <ul class="pd-related">
+            <li><a href="/en/products/nox-a08/"><span class="yl-label">NVR · 32CH · 64CH</span><strong><span class="en-only">NOX-A08 Series</span></strong></a></li>
+            <li><a href="/en/products/relay/"><span class="yl-label">Media Relay Appliance</span><strong><span class="en-only">NOX Relay Server</span></strong></a></li>
+            <li><a href="/en/products/mobile/"><span class="yl-label">Android · iOS</span><strong><span class="en-only">NOX Mobile</span></strong></a></li>
+          </ul>
+          <p class="sv-more-wrap"><a href="/en/products/" class="sv-more"><span class="en-only">All products</span></a></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="/en/company/"><span class="en-only">Company</span></a>
+            <a href="/en/products/"><span class="en-only">Products</span></a>
+            <a href="/en/services/"><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="en-only">API Docs</span></a>
+            <a href="/en/blog/"><span class="en-only">Blog</span></a>
+            <a href="/en/contact/"><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          
+          <span class="en-only">Business Registration 186-34-01502</span>
+          
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="/assets/js/i18n.js?v=6"></script>
+    <script src="/assets/js/yiyol-tabs.js?v=2"></script>
+  </body>
+</html>
