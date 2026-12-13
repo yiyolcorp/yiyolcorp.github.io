@@ -163,7 +163,7 @@
     <link rel="stylesheet" href="../../assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="../../assets/css/site.css?v=3" />
     <link rel="stylesheet" href="../../assets/css/page.css?v=14" />
-    <link rel="stylesheet" href="../../assets/css/products.css?v=11" />
+    <link rel="stylesheet" href="../../assets/css/products.css?v=14" />
   </head>
   <body class="yl">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -204,27 +204,7 @@
             <div class="pd-hero-body">
               <p class="yl-label yl-label--accent">Video Redaction Server</p>
               <h1><span class="ko-only">NOX 반출 서버</span><span class="en-only">NOX Export Server</span></h1>
-              <p class="pd-lede ko-only">CCTV 영상을 외부에 보여 주거나 넘겨야 할 때, 영상 속 <strong>다른 사람의 얼굴과 차량 번호판을 가려서 안전하게 내보내는 서버</strong>입니다. 영상을 올리면 서버가 가릴 대상을 찾아 두고, 담당자가 화면에서 확인한 뒤 승인하면 가린 영상이 만들어집니다. 밖으로 보낼 때는 비밀번호를 건 파일로 내보내고, 누가 무엇을 가렸고 누구에게 제공했는지는 처리 증명서와 관리대장으로 남습니다. NOX NVR 없이 기관 내부 서버 한 대에 설치해 씁니다.</p>
-              <p class="pd-lede en-only">When CCTV footage has to be shown or handed to someone outside, this server <strong>hides other people's faces and vehicle plates so the footage can go out safely</strong>. Upload a video and the server finds what needs hiding; a reviewer checks it on screen and approves, and the redacted video is produced. It leaves as a password-protected file, and a processing certificate and a disclosure register record what was hidden, who approved it and who received it. It runs on a single in-house server, with no NOX NVR required.</p>
-              <ul class="pd-models"><li>MP4 · MOV · MKV · AVI</li><li>NOXV</li><li>PDF</li></ul>
-              <div class="pd-actions">
-                <a href="../../contact/?type=redact" class="sv-btn sv-btn-primary"><span class="ko-only">도입 문의하기</span><span class="en-only">Talk to us</span></a>
-                <a href="#redact-specs" class="sv-more"><span class="ko-only">사양 보기</span><span class="en-only">See specifications</span></a>
-              </div>
             </div>
-            <figure class="pd-hero-media pd-media--diagram">
-                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX 반출 서버 처리 흐름 — 올린 영상에서 얼굴·번호판을 찾아 검수한 뒤, 가린 영상을 비밀번호를 건 NOXV 파일로 내보낸다">
-                    <g class="rl-wire"><path d="M110 150 H150" /><path d="M250 150 H290" /></g>
-                    <g class="rl-node"><rect x="20" y="96" width="90" height="108" rx="4" /><rect x="290" y="96" width="90" height="108" rx="4" /></g>
-                    <g class="rl-mark"><rect x="34" y="112" width="26" height="30" rx="2" /><rect x="70" y="160" width="28" height="14" rx="2" /></g>
-                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
-                    <g class="rl-text">
-                      <text x="65" y="190">VIDEO</text><text x="335" y="132">NOXV</text><text x="335" y="160">PASSWORD</text><text x="335" y="182">EXPIRY</text>
-                      <text x="200" y="232">FACE · PLATE</text>
-                    </g>
-                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">EXPORT</text></g>
-                  </svg>
-                </figure>
           </div>
         </div>
       </header>
@@ -233,9 +213,10 @@
       <nav class="sv-subnav pd-jump" aria-label="Product sections">
         <div class="sv-subnav-inner">
         <a class="pd-jump-link" href="#features"><span class="ko-only">특징</span><span class="en-only">Features</span></a>
+        <a class="pd-jump-link" href="#exterior"><span class="ko-only">외관</span><span class="en-only">Exterior</span></a>
+        <a class="pd-jump-link" href="#redact-specs"><span class="ko-only">사양</span><span class="en-only">Specifications</span></a>
         <a class="pd-jump-link" href="#redact-example"><span class="ko-only">사용 예시</span><span class="en-only">Example</span></a>
         <a class="pd-jump-link" href="#redact-appliance"><span class="ko-only">장비 구성</span><span class="en-only">Appliance</span></a>
-        <a class="pd-jump-link" href="#redact-specs"><span class="ko-only">사양</span><span class="en-only">Specifications</span></a>
         <a class="pd-jump-link" href="#downloads"><span class="ko-only">자료</span><span class="en-only">Resources</span></a>
         <a class="pd-jump-link" href="#redact-faq"><span class="ko-only">자주 묻는 질문</span><span class="en-only">FAQ</span></a>
         </div>
@@ -246,15 +227,71 @@
 
           <section class="pd-sec sv-anchor" id="features">
             <h2 class="pd-sec-title"><span class="ko-only">특징</span><span class="en-only">Features</span></h2>
-            <ul class="pd-feats pd-feats--desc sv-fade">
-              <li><strong><span class="ko-only">올리면 찾아 두고, 사람이 확인·승인하면 가린 영상을 만듦</span><span class="en-only">Upload, review, approve — then the masked video is produced</span></strong><p class="ko-only">서버가 얼굴·사람·번호판을 찾아 가릴 대상을 제안하고, 담당자가 검수 화면에서 확인·승인하면 가린 영상이 만들어집니다. NOX NVR 없이 단독으로 동작합니다.</p><p class="en-only">The server proposes faces, people and plates to hide; a reviewer checks and approves them on screen and the masked video is produced. It runs on its own, without a NOX NVR.</p></li>
-              <li><strong><span class="ko-only">영상을 다 보지 않고, 확인할 곳만 봅니다</span><span class="en-only">Check only the parts that need checking</span></strong><p class="ko-only">서버가 찾은 대상을 사람·차량별로 묶어 목록으로 보여 주고, 놓치거나 잘못 가렸을 가능성이 큰 구간만 따로 표시합니다. 한 사람을 끄거나 켜면 영상 전 구간에 한꺼번에 적용되고, 편집은 자동 저장됩니다. 확인하지 않은 의심 구간이 남아 있으면 그 사실을 확인해야 승인됩니다.</p><p class="en-only">What the server finds is grouped per person and vehicle in a list, and the stretches most likely to have been missed or wrongly hidden are flagged separately. Switching one person off or on applies across the whole video, and edits save themselves. If flagged stretches remain unchecked, the reviewer must acknowledge that before approving.</p></li>
-              <li><strong><span class="ko-only">다 가리지 못하면 내보내지 않습니다</span><span class="en-only">If it cannot hide everything, nothing goes out</span></strong><p class="ko-only">고른 대상을 처리하지 못하는 문제가 생기면 일부만 가린 영상을 만들지 않고 작업 전체를 실패로 끝냅니다. 웹 화면에서는 관리자를 포함해 누구도 가리지 않은 영상을 내려받을 수 없으며, 결과를 밖으로 보내는 길은 암호화 반출 하나뿐입니다.</p><p class="en-only">If a chosen target cannot be processed, the server does not produce a partly hidden video; the whole job fails instead. No one in the web console, administrators included, can download unredacted footage, and the only way out is an encrypted release.</p></li>
-              <li><strong><span class="ko-only">비밀번호와 열람 기한을 건 파일로 제공</span><span class="en-only">Released as a file with a password and a deadline</span></strong><p class="ko-only">결과 영상은 비밀번호로 암호화한 파일로만 내보내고, 열람 기한을 1일부터 365일까지 정합니다. 비밀번호는 서버 어디에도 저장하지 않습니다. 비밀번호를 받은 사람도 기한을 고치거나 지울 수 없고, 내용을 고친 파일은 플레이어가 열지 않습니다.</p><p class="en-only">The result leaves only as a password-encrypted file with a viewing deadline from 1 to 365 days. The password is never stored on the server. Even someone who has the password cannot change or remove the deadline, and the player refuses any file that has been altered.</p></li>
-              <li><strong><span class="ko-only">무엇을 어떻게 가렸는지 증명서로 남습니다</span><span class="en-only">A certificate records what was hidden and how</span></strong><p class="ko-only">작업이 끝나면 PDF 증명서가 자동으로 발급됩니다. 가린 대상과 방식, 검수자와 승인 시각, 의도적으로 가리지 않은 부분이 담깁니다. 결과 파일의 고유 지문(해시)도 적혀 있어, 받은 파일이 증명서가 설명하는 그 파일인지 확인할 수 있습니다.</p><p class="en-only">A PDF certificate is issued automatically when a job finishes. It lists what was hidden and how, the reviewer and approval time, and anything deliberately left visible. It also carries the result file's fingerprint (hash), so anyone can check that a file is the one the certificate describes.</p></li>
-              <li><strong><span class="ko-only">열람·제공 관리대장을 반출과 함께 작성</span><span class="en-only">The disclosure register filled in as you release</span></strong><p class="ko-only">「표준 개인정보 보호지침」의 개인영상정보 관리대장 서식에 맞춘 열람·제공 기록부를 제공합니다. 반출하면서 바로 기록되고, 잘못 적은 항목은 지우지 않고 사유와 함께 취소 표시를 남깁니다. 기간을 정해 CSV·PDF로 내보냅니다.</p><p class="en-only">A viewing and disclosure log follows the personal video information register form of Korea's Standard Personal Information Protection Guidelines. Entries are made as files are released, mistaken entries are cancelled with a reason rather than deleted, and any date range exports to CSV or PDF.</p></li>
-              <li><strong><span class="ko-only">올리는 사람과 승인하는 사람을 나눕니다</span><span class="en-only">The uploader and the approver are different people</span></strong><p class="ko-only">사용자는 접수·검수·관리 중 한 역할을 맡고, 영상을 올린 사람은 스스로 승인할 수 없습니다. 로그인, 원본 미리보기, 증명서 발급, 반출 내려받기 같은 주요 동작은 지울 수 없는 기록으로 남습니다. 원본 영상은 작업이 끝나면 바로 지우고, 결과 파일은 72시간 뒤 지웁니다.</p><p class="en-only">Each user holds one role — intake, review or admin — and whoever uploaded a video cannot approve it. Key actions such as sign-ins, viewing the unredacted preview, certificate issue and release downloads go to a record that cannot be deleted. Originals are deleted as soon as a job ends, and results after 72 hours.</p></li>
+            <ul class="pd-feats sv-fade">
+              <li><span class="ko-only">얼굴·사람·번호판 자동 검출, 담당자 검수·승인 후 가림</span><span class="en-only">Automatic detection of faces, people and plates, masked after a reviewer checks and approves</span></li>
+              <li><span class="ko-only">사람·차량별 목록과 의심 구간 표시로 확인할 곳만 검수</span><span class="en-only">Per-person and per-vehicle lists with suspect stretches flagged, so only what needs checking gets reviewed</span></li>
+              <li><span class="ko-only">흐림·모자이크·단색 채움 가림</span><span class="en-only">Blur, mosaic or solid-fill masking</span></li>
+              <li><span class="ko-only">다 가리지 못하면 결과 영상을 만들지 않음</span><span class="en-only">No output unless everything chosen is hidden</span></li>
+              <li><span class="ko-only">비밀번호와 열람 기한(1~365일)을 건 NOXV 파일로만 반출</span><span class="en-only">Released only as a NOXV file with a password and a 1–365 day viewing deadline</span></li>
+              <li><span class="ko-only">처리 증명서(PDF) 자동 발급</span><span class="en-only">Processing certificate (PDF) issued automatically</span></li>
+              <li><span class="ko-only">「표준 개인정보 보호지침」 서식의 열람·제공 관리대장</span><span class="en-only">Disclosure register in the form of Korea's Standard Personal Information Protection Guidelines</span></li>
+              <li><span class="ko-only">올린 사람과 승인하는 사람 분리, 삭제할 수 없는 작업 기록</span><span class="en-only">Uploader and approver kept separate; an activity record that cannot be deleted</span></li>
+              <li><span class="ko-only">NOX NVR 없이 단독 운영, CPU만으로 동작</span><span class="en-only">Runs on its own without a NOX NVR, on CPU alone</span></li>
+              <li><span class="ko-only">인터넷 연결 없이 폐쇄망 운영 가능</span><span class="en-only">Runs on air-gapped networks with no internet connection</span></li>
             </ul>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="exterior">
+            <h2 class="pd-sec-title"><span class="ko-only">외관</span><span class="en-only">Exterior</span></h2>
+            <div class="pd-tbd pd-tbd--center">
+            <span class="pd-tbd-badge">TBD</span>
+            <figure class="pd-exterior pd-media--object sv-fade">
+              <img src="../../img/home/a08-teaser.jpg?v=5" alt="NOX 반출 서버 어플라이언스 — 2U 랙마운트 장비" width="1280" height="534" loading="lazy" />
+            </figure>
+            </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="redact-specs">
+            <h2 class="pd-sec-title"><span class="ko-only">사양</span><span class="en-only">Specifications</span></h2>
+
+          <div class="pd-tbd">
+          <span class="pd-tbd-badge">TBD</span>
+          <div class="relay-spec-wrap sv-fade">
+            <table class="relay-spec pd-spec3">
+              <caption><span class="ko-only">NOX 반출 서버 사양</span><span class="en-only">NOX Export Server specifications</span></caption>
+              <thead><tr><th scope="col"><span class="ko-only">구분</span><span class="en-only">Category</span></th><th scope="col"><span class="ko-only">항목</span><span class="en-only">Item</span></th><th scope="col"><span class="ko-only">사양</span><span class="en-only">Specification</span></th></tr></thead>
+              <tbody>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="5"><span class="ko-only">하드웨어</span><span class="en-only">Hardware</span></th><th scope="row"><span class="ko-only">CPU</span><span class="en-only">CPU</span></th><td><span class="ko-only">인텔 12세대 Core i3</span><span class="en-only">12th Gen Intel Core i3</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">메모리</span><span class="en-only">Memory</span></th><td><span class="ko-only">DDR5 16GB</span><span class="en-only">DDR5 16 GB</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">SSD</span><span class="en-only">SSD</span></th><td><span class="ko-only">NVMe 128GB</span><span class="en-only">NVMe 128 GB</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">폼팩터</span><span class="en-only">Form factor</span></th><td><span class="ko-only">2U 랙마운트(표준 19인치 랙)</span><span class="en-only">2U rackmount (standard 19-inch rack)</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">보증</span><span class="en-only">Warranty</span></th><td><span class="ko-only">2년 무상 보증</span><span class="en-only">Two-year free warranty</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="ko-only">영상 입력</span><span class="en-only">Input video</span></th><th scope="row"><span class="ko-only">파일 형식</span><span class="en-only">Formats</span></th><td><span class="ko-only">MP4·MOV·MKV·AVI 파일, H.264·H.265 등 일반 코덱</span><span class="en-only">MP4, MOV, MKV and AVI files in common codecs such as H.264 and H.265</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">해상도·크기</span><span class="en-only">Resolution & size</span></th><td><span class="ko-only">최대 8K, 파일당 기본 4GB까지</span><span class="en-only">Up to 8K, 4 GB per file by default</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="3"><span class="ko-only">비식별 처리</span><span class="en-only">Redaction</span></th><th scope="row"><span class="ko-only">가릴 대상</span><span class="en-only">Targets</span></th><td><span class="ko-only">얼굴, 사람(전신), 차량 번호판</span><span class="en-only">Faces, people (full body), vehicle plates</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">가림 방식</span><span class="en-only">Masking</span></th><td><span class="ko-only">흐림, 모자이크, 단색 채움</span><span class="en-only">Blur, mosaic, solid fill</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">처리</span><span class="en-only">Processing</span></th><td><span class="ko-only">CPU만으로 동작, Intel·AMD GPU가 있으면 검출 가속</span><span class="en-only">Runs on CPU alone; Intel or AMD GPUs speed up detection</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="3"><span class="ko-only">반출</span><span class="en-only">Release</span></th><th scope="row"><span class="ko-only">결과 영상</span><span class="en-only">Output</span></th><td><span class="ko-only">MP4(H.264). 촬영 위치·장비·제목 같은 원본 정보는 싣지 않음</span><span class="en-only">MP4 (H.264), with the original's location, device and title data left out</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">암호화 반출</span><span class="en-only">Encrypted release</span></th><td><span class="ko-only">비밀번호로 암호화한 NOXV 파일, 열람 기한 1~365일</span><span class="en-only">Password-encrypted NOXV file with a 1–365 day viewing deadline</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">플레이어</span><span class="en-only">Player</span></th><td><span class="ko-only">NOXV Player(Windows·macOS·Linux) 제공</span><span class="en-only">NOXV Player supplied for Windows, macOS and Linux</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="3"><span class="ko-only">증빙</span><span class="en-only">Records</span></th><th scope="row"><span class="ko-only">처리 증명서</span><span class="en-only">Certificate</span></th><td><span class="ko-only">PDF, 자동 발급</span><span class="en-only">PDF, issued automatically</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">관리대장</span><span class="en-only">Register</span></th><td><span class="ko-only">열람·제공 관리대장, CSV·PDF 내보내기</span><span class="en-only">Disclosure register, CSV and PDF export</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">작업 기록</span><span class="en-only">Activity record</span></th><td><span class="ko-only">삭제할 수 없는 작업 기록</span><span class="en-only">An activity record that cannot be deleted</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="ko-only">보안</span><span class="en-only">Security</span></th><th scope="row"><span class="ko-only">사용자 권한</span><span class="en-only">Permissions</span></th><td><span class="ko-only">접수·검수·관리 역할</span><span class="en-only">Intake, review and admin roles</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">계정 보호</span><span class="en-only">Account protection</span></th><td><span class="ko-only">비밀번호 규칙, 연속 5회 실패 잠금, 첫 로그인 변경</span><span class="en-only">Password rules, lockout after 5 failures, change at first sign-in</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="1"><span class="ko-only">보관</span><span class="en-only">Retention</span></th><th scope="row"><span class="ko-only">보관 기간</span><span class="en-only">Retention period</span></th><td><span class="ko-only">원본은 작업 종료 즉시 삭제, 결과·반출 파일은 72시간 뒤 삭제(설정 가능), 증명서·관리대장은 기본 무기한</span><span class="en-only">Originals deleted when a job ends, results and releases after 72 hours (configurable), certificates and register kept indefinitely by default</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="1"><span class="ko-only">연동</span><span class="en-only">Integration</span></th><th scope="row"><span class="ko-only">업무 시스템</span><span class="en-only">Business systems</span></th><td><span class="ko-only">외부 API(API 키)와 웹훅으로 영상 제출·결과 조회·반출을 자동화</span><span class="en-only">External API (API keys) and webhooks to automate submission, results and release</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="3"><span class="ko-only">네트워크</span><span class="en-only">Network</span></th><th scope="row"><span class="ko-only">인터페이스</span><span class="en-only">Interfaces</span></th><td><span class="ko-only">2.5GbE 2포트</span><span class="en-only">Two 2.5GbE ports</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">운영 환경</span><span class="en-only">Environment</span></th><td><span class="ko-only">인터넷 연결 없이 폐쇄망에서 운영 가능</span><span class="en-only">Runs on air-gapped networks with no internet connection</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">접속</span><span class="en-only">Access</span></th><td><span class="ko-only">웹 화면은 HTTPS로만 접속</span><span class="en-only">The web console is HTTPS-only</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          </div>
+          <p class="sv-note">
+            <span class="ko-only">※ 하드웨어는 기본 구성 기준이며, 도입 전 실제 업무 영상으로 시험 처리해 현장에 맞춰 정합니다. 자동 검출이 모든 대상을 찾지는 못합니다. 작거나 멀리 있는 대상은 놓칠 수 있어 사람의 검수를 거치도록 했습니다. 음성은 가리지 않으며, NVR 제조사 전용 내보내기 형식은 일반 MP4 등으로 바꿔 올려야 합니다. 반출 암호화에는 검증필 암호모듈(KCMVP)을 쓰지 않으므로, 입찰 규격에 해당 요건이 있다면 도입 상담 때 알려 주십시오.</span>
+            <span class="en-only">※ Hardware shown is the standard build; it is finalised for your site after a test run on real case footage. Automatic detection does not find everything; small or distant targets can be missed, which is why a person reviews every job. Audio is not redacted, and NVR vendors' proprietary export formats must be converted to an ordinary format such as MP4 first. Release encryption does not use a KCMVP-validated cryptographic module, so let us know if a tender requires one.</span>
+          </p>
           </section>
 
           <section class="pd-sec sv-anchor" id="redact-example">
@@ -434,33 +471,6 @@
               </ul>
             </div>
           </div>
-          </section>
-
-          <section class="pd-sec sv-anchor" id="redact-specs">
-            <h2 class="pd-sec-title"><span class="ko-only">사양</span><span class="en-only">Specifications</span></h2>
-
-          <div class="relay-spec-wrap sv-fade">
-            <table class="relay-spec">
-              <caption><span class="ko-only">NOX 반출 서버 주요 규격</span><span class="en-only">NOX Export Server key specifications</span></caption>
-              <tbody>
-                <tr><th scope="row"><span class="ko-only">처리할 영상</span><span class="en-only">Input video</span></th><td><span class="ko-only">MP4·MOV·MKV·AVI 파일, H.264·H.265 등 일반 코덱. 최대 8K, 파일당 기본 4GB까지</span><span class="en-only">MP4, MOV, MKV and AVI files in common codecs such as H.264 and H.265. Up to 8K, 4 GB per file by default</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">가릴 대상</span><span class="en-only">Targets</span></th><td><span class="ko-only">얼굴, 사람(전신), 차량 번호판</span><span class="en-only">Faces, people (full body), vehicle plates</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">가림 방식</span><span class="en-only">Masking</span></th><td><span class="ko-only">흐림, 모자이크, 단색 채움</span><span class="en-only">Blur, mosaic, solid fill</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">결과 영상</span><span class="en-only">Output</span></th><td><span class="ko-only">MP4(H.264). 촬영 위치·장비·제목 같은 원본 정보는 싣지 않음</span><span class="en-only">MP4 (H.264), with the original's location, device and title data left out</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">반출</span><span class="en-only">Release</span></th><td><span class="ko-only">비밀번호로 암호화한 NOXV 파일, 열람 기한 1~365일. 전용 NOXV Player(Windows·macOS·Linux) 제공</span><span class="en-only">Password-encrypted NOXV file with a 1–365 day viewing deadline; NOXV Player supplied for Windows, macOS and Linux</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">증빙</span><span class="en-only">Records</span></th><td><span class="ko-only">처리 증명서(PDF, 자동 발급), 열람·제공 관리대장(CSV·PDF 내보내기), 삭제할 수 없는 작업 기록</span><span class="en-only">Processing certificate (PDF, automatic), disclosure register (CSV and PDF export), an activity record that cannot be deleted</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">사용자</span><span class="en-only">Users</span></th><td><span class="ko-only">접수·검수·관리 역할, 비밀번호 규칙·연속 5회 실패 잠금·첫 로그인 변경</span><span class="en-only">Intake, review and admin roles; password rules, lockout after 5 failures, change at first sign-in</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">업무 시스템 연동</span><span class="en-only">Integration</span></th><td><span class="ko-only">외부 API(API 키)와 웹훅으로 영상 제출·결과 조회·반출을 자동화</span><span class="en-only">External API (API keys) and webhooks to automate submission, results and release</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">보관</span><span class="en-only">Retention</span></th><td><span class="ko-only">원본은 작업 종료 즉시 삭제, 결과·반출 파일은 72시간 뒤 삭제(설정 가능), 증명서·관리대장은 기본 무기한</span><span class="en-only">Originals deleted when a job ends, results and releases after 72 hours (configurable), certificates and register kept indefinitely by default</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">서버</span><span class="en-only">Server</span></th><td><span class="ko-only">x86-64 Linux 어플라이언스(Docker, 출고 전 설치). CPU만으로 동작, Intel·AMD GPU가 있으면 검출 가속</span><span class="en-only">x86-64 Linux appliance (Docker, installed before shipping). Runs on CPU alone; Intel or AMD GPUs speed up detection</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">네트워크</span><span class="en-only">Network</span></th><td><span class="ko-only">인터넷 연결 불필요, 폐쇄망 운영 가능. 웹 화면은 HTTPS로만 접속</span><span class="en-only">No internet connection needed; runs on air-gapped networks. The web console is HTTPS-only</span></td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="sv-note">
-            <span class="ko-only">※ 자동 검출이 모든 대상을 찾지는 못합니다. 작거나 멀리 있는 대상은 놓칠 수 있어 사람의 검수를 거치도록 했습니다. 음성은 가리지 않으며, NVR 제조사 전용 내보내기 형식은 일반 MP4 등으로 바꿔 올려야 합니다. 반출 암호화에는 검증필 암호모듈(KCMVP)을 쓰지 않으므로, 입찰 규격에 해당 요건이 있다면 도입 상담 때 알려 주십시오.</span>
-            <span class="en-only">※ Automatic detection does not find everything; small or distant targets can be missed, which is why a person reviews every job. Audio is not redacted, and NVR vendors' proprietary export formats must be converted to an ordinary format such as MP4 first. Release encryption does not use a KCMVP-validated cryptographic module, so let us know if a tender requires one.</span>
-          </p>
           </section>
 
           <section class="pd-sec sv-anchor" id="downloads">
