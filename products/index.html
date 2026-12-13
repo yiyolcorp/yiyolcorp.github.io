@@ -97,7 +97,7 @@
     <link rel="stylesheet" href="../assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="../assets/css/site.css?v=3" />
     <link rel="stylesheet" href="../assets/css/page.css?v=14" />
-    <link rel="stylesheet" href="../assets/css/products.css?v=11" />
+    <link rel="stylesheet" href="../assets/css/products.css?v=14" />
     <!-- 예전 탭 주소(/products/#relay 등)는 제품별 상세 페이지로 보낸다 -->
     <script>(function () { var h = location.hash.slice(1); if (!h) return; var m = { editions: "nox-a08/#editions", buy: "nox-a08/#delivery-faq", delivery: "nox-a08/#delivery-faq", "delivery-faq": "nox-a08/#delivery-faq", trial: "nox-a08/#delivery-faq", "trial-faq": "nox-a08/#delivery-faq", relay: "relay/", redact: "export/", mobile: "mobile/", oem: "../services/#oem" }; var t = m[h] || (/^relay-/.test(h) ? "relay/#" + h : /^redact-/.test(h) ? "export/#" + h : null); if (t) location.replace(t); })();</script>
   </head>
@@ -159,25 +159,7 @@
             </li>
             <li class="sv-fade">
               <a class="pl-card" href="relay/">
-                <figure class="pl-media pd-media--diagram">
-                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX 릴레이 서버 구성도 — 카메라에 직접 접속해 한 번씩 받은 라이브 영상을 브라우저·NOX 모바일·외부 VMS로 나눠 보낸다">
-                    <g class="rl-wire">
-                      <path d="M92 86 H150" /><path d="M92 150 H150" /><path d="M92 214 H150" />
-                      <path d="M250 150 C276 150 280 80 308 80" /><path d="M250 150 H308" /><path d="M250 150 C276 150 280 220 308 220" />
-                      <path d="M250 140 C280 140 284 68 308 68" /><path d="M250 160 C280 160 284 232 308 232" />
-                    </g>
-                    <g class="rl-node">
-                      <rect x="20" y="68" width="72" height="36" rx="4" /><rect x="20" y="132" width="72" height="36" rx="4" /><rect x="20" y="196" width="72" height="36" rx="4" />
-                      <rect x="308" y="58" width="72" height="44" rx="4" /><rect x="308" y="128" width="72" height="44" rx="4" /><rect x="308" y="198" width="72" height="44" rx="4" />
-                    </g>
-                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
-                    <g class="rl-text">
-                      <text x="56" y="86">CAM</text><text x="56" y="150">CAM</text><text x="56" y="214">CAM</text>
-                      <text x="344" y="80">WebRTC</text><text x="344" y="150">MOBILE</text><text x="344" y="220">RTSP</text>
-                    </g>
-                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">RELAY</text></g>
-                  </svg>
-                </figure>
+                <figure class="pl-media pd-media--object"><img src="../img/home/a08-teaser.jpg?v=5" alt="NOX 릴레이 서버 어플라이언스 — 2U 랙마운트 장비" width="1280" height="534" loading="lazy" /></figure>
                 <div class="pl-body">
                   <p class="yl-label">Media Relay Appliance</p>
                   <h2><span class="ko-only">NOX 릴레이 서버</span></h2>
@@ -192,19 +174,7 @@
             </li>
             <li class="sv-fade">
               <a class="pl-card" href="export/">
-                <figure class="pl-media pd-media--diagram">
-                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX 반출 서버 처리 흐름 — 올린 영상에서 얼굴·번호판을 찾아 검수한 뒤, 가린 영상을 비밀번호를 건 NOXV 파일로 내보낸다">
-                    <g class="rl-wire"><path d="M110 150 H150" /><path d="M250 150 H290" /></g>
-                    <g class="rl-node"><rect x="20" y="96" width="90" height="108" rx="4" /><rect x="290" y="96" width="90" height="108" rx="4" /></g>
-                    <g class="rl-mark"><rect x="34" y="112" width="26" height="30" rx="2" /><rect x="70" y="160" width="28" height="14" rx="2" /></g>
-                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
-                    <g class="rl-text">
-                      <text x="65" y="190">VIDEO</text><text x="335" y="132">NOXV</text><text x="335" y="160">PASSWORD</text><text x="335" y="182">EXPIRY</text>
-                      <text x="200" y="232">FACE · PLATE</text>
-                    </g>
-                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">EXPORT</text></g>
-                  </svg>
-                </figure>
+                <figure class="pl-media pd-media--object"><img src="../img/home/a08-teaser.jpg?v=5" alt="NOX 반출 서버 어플라이언스 — 2U 랙마운트 장비" width="1280" height="534" loading="lazy" /></figure>
                 <div class="pl-body">
                   <p class="yl-label">Video Redaction Server</p>
                   <h2><span class="ko-only">NOX 반출 서버</span></h2>

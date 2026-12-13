@@ -144,7 +144,7 @@
     <link rel="stylesheet" href="../../assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="../../assets/css/site.css?v=3" />
     <link rel="stylesheet" href="../../assets/css/page.css?v=14" />
-    <link rel="stylesheet" href="../../assets/css/products.css?v=11" />
+    <link rel="stylesheet" href="../../assets/css/products.css?v=14" />
   </head>
   <body class="yl">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -185,33 +185,7 @@
             <div class="pd-hero-body">
               <p class="yl-label yl-label--accent">Media Relay Appliance</p>
               <h1><span class="ko-only">NOX 릴레이 서버</span><span class="en-only">NOX Relay Server</span></h1>
-              <p class="pd-lede ko-only">카메라에 직접 접속해 <strong>라이브 영상만 전담하는 중계 장비</strong>입니다. 운영 중인 NVR/VMS는 녹화와 관제에 그대로 두고, 경비 초소나 입주민 휴대폰처럼 라이브만 보는 시청자는 NOX 릴레이 서버가 맡아 NVR/VMS의 송출 부하를 덜어 줍니다. 카메라마다 영상을 한 번만 받아 여러 시청자에게 나눠 보내며, 기존 NVR/VMS의 종류와 관계없이 함께 운영합니다.</p>
-              <p class="pd-lede en-only">A relay unit that connects to the cameras directly and <strong>handles live video only</strong>. The NVR/VMS you already run stays on recording and monitoring, while viewers who only need live video — guard posts, residents' phones — are served by NOX Relay Server, taking that outbound load off the NVR/VMS. It pulls each camera once and fans it out to many viewers, and it runs alongside any existing NVR/VMS.</p>
-              <ul class="pd-models"><li>RTSP · ONVIF</li><li>WebRTC · LL-HLS</li><li>RTSPS</li></ul>
-              <div class="pd-actions">
-                <a href="../../contact/?type=relay" class="sv-btn sv-btn-primary"><span class="ko-only">도입 문의하기</span><span class="en-only">Talk to us</span></a>
-                <a href="#relay-specs" class="sv-more"><span class="ko-only">사양 보기</span><span class="en-only">See specifications</span></a>
-              </div>
             </div>
-            <figure class="pd-hero-media pd-media--diagram">
-                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX 릴레이 서버 구성도 — 카메라에 직접 접속해 한 번씩 받은 라이브 영상을 브라우저·NOX 모바일·외부 VMS로 나눠 보낸다">
-                    <g class="rl-wire">
-                      <path d="M92 86 H150" /><path d="M92 150 H150" /><path d="M92 214 H150" />
-                      <path d="M250 150 C276 150 280 80 308 80" /><path d="M250 150 H308" /><path d="M250 150 C276 150 280 220 308 220" />
-                      <path d="M250 140 C280 140 284 68 308 68" /><path d="M250 160 C280 160 284 232 308 232" />
-                    </g>
-                    <g class="rl-node">
-                      <rect x="20" y="68" width="72" height="36" rx="4" /><rect x="20" y="132" width="72" height="36" rx="4" /><rect x="20" y="196" width="72" height="36" rx="4" />
-                      <rect x="308" y="58" width="72" height="44" rx="4" /><rect x="308" y="128" width="72" height="44" rx="4" /><rect x="308" y="198" width="72" height="44" rx="4" />
-                    </g>
-                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
-                    <g class="rl-text">
-                      <text x="56" y="86">CAM</text><text x="56" y="150">CAM</text><text x="56" y="214">CAM</text>
-                      <text x="344" y="80">WebRTC</text><text x="344" y="150">MOBILE</text><text x="344" y="220">RTSP</text>
-                    </g>
-                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">RELAY</text></g>
-                  </svg>
-                </figure>
           </div>
         </div>
       </header>
@@ -220,9 +194,10 @@
       <nav class="sv-subnav pd-jump" aria-label="Product sections">
         <div class="sv-subnav-inner">
         <a class="pd-jump-link" href="#features"><span class="ko-only">특징</span><span class="en-only">Features</span></a>
+        <a class="pd-jump-link" href="#exterior"><span class="ko-only">외관</span><span class="en-only">Exterior</span></a>
+        <a class="pd-jump-link" href="#relay-specs"><span class="ko-only">사양</span><span class="en-only">Specifications</span></a>
         <a class="pd-jump-link" href="#relay-example"><span class="ko-only">사용 예시</span><span class="en-only">Example</span></a>
         <a class="pd-jump-link" href="#relay-appliance"><span class="ko-only">장비 구성</span><span class="en-only">Appliance</span></a>
-        <a class="pd-jump-link" href="#relay-specs"><span class="ko-only">사양</span><span class="en-only">Specifications</span></a>
         <a class="pd-jump-link" href="#downloads"><span class="ko-only">자료</span><span class="en-only">Resources</span></a>
         <a class="pd-jump-link" href="#relay-faq"><span class="ko-only">자주 묻는 질문</span><span class="en-only">FAQ</span></a>
         </div>
@@ -233,15 +208,71 @@
 
           <section class="pd-sec sv-anchor" id="features">
             <h2 class="pd-sec-title"><span class="ko-only">특징</span><span class="en-only">Features</span></h2>
-            <ul class="pd-feats pd-feats--desc sv-fade">
-              <li><strong><span class="ko-only">카메라마다 한 번만 받아 브라우저·NOX 모바일·외부 VMS로 나눠 보냄</span><span class="en-only">Pulls each camera once and fans it out to browsers, NOX Mobile and outside VMS</span></strong><p class="ko-only">NVR/VMS를 거치지 않고 카메라에 RTSP 주소나 ONVIF로 직접 접속하며, 코덱을 바꾸지 않고 받은 영상을 그대로 나눠 보냅니다. 기존 NVR/VMS의 종류와 관계없이 함께 운영합니다.</p><p class="en-only">It connects to the cameras directly by RTSP address or ONVIF, bypassing the NVR/VMS, and passes video on exactly as received with no transcoding. It runs alongside any NVR/VMS.</p></li>
-              <li><strong><span class="ko-only">라이브 시청자가 늘어도 NVR/VMS 부하는 그대로</span><span class="en-only">More live viewers, no extra load on the NVR/VMS</span></strong><p class="ko-only">라이브만 보는 시청자는 릴레이 서버에 접속하므로 NVR/VMS의 송출 부하가 늘지 않습니다. 카메라에는 릴레이 서버의 접속 하나만 더해지고, 시청자가 늘면 릴레이 서버의 송출량만 늘어납니다. 아무도 보지 않는 카메라는 받지 않으며, 대신 60초마다 연결만 확인해 꺼진 카메라를 시청 전에 드러냅니다. 인증을 거부한 카메라는 확인을 멈춰 장비 계정이 잠기지 않게 합니다.</p><p class="en-only">Live-only viewers connect to the relay, so the NVR/VMS carries no extra outbound load. Each camera gains just one connection — the relay's — and as viewers grow only the relay's outbound traffic grows. Cameras nobody watches are not pulled; instead the relay tests the connection every 60 seconds so a dead camera shows up before anyone opens it, and a camera that rejects the login is left alone so its account does not get locked out.</p></li>
-              <li><strong><span class="ko-only">프로그램 설치 없이 분할 화면으로 라이브 시청</span><span class="en-only">Live split-screen viewing with nothing to install</span></strong><p class="ko-only">로그인해 1·4·9·16 분할로 봅니다. 작은 칸은 서브 스트림을, 큰 칸은 메인 스트림을 자동으로 고르고, 레이아웃은 사용자마다 저장합니다. 기본은 지연이 짧은 WebRTC이며, UDP가 막힌 네트워크에서는 HTTPS 기반 LL-HLS로 자동 전환합니다.</p><p class="en-only">Sign in and watch in a 1, 4, 9 or 16-way split. Small tiles pick the sub stream and large tiles the main stream automatically, and each user saves their own layouts. Low-latency WebRTC is the default; where UDP is blocked the view switches to LL-HLS over HTTPS on its own.</p></li>
-              <li><strong><span class="ko-only">초소 모니터에 로그인 없이 레이아웃 상시 표시</span><span class="en-only">A layout on a guard-post monitor, always on, no login</span></strong><p class="ko-only">관리자가 만든 표시 주소를 모니터의 브라우저에 넣으면 그 레이아웃을 계속 재생합니다. 재부팅해도 같은 주소로 다시 열리고, 레이아웃을 고치면 화면이 따라 바뀝니다. 주소는 폐기하면 60초 안에 멈춥니다. 표시 장치는 100대까지 만듭니다.</p><p class="en-only">Put an administrator-issued display address into the monitor's browser and it keeps playing that layout. It reopens after a reboot, follows edits to the layout, and stops within 60 seconds once the address is revoked. Up to 100 displays can be issued.</p></li>
-              <li><strong><span class="ko-only">외부 VMS에는 일반 RTSP 카메라처럼 재송출</span><span class="en-only">Restreamed to outside VMS like an ordinary RTSP camera</span></strong><p class="ko-only">외부 시스템마다 RTSP 접속 계정을 만들어 그룹 범위의 소스만 내보냅니다. 비밀번호는 서버가 만들어 한 번만 보여 주며, 계정을 비활성화하거나 재발급하면 진행 중인 세션도 즉시 끊깁니다. 신뢰할 수 없는 구간에는 평문 포트를 닫는 암호화 전용 모드(RTSPS)를 씁니다.</p><p class="en-only">Each outside system gets its own RTSP account and receives only the sources in its group. The server generates the password and shows it once; disabling or reissuing the account cuts its live sessions immediately. Across untrusted links, an encryption-only mode closes the plain port and serves RTSPS alone.</p></li>
-              <li><strong><span class="ko-only">그룹 권한과 즉시 회수, 카메라 자격 비노출</span><span class="en-only">Group permissions, instant revocation, camera credentials kept hidden</span></strong><p class="ko-only">사용자는 자신이 든 그룹의 소스만 봅니다. 계정을 비활성화하거나 그룹에서 빼면 진행 중인 시청이 바로 끊깁니다. 웹 화면과 브라우저 영상은 HTTPS로만 오가고, 카메라 비밀번호는 암호화해 저장하며 화면·로그에 다시 나타나지 않습니다. 영상은 디스크에 저장하지 않습니다.</p><p class="en-only">Users see only the sources in their groups. Disabling an account or removing it from a group cuts its live viewing at once. The web console and browser video travel over HTTPS only, camera passwords are stored encrypted and never shown again on screen or in logs, and no video is written to disk.</p></li>
-              <li><strong><span class="ko-only">소스별 상태와 송출·수신량, 시청 기록까지 한 화면에서</span><span class="en-only">Per-source status, traffic and viewing history on one console</span></strong><p class="ko-only">운영 콘솔이 소스마다 연결 상태와 실패 사유, 시청자 수, 스트림별 송출·수신 Mbps와 코덱을 5초마다 갱신합니다. 로그인, 관리 작업, 시청 시작·종료, RTSP 인증 실패를 감사 기록으로 남기며 화면에서 수정·삭제할 수 없습니다.</p><p class="en-only">The operations console refreshes every five seconds with each source's connection state and failure reason, viewer count, and per-stream outbound and inbound Mbps and codec. Logins, administrative actions, viewing start and end, and RTSP authentication failures go to an audit log that cannot be edited or deleted from the console.</p></li>
+            <ul class="pd-feats sv-fade">
+              <li><span class="ko-only">카메라에 RTSP·ONVIF로 직접 접속, 코덱 변환 없이 원본 그대로 중계</span><span class="en-only">Connects to cameras directly by RTSP or ONVIF and relays video as received, with no transcoding</span></li>
+              <li><span class="ko-only">기존 NVR/VMS의 종류와 관계없이 함께 운영</span><span class="en-only">Runs alongside any existing NVR/VMS</span></li>
+              <li><span class="ko-only">라이브 시청자가 늘어도 NVR/VMS의 송출 부하는 그대로</span><span class="en-only">More live viewers add no outbound load to the NVR/VMS</span></li>
+              <li><span class="ko-only">브라우저 WebRTC 라이브, UDP 차단 시 LL-HLS 자동 전환</span><span class="en-only">Live WebRTC in the browser, with automatic LL-HLS fallback when UDP is blocked</span></li>
+              <li><span class="ko-only">프로그램 설치 없이 1·4·9·16 분할 화면, 사용자별 레이아웃 저장</span><span class="en-only">1/4/9/16 split views with nothing to install, layouts saved per user</span></li>
+              <li><span class="ko-only">초소 모니터에 로그인 없이 레이아웃 상시 표시 (최대 100대)</span><span class="en-only">Always-on layouts on guard-post monitors with no login (up to 100 displays)</span></li>
+              <li><span class="ko-only">외부 VMS로 RTSP·RTSPS 재송출</span><span class="en-only">RTSP and RTSPS restreaming to outside VMS</span></li>
+              <li><span class="ko-only">iOS 및 Android 앱 지원</span><span class="en-only">iOS and Android app support</span></li>
+              <li><span class="ko-only">그룹 단위 시청 권한, 권한 회수 시 시청 즉시 종료</span><span class="en-only">Group-based viewing rights; live viewing cut at once on revocation</span></li>
+              <li><span class="ko-only">영상 비저장, 인터넷 연결 없이 폐쇄망 운영 가능</span><span class="en-only">No video stored; runs on air-gapped networks with no internet connection</span></li>
             </ul>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="exterior">
+            <h2 class="pd-sec-title"><span class="ko-only">외관</span><span class="en-only">Exterior</span></h2>
+            <div class="pd-tbd pd-tbd--center">
+            <span class="pd-tbd-badge">TBD</span>
+            <figure class="pd-exterior pd-media--object sv-fade">
+              <img src="../../img/home/a08-teaser.jpg?v=5" alt="NOX 릴레이 서버 어플라이언스 — 2U 랙마운트 장비" width="1280" height="534" loading="lazy" />
+            </figure>
+            </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="relay-specs">
+            <h2 class="pd-sec-title"><span class="ko-only">사양</span><span class="en-only">Specifications</span></h2>
+
+          <div class="pd-tbd">
+          <span class="pd-tbd-badge">TBD</span>
+          <div class="relay-spec-wrap sv-fade">
+            <table class="relay-spec pd-spec3">
+              <caption><span class="ko-only">NOX 릴레이 서버 사양</span><span class="en-only">NOX Relay Server specifications</span></caption>
+              <thead><tr><th scope="col"><span class="ko-only">구분</span><span class="en-only">Category</span></th><th scope="col"><span class="ko-only">항목</span><span class="en-only">Item</span></th><th scope="col"><span class="ko-only">사양</span><span class="en-only">Specification</span></th></tr></thead>
+              <tbody>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="5"><span class="ko-only">하드웨어</span><span class="en-only">Hardware</span></th><th scope="row"><span class="ko-only">CPU</span><span class="en-only">CPU</span></th><td><span class="ko-only">인텔 12세대 Core i3</span><span class="en-only">12th Gen Intel Core i3</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">메모리</span><span class="en-only">Memory</span></th><td><span class="ko-only">DDR5 16GB</span><span class="en-only">DDR5 16 GB</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">SSD</span><span class="en-only">SSD</span></th><td><span class="ko-only">NVMe 128GB</span><span class="en-only">NVMe 128 GB</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">폼팩터</span><span class="en-only">Form factor</span></th><td><span class="ko-only">2U 랙마운트(표준 19인치 랙)</span><span class="en-only">2U rackmount (standard 19-inch rack)</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">보증</span><span class="en-only">Warranty</span></th><td><span class="ko-only">2년 무상 보증</span><span class="en-only">Two-year free warranty</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="4"><span class="ko-only">영상 입력</span><span class="en-only">Video input</span></th><th scope="row"><span class="ko-only">카메라 연결</span><span class="en-only">Cameras</span></th><td><span class="ko-only">카메라 직접 접속 — RTSP·RTSPS 주소 입력, ONVIF(같은 네트워크 자동 탐색·주소 지정 탐색)</span><span class="en-only">Direct camera connection — RTSP/RTSPS address entry, ONVIF (same-network discovery or by address)</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">NVR·VMS 채널</span><span class="en-only">NVR/VMS channels</span></th><td><span class="ko-only">ONVIF NVR·VMS 채널 일괄 등록</span><span class="en-only">Bulk registration of ONVIF NVR/VMS channels</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">스트림</span><span class="en-only">Streams</span></th><td><span class="ko-only">소스당 메인·서브 스트림</span><span class="en-only">Main and sub stream per source</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">영상 처리</span><span class="en-only">Video handling</span></th><td><span class="ko-only">코덱 변환 없이 원본 그대로 전달, 영상 비저장</span><span class="en-only">Passed through as received with no transcoding; no video stored</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="ko-only">송출</span><span class="en-only">Output</span></th><th scope="row"><span class="ko-only">브라우저</span><span class="en-only">Browser</span></th><td><span class="ko-only">WebRTC(UDP가 막히면 LL-HLS 자동 전환)</span><span class="en-only">WebRTC (falls back to LL-HLS automatically when UDP is blocked)</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">외부 시스템</span><span class="en-only">External systems</span></th><td><span class="ko-only">RTSP·RTSPS 재송출(Basic 인증, TCP 전송)</span><span class="en-only">RTSP/RTSPS restreaming (Basic auth, TCP transport)</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="ko-only">디스플레이</span><span class="en-only">Display</span></th><th scope="row"><span class="ko-only">분할 화면</span><span class="en-only">Layouts</span></th><td><span class="ko-only">1·4·9·16 분할, 칸 확대·전체 화면·새 창, 사용자별 레이아웃 50개</span><span class="en-only">1/4/9/16 split, tile zoom, full screen and pop-out windows, 50 layouts per user</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">무인 표시</span><span class="en-only">Unattended displays</span></th><td><span class="ko-only">로그인 없이 레이아웃 상시 재생, 표시 장치 100대</span><span class="en-only">Layouts played continuously with no login, 100 displays</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="3"><span class="ko-only">네트워크</span><span class="en-only">Network</span></th><th scope="row"><span class="ko-only">인터페이스</span><span class="en-only">Interfaces</span></th><td><span class="ko-only">2.5GbE 2포트</span><span class="en-only">Two 2.5GbE ports</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">외부 포트</span><span class="en-only">External ports</span></th><td><span class="ko-only">443 TCP(HTTPS) · 80 TCP(HTTPS로 전환) · 8189 UDP(WebRTC) · 8554 TCP(RTSP) · 8322 TCP(RTSPS). 관리 서비스·DB·내부 영상 포트는 외부에 열리지 않음</span><span class="en-only">443 TCP (HTTPS) · 80 TCP (redirect to HTTPS) · 8189 UDP (WebRTC) · 8554 TCP (RTSP) · 8322 TCP (RTSPS). Management, database and internal media ports are not exposed</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">운영 환경</span><span class="en-only">Environment</span></th><td><span class="ko-only">인터넷 연결 없이 폐쇄망에서 운영 가능</span><span class="en-only">Runs on air-gapped networks with no internet connection</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="ko-only">응용프로그램</span><span class="en-only">Clients</span></th><th scope="row"><span class="ko-only">PC</span><span class="en-only">PC</span></th><td><span class="ko-only">웹 브라우저, 전용 클라이언트 불필요</span><span class="en-only">Web browser, no client to install</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">스마트폰</span><span class="en-only">Smartphone</span></th><td><span class="ko-only">iOS / Android 앱(NOX 모바일)</span><span class="en-only">iOS / Android app (NOX Mobile)</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="4"><span class="ko-only">보안</span><span class="en-only">Security</span></th><th scope="row"><span class="ko-only">사용자 권한</span><span class="en-only">Permissions</span></th><td><span class="ko-only">관리자·운영자 역할, 그룹 단위 시청 권한, 외부 시스템용 RTSP 접속 계정</span><span class="en-only">Administrator and operator roles, group-based viewing rights, RTSP accounts for outside systems</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">통신</span><span class="en-only">Transport</span></th><td><span class="ko-only">HTTPS 전용 웹, RTSPS 암호화 전용 모드</span><span class="en-only">HTTPS-only web, RTSPS encryption-only mode</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">계정 보호</span><span class="en-only">Account protection</span></th><td><span class="ko-only">비밀번호 복잡도, 연속 5회 실패 시 10분 잠금, 첫 로그인 시 변경 강제, 권한 회수 시 진행 중 세션 즉시 종료</span><span class="en-only">Password complexity, 10-minute lock after 5 failed logins, forced change at first login, live sessions cut on revocation</span></td></tr>
+                <tr><th scope="row"><span class="ko-only">감사</span><span class="en-only">Audit</span></th><td><span class="ko-only">감사 기록</span><span class="en-only">Audit log</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="1"><span class="ko-only">운영</span><span class="en-only">Operations</span></th><th scope="row"><span class="ko-only">모니터링</span><span class="en-only">Monitoring</span></th><td><span class="ko-only">소스별 연결 상태·실패 사유, 시청자 수, 스트림별 송출·수신량과 코덱(5초마다 갱신)</span><span class="en-only">Per-source connection state and failure reason, viewer count, per-stream outbound and inbound traffic and codec (refreshed every five seconds)</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          </div>
+          <p class="sv-note">
+            <span class="ko-only">※ 하드웨어는 기본 구성 기준이며, 동시 시청자 수와 비트레이트에 따라 현장에 맞춰 산정합니다. NOX 릴레이 서버는 라이브 영상의 중계만 담당하며 녹화·재생, 영상 분석, PTZ 제어, 코덱 변환은 하지 않습니다. 녹화와 관제는 운영 중인 NVR/VMS가 그대로 맡고, 새로 구축하는 현장은 NOX NVR과 함께 구성합니다. 브라우저 재생 가능 여부는 카메라 코덱(예: H.264)에 따르므로, 도입 전 실제 카메라로 연결 시험을 권장합니다.</span>
+            <span class="en-only">※ Hardware shown is the standard build; it is sized to your site on concurrent viewers and bitrate. NOX Relay Server handles live relay only; it does not record or play back, analyse video, control PTZ, or transcode. Recording and monitoring stay with the NVR/VMS you already run, and new sites pair it with NOX NVR. Whether a browser can play a stream depends on the camera codec (H.264, for example), so we recommend a connection test with your actual cameras before adoption.</span>
+          </p>
           </section>
 
           <section class="pd-sec sv-anchor" id="relay-example">
@@ -515,30 +546,6 @@
               </ul>
             </div>
           </div>
-          </section>
-
-          <section class="pd-sec sv-anchor" id="relay-specs">
-            <h2 class="pd-sec-title"><span class="ko-only">사양</span><span class="en-only">Specifications</span></h2>
-
-          <div class="relay-spec-wrap sv-fade">
-            <table class="relay-spec">
-              <caption><span class="ko-only">NOX 릴레이 서버 주요 규격</span><span class="en-only">NOX Relay Server key specifications</span></caption>
-              <tbody>
-                <tr><th scope="row"><span class="ko-only">입력</span><span class="en-only">Input</span></th><td><span class="ko-only">카메라 직접 접속 — RTSP·RTSPS 주소 입력, ONVIF(같은 네트워크 자동 탐색·주소 지정 탐색). ONVIF NVR·VMS 채널 일괄 등록도 지원. 소스당 메인·서브 스트림</span><span class="en-only">Direct camera connection — RTSP/RTSPS address entry, ONVIF cameras (same-network discovery or by address), bulk registration of ONVIF NVR/VMS channels. Main and sub stream per source</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">송출</span><span class="en-only">Output</span></th><td><span class="ko-only">브라우저 WebRTC(UDP가 막히면 LL-HLS 자동 전환), NOX 모바일, RTSP·RTSPS 재송출(Basic 인증, TCP 전송)</span><span class="en-only">Browser WebRTC (falls back to LL-HLS automatically when UDP is blocked), NOX Mobile, RTSP/RTSPS restreaming (Basic auth, TCP transport)</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">시청 화면</span><span class="en-only">Viewing</span></th><td><span class="ko-only">1·4·9·16 분할, 칸 확대·전체 화면·새 창, 사용자별 레이아웃 50개, 무인 표시 장치 100대</span><span class="en-only">1/4/9/16 split, tile zoom, full screen and pop-out windows, 50 layouts per user, 100 unattended displays</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">영상 처리</span><span class="en-only">Video handling</span></th><td><span class="ko-only">코덱 변환 없이 원본 그대로 전달, 영상 비저장</span><span class="en-only">Passed through as received with no transcoding; no video stored</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">외부 포트</span><span class="en-only">External ports</span></th><td><span class="ko-only">443 TCP(HTTPS) · 80 TCP(HTTPS로 전환) · 8189 UDP(WebRTC) · 8554 TCP(RTSP) · 8322 TCP(RTSPS). 관리 서비스·DB·내부 영상 포트는 외부에 열리지 않음</span><span class="en-only">443 TCP (HTTPS) · 80 TCP (redirect to HTTPS) · 8189 UDP (WebRTC) · 8554 TCP (RTSP) · 8322 TCP (RTSPS). Management, database and internal media ports are not exposed</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">계정 · 권한</span><span class="en-only">Accounts &amp; access</span></th><td><span class="ko-only">관리자·운영자 역할, 그룹 단위 시청 권한, 외부 시스템용 RTSP 접속 계정</span><span class="en-only">Administrator and operator roles, group-based viewing rights, RTSP accounts for outside systems</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">보안</span><span class="en-only">Security</span></th><td><span class="ko-only">HTTPS 전용 웹, RTSPS 암호화 전용 모드, 비밀번호 복잡도·연속 5회 실패 10분 잠금·첫 로그인 변경 강제, 권한 회수 시 진행 중 세션 즉시 종료, 감사 기록</span><span class="en-only">HTTPS-only web, RTSPS encryption-only mode, password complexity, 10-minute lock after 5 failed logins, forced change at first login, live sessions cut on revocation, audit log</span></td></tr>
-                <tr><th scope="row"><span class="ko-only">네트워크</span><span class="en-only">Network</span></th><td><span class="ko-only">인터넷 연결 불필요, 폐쇄망 운영 가능</span><span class="en-only">No internet connection required; air-gapped operation supported</span></td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="sv-note">
-            <span class="ko-only">※ NOX 릴레이 서버는 라이브 영상의 중계만 담당하며 녹화·재생, 영상 분석, PTZ 제어, 코덱 변환은 하지 않습니다. 녹화와 관제는 운영 중인 NVR/VMS가 그대로 맡고, 새로 구축하는 현장은 NOX NVR과 함께 구성합니다. 브라우저 재생 가능 여부는 카메라 코덱(예: H.264)에 따르므로, 도입 전 실제 카메라로 연결 시험을 권장합니다.</span>
-            <span class="en-only">※ NOX Relay Server handles live relay only; it does not record or play back, analyse video, control PTZ, or transcode. Recording and monitoring stay with the NVR/VMS you already run, and new sites pair it with NOX NVR. Whether a browser can play a stream depends on the camera codec (H.264, for example), so we recommend a connection test with your actual cameras before adoption.</span>
-          </p>
           </section>
 
           <section class="pd-sec sv-anchor" id="downloads">

@@ -148,7 +148,7 @@
     <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="/assets/css/site.css?v=3" />
     <link rel="stylesheet" href="/assets/css/page.css?v=14" />
-    <link rel="stylesheet" href="/assets/css/products.css?v=11" />
+    <link rel="stylesheet" href="/assets/css/products.css?v=14" />
   </head>
   <body class="yl">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -189,33 +189,7 @@
             <div class="pd-hero-body">
               <p class="yl-label yl-label--accent">Media Relay Appliance</p>
               <h1><span class="en-only">NOX Relay Server</span></h1>
-              
-              <p class="pd-lede en-only">A relay unit that connects to the cameras directly and <strong>handles live video only</strong>. The NVR/VMS you already run stays on recording and monitoring, while viewers who only need live video — guard posts, residents' phones — are served by NOX Relay Server, taking that outbound load off the NVR/VMS. It pulls each camera once and fans it out to many viewers, and it runs alongside any existing NVR/VMS.</p>
-              <ul class="pd-models"><li>RTSP · ONVIF</li><li>WebRTC · LL-HLS</li><li>RTSPS</li></ul>
-              <div class="pd-actions">
-                <a href="/en/contact/?type=relay" class="sv-btn sv-btn-primary"><span class="en-only">Talk to us</span></a>
-                <a href="#relay-specs" class="sv-more"><span class="en-only">See specifications</span></a>
-              </div>
             </div>
-            <figure class="pd-hero-media pd-media--diagram">
-                  <svg viewBox="0 0 400 300" role="img" aria-label="NOX Relay Server diagram — it connects to cameras directly, pulls each live stream once and passes it on to browsers, NOX Mobile and outside VMS">
-                    <g class="rl-wire">
-                      <path d="M92 86 H150" /><path d="M92 150 H150" /><path d="M92 214 H150" />
-                      <path d="M250 150 C276 150 280 80 308 80" /><path d="M250 150 H308" /><path d="M250 150 C276 150 280 220 308 220" />
-                      <path d="M250 140 C280 140 284 68 308 68" /><path d="M250 160 C280 160 284 232 308 232" />
-                    </g>
-                    <g class="rl-node">
-                      <rect x="20" y="68" width="72" height="36" rx="4" /><rect x="20" y="132" width="72" height="36" rx="4" /><rect x="20" y="196" width="72" height="36" rx="4" />
-                      <rect x="308" y="58" width="72" height="44" rx="4" /><rect x="308" y="128" width="72" height="44" rx="4" /><rect x="308" y="198" width="72" height="44" rx="4" />
-                    </g>
-                    <rect class="rl-core" x="150" y="100" width="100" height="100" rx="6" />
-                    <g class="rl-text">
-                      <text x="56" y="86">CAM</text><text x="56" y="150">CAM</text><text x="56" y="214">CAM</text>
-                      <text x="344" y="80">WebRTC</text><text x="344" y="150">MOBILE</text><text x="344" y="220">RTSP</text>
-                    </g>
-                    <g class="rl-core-text"><text x="200" y="141">NOX</text><text x="200" y="159">RELAY</text></g>
-                  </svg>
-                </figure>
           </div>
         </div>
       </header>
@@ -224,9 +198,10 @@
       <nav class="sv-subnav pd-jump" aria-label="Product sections">
         <div class="sv-subnav-inner">
         <a class="pd-jump-link" href="#features"><span class="en-only">Features</span></a>
+        <a class="pd-jump-link" href="#exterior"><span class="en-only">Exterior</span></a>
+        <a class="pd-jump-link" href="#relay-specs"><span class="en-only">Specifications</span></a>
         <a class="pd-jump-link" href="#relay-example"><span class="en-only">Example</span></a>
         <a class="pd-jump-link" href="#relay-appliance"><span class="en-only">Appliance</span></a>
-        <a class="pd-jump-link" href="#relay-specs"><span class="en-only">Specifications</span></a>
         <a class="pd-jump-link" href="#downloads"><span class="en-only">Resources</span></a>
         <a class="pd-jump-link" href="#relay-faq"><span class="en-only">FAQ</span></a>
         </div>
@@ -237,15 +212,71 @@
 
           <section class="pd-sec sv-anchor" id="features">
             <h2 class="pd-sec-title"><span class="en-only">Features</span></h2>
-            <ul class="pd-feats pd-feats--desc sv-fade">
-              <li><strong><span class="en-only">Pulls each camera once and fans it out to browsers, NOX Mobile and outside VMS</span></strong><p class="en-only">It connects to the cameras directly by RTSP address or ONVIF, bypassing the NVR/VMS, and passes video on exactly as received with no transcoding. It runs alongside any NVR/VMS.</p></li>
-              <li><strong><span class="en-only">More live viewers, no extra load on the NVR/VMS</span></strong><p class="en-only">Live-only viewers connect to the relay, so the NVR/VMS carries no extra outbound load. Each camera gains just one connection — the relay's — and as viewers grow only the relay's outbound traffic grows. Cameras nobody watches are not pulled; instead the relay tests the connection every 60 seconds so a dead camera shows up before anyone opens it, and a camera that rejects the login is left alone so its account does not get locked out.</p></li>
-              <li><strong><span class="en-only">Live split-screen viewing with nothing to install</span></strong><p class="en-only">Sign in and watch in a 1, 4, 9 or 16-way split. Small tiles pick the sub stream and large tiles the main stream automatically, and each user saves their own layouts. Low-latency WebRTC is the default; where UDP is blocked the view switches to LL-HLS over HTTPS on its own.</p></li>
-              <li><strong><span class="en-only">A layout on a guard-post monitor, always on, no login</span></strong><p class="en-only">Put an administrator-issued display address into the monitor's browser and it keeps playing that layout. It reopens after a reboot, follows edits to the layout, and stops within 60 seconds once the address is revoked. Up to 100 displays can be issued.</p></li>
-              <li><strong><span class="en-only">Restreamed to outside VMS like an ordinary RTSP camera</span></strong><p class="en-only">Each outside system gets its own RTSP account and receives only the sources in its group. The server generates the password and shows it once; disabling or reissuing the account cuts its live sessions immediately. Across untrusted links, an encryption-only mode closes the plain port and serves RTSPS alone.</p></li>
-              <li><strong><span class="en-only">Group permissions, instant revocation, camera credentials kept hidden</span></strong><p class="en-only">Users see only the sources in their groups. Disabling an account or removing it from a group cuts its live viewing at once. The web console and browser video travel over HTTPS only, camera passwords are stored encrypted and never shown again on screen or in logs, and no video is written to disk.</p></li>
-              <li><strong><span class="en-only">Per-source status, traffic and viewing history on one console</span></strong><p class="en-only">The operations console refreshes every five seconds with each source's connection state and failure reason, viewer count, and per-stream outbound and inbound Mbps and codec. Logins, administrative actions, viewing start and end, and RTSP authentication failures go to an audit log that cannot be edited or deleted from the console.</p></li>
+            <ul class="pd-feats sv-fade">
+              <li><span class="en-only">Connects to cameras directly by RTSP or ONVIF and relays video as received, with no transcoding</span></li>
+              <li><span class="en-only">Runs alongside any existing NVR/VMS</span></li>
+              <li><span class="en-only">More live viewers add no outbound load to the NVR/VMS</span></li>
+              <li><span class="en-only">Live WebRTC in the browser, with automatic LL-HLS fallback when UDP is blocked</span></li>
+              <li><span class="en-only">1/4/9/16 split views with nothing to install, layouts saved per user</span></li>
+              <li><span class="en-only">Always-on layouts on guard-post monitors with no login (up to 100 displays)</span></li>
+              <li><span class="en-only">RTSP and RTSPS restreaming to outside VMS</span></li>
+              <li><span class="en-only">iOS and Android app support</span></li>
+              <li><span class="en-only">Group-based viewing rights; live viewing cut at once on revocation</span></li>
+              <li><span class="en-only">No video stored; runs on air-gapped networks with no internet connection</span></li>
             </ul>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="exterior">
+            <h2 class="pd-sec-title"><span class="en-only">Exterior</span></h2>
+            <div class="pd-tbd pd-tbd--center">
+            <span class="pd-tbd-badge">TBD</span>
+            <figure class="pd-exterior pd-media--object sv-fade">
+              <img src="/img/home/a08-teaser.jpg?v=5" alt="NOX 릴레이 서버 어플라이언스 — 2U 랙마운트 장비" width="1280" height="534" loading="lazy" />
+            </figure>
+            </div>
+          </section>
+
+          <section class="pd-sec sv-anchor" id="relay-specs">
+            <h2 class="pd-sec-title"><span class="en-only">Specifications</span></h2>
+
+          <div class="pd-tbd">
+          <span class="pd-tbd-badge">TBD</span>
+          <div class="relay-spec-wrap sv-fade">
+            <table class="relay-spec pd-spec3">
+              <caption><span class="en-only">NOX Relay Server specifications</span></caption>
+              <thead><tr><th scope="col"><span class="en-only">Category</span></th><th scope="col"><span class="en-only">Item</span></th><th scope="col"><span class="en-only">Specification</span></th></tr></thead>
+              <tbody>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="5"><span class="en-only">Hardware</span></th><th scope="row"><span class="en-only">CPU</span></th><td><span class="en-only">12th Gen Intel Core i3</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Memory</span></th><td><span class="en-only">DDR5 16 GB</span></td></tr>
+                <tr><th scope="row"><span class="en-only">SSD</span></th><td><span class="en-only">NVMe 128 GB</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Form factor</span></th><td><span class="en-only">2U rackmount (standard 19-inch rack)</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Warranty</span></th><td><span class="en-only">Two-year free warranty</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="4"><span class="en-only">Video input</span></th><th scope="row"><span class="en-only">Cameras</span></th><td><span class="en-only">Direct camera connection — RTSP/RTSPS address entry, ONVIF (same-network discovery or by address)</span></td></tr>
+                <tr><th scope="row"><span class="en-only">NVR/VMS channels</span></th><td><span class="en-only">Bulk registration of ONVIF NVR/VMS channels</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Streams</span></th><td><span class="en-only">Main and sub stream per source</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Video handling</span></th><td><span class="en-only">Passed through as received with no transcoding; no video stored</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="en-only">Output</span></th><th scope="row"><span class="en-only">Browser</span></th><td><span class="en-only">WebRTC (falls back to LL-HLS automatically when UDP is blocked)</span></td></tr>
+                <tr><th scope="row"><span class="en-only">External systems</span></th><td><span class="en-only">RTSP/RTSPS restreaming (Basic auth, TCP transport)</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="en-only">Display</span></th><th scope="row"><span class="en-only">Layouts</span></th><td><span class="en-only">1/4/9/16 split, tile zoom, full screen and pop-out windows, 50 layouts per user</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Unattended displays</span></th><td><span class="en-only">Layouts played continuously with no login, 100 displays</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="3"><span class="en-only">Network</span></th><th scope="row"><span class="en-only">Interfaces</span></th><td><span class="en-only">Two 2.5GbE ports</span></td></tr>
+                <tr><th scope="row"><span class="en-only">External ports</span></th><td><span class="en-only">443 TCP (HTTPS) · 80 TCP (redirect to HTTPS) · 8189 UDP (WebRTC) · 8554 TCP (RTSP) · 8322 TCP (RTSPS). Management, database and internal media ports are not exposed</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Environment</span></th><td><span class="en-only">Runs on air-gapped networks with no internet connection</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="en-only">Clients</span></th><th scope="row"><span class="en-only">PC</span></th><td><span class="en-only">Web browser, no client to install</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Smartphone</span></th><td><span class="en-only">iOS / Android app (NOX Mobile)</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="4"><span class="en-only">Security</span></th><th scope="row"><span class="en-only">Permissions</span></th><td><span class="en-only">Administrator and operator roles, group-based viewing rights, RTSP accounts for outside systems</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Transport</span></th><td><span class="en-only">HTTPS-only web, RTSPS encryption-only mode</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Account protection</span></th><td><span class="en-only">Password complexity, 10-minute lock after 5 failed logins, forced change at first login, live sessions cut on revocation</span></td></tr>
+                <tr><th scope="row"><span class="en-only">Audit</span></th><td><span class="en-only">Audit log</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="1"><span class="en-only">Operations</span></th><th scope="row"><span class="en-only">Monitoring</span></th><td><span class="en-only">Per-source connection state and failure reason, viewer count, per-stream outbound and inbound traffic and codec (refreshed every five seconds)</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          </div>
+          <p class="sv-note">
+            
+            <span class="en-only">※ Hardware shown is the standard build; it is sized to your site on concurrent viewers and bitrate. NOX Relay Server handles live relay only; it does not record or play back, analyse video, control PTZ, or transcode. Recording and monitoring stay with the NVR/VMS you already run, and new sites pair it with NOX NVR. Whether a browser can play a stream depends on the camera codec (H.264, for example), so we recommend a connection test with your actual cameras before adoption.</span>
+          </p>
           </section>
 
           <section class="pd-sec sv-anchor" id="relay-example">
@@ -519,30 +550,6 @@
               </ul>
             </div>
           </div>
-          </section>
-
-          <section class="pd-sec sv-anchor" id="relay-specs">
-            <h2 class="pd-sec-title"><span class="en-only">Specifications</span></h2>
-
-          <div class="relay-spec-wrap sv-fade">
-            <table class="relay-spec">
-              <caption><span class="en-only">NOX Relay Server key specifications</span></caption>
-              <tbody>
-                <tr><th scope="row"><span class="en-only">Input</span></th><td><span class="en-only">Direct camera connection — RTSP/RTSPS address entry, ONVIF cameras (same-network discovery or by address), bulk registration of ONVIF NVR/VMS channels. Main and sub stream per source</span></td></tr>
-                <tr><th scope="row"><span class="en-only">Output</span></th><td><span class="en-only">Browser WebRTC (falls back to LL-HLS automatically when UDP is blocked), NOX Mobile, RTSP/RTSPS restreaming (Basic auth, TCP transport)</span></td></tr>
-                <tr><th scope="row"><span class="en-only">Viewing</span></th><td><span class="en-only">1/4/9/16 split, tile zoom, full screen and pop-out windows, 50 layouts per user, 100 unattended displays</span></td></tr>
-                <tr><th scope="row"><span class="en-only">Video handling</span></th><td><span class="en-only">Passed through as received with no transcoding; no video stored</span></td></tr>
-                <tr><th scope="row"><span class="en-only">External ports</span></th><td><span class="en-only">443 TCP (HTTPS) · 80 TCP (redirect to HTTPS) · 8189 UDP (WebRTC) · 8554 TCP (RTSP) · 8322 TCP (RTSPS). Management, database and internal media ports are not exposed</span></td></tr>
-                <tr><th scope="row"><span class="en-only">Accounts &amp; access</span></th><td><span class="en-only">Administrator and operator roles, group-based viewing rights, RTSP accounts for outside systems</span></td></tr>
-                <tr><th scope="row"><span class="en-only">Security</span></th><td><span class="en-only">HTTPS-only web, RTSPS encryption-only mode, password complexity, 10-minute lock after 5 failed logins, forced change at first login, live sessions cut on revocation, audit log</span></td></tr>
-                <tr><th scope="row"><span class="en-only">Network</span></th><td><span class="en-only">No internet connection required; air-gapped operation supported</span></td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="sv-note">
-            
-            <span class="en-only">※ NOX Relay Server handles live relay only; it does not record or play back, analyse video, control PTZ, or transcode. Recording and monitoring stay with the NVR/VMS you already run, and new sites pair it with NOX NVR. Whether a browser can play a stream depends on the camera codec (H.264, for example), so we recommend a connection test with your actual cameras before adoption.</span>
-          </p>
           </section>
 
           <section class="pd-sec sv-anchor" id="downloads">
