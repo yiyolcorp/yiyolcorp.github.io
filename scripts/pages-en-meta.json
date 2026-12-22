@@ -97,7 +97,7 @@
               "@type": "Service",
               "name": "CCTV Video Redaction",
               "url": "https://mosaic.yiyol.com/",
-              "description": "We return a copy with everyone masked except the people and vehicles the client names, and destroy the original."
+              "description": "We return a copy with everyone masked except the people and vehicles the client names. Footage is deleted once the client confirms, or automatically 7 days after delivery."
             }
           },
           {
