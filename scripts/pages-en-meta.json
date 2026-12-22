@@ -34,7 +34,8 @@
     "도입 후 — 관제센터 안의 NVR/VMS와 NOX 릴레이 서버가 각각 단지 카메라에 직접 접속한다. NVR/VMS는 비디오 월과 관제 PC를, NOX 릴레이 서버는 경비 초소와 입주민 휴대폰(NOX 모바일)의 라이브 영상을 맡아 NVR/VMS의 초소 송출 부하가 빠진다": "After — the NVR/VMS and NOX Relay Server in the control center each connect to the cameras directly. The NVR/VMS serves the video wall and operator PCs, and the relay serves live video to the guard posts and residents' phones (NOX Mobile), taking the post feeds off the NVR/VMS",
     "민원인 영상 요청 처리 예 — ① 올린 원본에는 민원인, 지나가던 사람, 다른 차량 번호판이 모두 보인다. ② 검수 화면에서 서버가 찾은 대상에 박스가 쳐지고, 민원인은 남김으로 바꾼다. ③ 결과 영상에서는 지나가던 사람의 얼굴과 번호판이 가려지고 민원인만 보인다. 결과는 비밀번호를 건 암호화 파일로 내보내고, 처리 증명서와 관리대장 기록이 함께 남는다": "Handling a requester's video request — ① the uploaded original shows the requester, a passer-by and another vehicle's license plate. ② On the review screen the server boxes the targets it found, and the requester is set to keep. ③ In the result, the passer-by's face and the plate are masked and only the requester is visible. The result is exported as a password-protected encrypted file, with a processing certificate and an access log entry.",
     "NOX-A08 어플라이언스 — 전면에 SATA 베이 8개를 갖춘 2U 랙마운트 장비": "NOX-A08 appliance — a 2U rackmount unit with eight SATA bays on the front",
-    "NOX 반출 서버 처리 흐름 — 올린 영상에서 얼굴·번호판을 찾아 검수한 뒤, 가린 영상을 비밀번호를 건 NOXV 파일로 내보낸다": "NOX Export Server processing flow — faces and plates are found in the uploaded video and reviewed, and the masked video is exported as a password-locked NOXV file"
+    "NOX 반출 서버 처리 흐름 — 올린 영상에서 얼굴·번호판을 찾아 검수한 뒤, 가린 영상을 비밀번호를 건 NOXV 파일로 내보낸다": "NOX Export Server processing flow — faces and plates are found in the uploaded video and reviewed, and the masked video is exported as a password-locked NOXV file",
+    "CCTV 모자이크 전후 — 원본에 보이던 행인의 얼굴과 차량 번호판이 결과 영상에서는 가려지고, 지정한 사람만 그대로 보인다": "Before and after CCTV redaction: the passer-by's face and the vehicle plate are masked in the result, and only the chosen person stays visible"
   },
   "index.html": {
     "title": "NOX NVR/VMS Appliances and AI Automation | YIYOL",
@@ -90,6 +91,15 @@
           "streetAddress": "#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu"
         },
         "makesOffer": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CCTV Video Redaction",
+              "url": "https://mosaic.yiyol.com/",
+              "description": "We return a copy with everyone masked except the people and vehicles the client names, and destroy the original."
+            }
+          },
           {
             "@type": "Offer",
             "itemOffered": {
@@ -517,9 +527,12 @@
     ]
   },
   "services/index.html": {
-    "title": "Services — Custom Development on NOX | YIYOL",
-    "description": "We build what each site needs on top of NOX NVR/VMS: AI analytics and automation, integration with ERP, MES, PLC and other systems, site-specific UI and features, and OEM and white-label development.",
+    "title": "Services — CCTV Redaction and Contract Development | YIYOL",
+    "description": "YIYOL services: CCTV redaction that masks everyone except the people and vehicles you choose, and contract development on NOX NVR/VMS covering AI analytics, system integration, site-specific UI and OEM.",
     "keywords": [
+      "CCTV redaction",
+      "video redaction",
+      "contract development",
       "NOX development",
       "NVR customization",
       "custom VMS development",
@@ -532,8 +545,8 @@
       "YIYOL",
       "NOX"
     ],
-    "social_description": "Video capture, storage and monitoring are already in NOX. We develop only the part your site needs.",
-    "image_alt": "NOX NVR REST API documentation — the base for external system integration",
+    "social_description": "CCTV redaction that keeps only the people and vehicles you choose, and contract development on NOX.",
+    "image_alt": "Before and after CCTV redaction: the passer-by's face and the vehicle plate are masked in the result, and only the chosen person stays visible",
     "ld": [
       {
         "@context": "https://schema.org",
@@ -556,11 +569,23 @@
       {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "YIYOL services — custom development on NOX",
+        "name": "YIYOL services",
         "itemListElement": [
           {
             "@type": "ListItem",
             "position": 1,
+            "item": {
+              "@type": "Service",
+              "name": "CCTV Video Redaction",
+              "url": "https://mosaic.yiyol.com/",
+              "provider": {
+                "@id": "https://yiyol.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "item": {
               "@type": "Service",
               "name": "AI analytics and automation development",
@@ -572,7 +597,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "item": {
               "@type": "Service",
               "name": "External system integration",
@@ -584,7 +609,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "item": {
               "@type": "Service",
               "name": "Site-specific UI and feature customization",
@@ -596,7 +621,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "item": {
               "@type": "Service",
               "name": "OEM and white-label development",
@@ -771,17 +796,17 @@
   },
   "contact/index.html": {
     "title": "Contact YIYOL — Product, Development and Partnership Inquiries",
-    "description": "Contact YIYOL about adopting NOX NVR/VMS and our other products, custom development on NOX, OEM and partnerships, or quotes and purchasing.",
+    "description": "Contact YIYOL about adopting NOX NVR/VMS and our other products, contract development on NOX, OEM and partnerships, or quotes and purchasing.",
     "keywords": [
       "contact YIYOL",
       "NOX inquiry",
       "NVR VMS inquiry",
-      "custom development",
+      "contract development",
       "OEM partnership",
       "quote request"
     ],
     "social_title": "Contact — Tell us the problem you want solved | YIYOL",
-    "social_description": "Products, custom development, partnerships — ask us anything.",
+    "social_description": "Products, contract development, partnerships — ask us anything.",
     "image_alt": "Contact YIYOL — product, development and partnership inquiries",
     "ld": [
       {
