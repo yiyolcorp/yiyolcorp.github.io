@@ -20,12 +20,15 @@
 5. **실행(Act)**: 판단 결과에 따라 정의된 여러 후속조치 중 적절한 것을 선택·실행. 조건 분기, 단계별 에스컬레이션, 무응답 시 승격 지원
 6. **함께 구축(Co-build)**: 정해진 패키지가 아니라, 고객이 가져온 문제에서 출발해 현장에 맞는 파이프라인을 새로 설계
 
-## 서비스 — NOX 기반 현장 맞춤 개발 ([전체](https://yiyol.com/services/))
+## 서비스 ([전체](https://yiyol.com/services/))
+- [CCTV 모자이크(비식별화)](https://mosaic.yiyol.com/): CCTV 영상에서 지정한 사람과 차량만 남기고 다른 사람의 얼굴과 번호판을 가려 주는 처리 대행. 담당자가 확인한 영상과 처리 증명서를 전달하고 작업 후 원본 파기. 요금과 신청은 별도 사이트에서 안내.
+
+### 개발 용역 (NOX 기반)
 - [AI 분석·자동화 개발](https://yiyol.com/services/#ai): 현장별 감지 대상·판단 기준 정의, Vision AI·VLM 모델 적용, 알림·방송·설비 제어 후속조치 시나리오.
 - [외부 시스템 연동 개발](https://yiyol.com/services/#integration): REST API·WebHook으로 ERP·MES, Modbus·MQTT·시리얼·PLC 장비, 출입 통제·방송·경광등, 상위 VMS(ONVIF 서버)와 양방향 연동.
 - [현장 전용 UI·기능 커스터마이징](https://yiyol.com/services/#custom-ui): 현장 도면 기반 E-map, 운영 대시보드·리포트, 현장 전용 메뉴·업무 흐름, 권한·감사 로그 요구사항.
 - [OEM·화이트라벨 개발](https://yiyol.com/services/#oem): NOX 코어를 파트너 제품에 임베드해 파트너 브랜드로 공급.
-- [진행 절차](https://yiyol.com/services/#process): 문제 정의 → PoC 검증 → 구축·연동 → 운영·개선.
+- [개발 절차](https://yiyol.com/services/#process): 문제 정의 → PoC 검증 → 구축·연동 → 운영·개선.
 
 ## AI 적용 사례 ([전체](https://yiyol.com/solutions/))
 - [공정 이상 감지 · 자동 대응](https://yiyol.com/solutions/#process): 설비가 멈추지 않았지만 평소와 다르게 동작하는 상태를 판단해 담당자 호출·라인 감속/정지·MES 기록·품질 티켓 발행까지 자동 수행. 작업 순서 누락·오작업 감지 포함.
@@ -113,10 +116,10 @@ English editions of the main pages, each at its own URL (/en/). Korean originals
 
 - [NOX NVR/VMS Appliances and AI Automation | YIYOL](https://yiyol.com/en/) — YIYOL builds two things: NOX NVR/VMS, appliances that record and manage video, and AI automation, system integration and site-specific features built on NOX. Video and data always stay on your own hardware (on-prem).
 - [NOX Products — NVR Appliances and Video Servers | YIYOL](https://yiyol.com/en/products/) — NOX NVR puts recording (NVR), unified monitoring (VMS) and AI video analytics in one appliance, alongside NOX Relay Server, Export Server and Mobile. NOX NVR ships on the 32-channel NOX-A08032 and 64-channel NOX-A08064 appliances, in Standard or Enterprise editions. Video stays on-prem.
-- [Services — Custom Development on NOX | YIYOL](https://yiyol.com/en/services/) — We build what each site needs on top of NOX NVR/VMS: AI analytics and automation, integration with ERP, MES, PLC and other systems, site-specific UI and features, and OEM and white-label development.
+- [Services — CCTV Redaction and Contract Development | YIYOL](https://yiyol.com/en/services/) — YIYOL services: CCTV redaction that masks everyone except the people and vehicles you choose, and contract development on NOX NVR/VMS covering AI analytics, system integration, site-specific UI and OEM.
 - [AI Solutions — From Process Anomaly Detection to Automated Follow-up | YIYOL](https://yiyol.com/en/solutions/) — Process anomaly detection and response, unstructured sensor data analysis, video-based safety and security automation, and custom automation. AI judges and carries out follow-up actions on the video and data NOX NVR/VMS stores and manages.
 - [About YIYOL — NOX NVR/VMS and the AI Automation Built on It](https://yiyol.com/en/company/) — YIYOL builds two things: NOX NVR/VMS, which records and manages video, and automation solutions in which AI judges and carries out follow-up actions on top of it. We develop both ourselves, and data stays on the customer's hardware.
-- [Contact YIYOL — Product, Development and Partnership Inquiries](https://yiyol.com/en/contact/) — Contact YIYOL about adopting NOX NVR/VMS and our other products, custom development on NOX, OEM and partnerships, or quotes and purchasing.
+- [Contact YIYOL — Product, Development and Partnership Inquiries](https://yiyol.com/en/contact/) — Contact YIYOL about adopting NOX NVR/VMS and our other products, contract development on NOX, OEM and partnerships, or quotes and purchasing.
 
 ## Technical blog — English editions
 English translations of every post, each at its own URL (/en/blog/). Index: https://yiyol.com/en/blog/
@@ -142,6 +145,7 @@ English translations of every post, each at its own URL (/en/blog/). Index: http
 ## 주요 링크
 - 홈: https://yiyol.com/
 - 서비스: https://yiyol.com/services/
+- CCTV 모자이크(비식별화): https://mosaic.yiyol.com/
 - AI 적용 사례: https://yiyol.com/solutions/
 - 제품: https://yiyol.com/products/
 - 회사소개: https://yiyol.com/company/

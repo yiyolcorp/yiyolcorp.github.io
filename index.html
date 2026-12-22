@@ -142,6 +142,15 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
+            "name": "CCTV 모자이크(비식별화)",
+            "url": "https://mosaic.yiyol.com/",
+            "description": "영상에서 지정한 사람과 차량만 남기고 모두 가린 사본을 전달하고 원본은 파기합니다."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
             "name": "NOX NVR/VMS",
             "description": "카메라 영상을 온프레미스로 저장·검색·관리하는 NVR·VMS 어플라이언스(32채널 NOX-A08032, 64채널 NOX-A08064). 하드웨어 제조사의 장비 탑재(OEM)도 지원합니다."
           }
@@ -345,61 +354,37 @@
         <div class="yl-shell">
           <div class="yl-head sv-fade">
             <p class="yl-label yl-label--accent">YIYOL Services</p>
-            <h2 class="ko-only">NOX 기반, 현장 맞춤 개발</h2>
+            <h2 class="ko-only">CCTV 모자이크와 개발 용역</h2>
             
           </div>
 
           <div class="yl-sol sv-fade">
             <div class="yl-sol-list" role="tablist" aria-label="서비스">
-              <button class="yl-sol-tab is-active" role="tab" id="sol-t1" aria-controls="sol-p1" aria-selected="true"><span class="yl-sol-no">01.</span><span class="ko-only">AI 분석·자동화</span></button>
-              <button class="yl-sol-tab" role="tab" id="sol-t2" aria-controls="sol-p2" aria-selected="false" tabindex="-1"><span class="yl-sol-no">02.</span><span class="ko-only">외부 시스템 연동</span></button>
-              <button class="yl-sol-tab" role="tab" id="sol-t3" aria-controls="sol-p3" aria-selected="false" tabindex="-1"><span class="yl-sol-no">03.</span><span class="ko-only">현장 전용 UI·기능</span></button>
-              <button class="yl-sol-tab" role="tab" id="sol-t4" aria-controls="sol-p4" aria-selected="false" tabindex="-1"><span class="yl-sol-no">04.</span><span class="ko-only">OEM·화이트라벨</span></button>
+              <button class="yl-sol-tab is-active" role="tab" id="sol-t1" aria-controls="sol-p1" aria-selected="true"><span class="yl-sol-no">01.</span><span class="ko-only">CCTV 모자이크</span></button>
+              <button class="yl-sol-tab" role="tab" id="sol-t2" aria-controls="sol-p2" aria-selected="false" tabindex="-1"><span class="yl-sol-no">02.</span><span class="ko-only">개발 용역</span></button>
             </div>
 
             <div class="yl-sol-panel" role="tabpanel" id="sol-p1" aria-labelledby="sol-t1">
               <span class="yl-sol-big" aria-hidden="true">01</span>
-              <h3 class="ko-only">AI 분석·자동화 개발</h3>
-              <p class="yl-sol-desc ko-only">현장 상황을 Vision AI가 감지하고 VLM·LLM Agent가 판단해 후속조치까지 실행합니다.</p>
+              <h3 class="ko-only">CCTV 모자이크(비식별화)</h3>
+              <p class="yl-sol-desc ko-only">CCTV 영상에서 지정한 사람과 차량만 남기고 다른 사람과 번호판을 가려 드립니다.</p>
               <ul class="yl-flow yl-flow--list">
-                <li><span class="yl-flow-k">EX 01</span><span class="ko-only">감지 대상·판단 기준 정의</span></li>
-                <li><span class="yl-flow-k">EX 02</span><span class="ko-only">Vision AI·VLM 모델 적용</span></li>
-                <li><span class="yl-flow-k">EX 03</span><span class="ko-only">알림·방송·설비 제어 시나리오</span></li>
+                <li><span class="yl-flow-k">CHECK</span><span class="ko-only">담당자가 빠진 곳 확인</span></li>
+                <li><span class="yl-flow-k">RESULT</span><span class="ko-only">가린 영상·처리 증명서</span></li>
+                <li><span class="yl-flow-k">AFTER</span><span class="ko-only">작업 후 원본 파기</span></li>
               </ul>
-              <a href="services/#ai" class="yl-panel-link"><span class="ko-only">자세히 보기</span><span aria-hidden="true">→</span></a>
+              <a href="https://mosaic.yiyol.com/" class="yl-panel-link"><span class="ko-only">자세히 보기</span><span aria-hidden="true">→</span></a>
             </div>
             <div class="yl-sol-panel" role="tabpanel" id="sol-p2" aria-labelledby="sol-t2" hidden>
               <span class="yl-sol-big" aria-hidden="true">02</span>
-              <h3 class="ko-only">외부 시스템 연동 개발</h3>
-              <p class="yl-sol-desc ko-only">REST API와 WebHook으로 현장의 시스템과 장비를 양방향으로 연결합니다.</p>
+              <h3 class="ko-only">개발 용역</h3>
+              <p class="yl-sol-desc ko-only">NOX를 기반으로 현장에 필요한 기능을 개발합니다.</p>
               <ul class="yl-flow yl-flow--list">
-                <li><span class="yl-flow-k">EX 01</span><span class="ko-only">ERP·MES 이벤트 · 작업 지시</span></li>
-                <li><span class="yl-flow-k">EX 02</span><span class="ko-only">Modbus·MQTT·PLC 장비</span></li>
-                <li><span class="yl-flow-k">EX 03</span><span class="ko-only">출입 통제·방송·경광등</span></li>
+                <li><span class="yl-flow-k">EX 01</span><span class="ko-only">AI 분석·자동화</span></li>
+                <li><span class="yl-flow-k">EX 02</span><span class="ko-only">외부 시스템 연동</span></li>
+                <li><span class="yl-flow-k">EX 03</span><span class="ko-only">전용 UI·OEM</span></li>
               </ul>
-              <a href="services/#integration" class="yl-panel-link"><span class="ko-only">자세히 보기</span><span aria-hidden="true">→</span></a>
-            </div>
-            <div class="yl-sol-panel" role="tabpanel" id="sol-p3" aria-labelledby="sol-t3" hidden>
-              <span class="yl-sol-big" aria-hidden="true">03</span>
-              <h3 class="ko-only">현장 전용 UI·기능 커스터마이징</h3>
-              <p class="yl-sol-desc ko-only">관제 화면·대시보드·리포트를 현장의 운영 방식에 맞춰 개발합니다.</p>
-              <ul class="yl-flow yl-flow--list">
-                <li><span class="yl-flow-k">EX 01</span><span class="ko-only">현장 도면 기반 E-map</span></li>
-                <li><span class="yl-flow-k">EX 02</span><span class="ko-only">운영 대시보드 · 리포트</span></li>
-                <li><span class="yl-flow-k">EX 03</span><span class="ko-only">현장 전용 메뉴 · 업무 흐름</span></li>
-              </ul>
-              <a href="services/#custom-ui" class="yl-panel-link"><span class="ko-only">자세히 보기</span><span aria-hidden="true">→</span></a>
-            </div>
-            <div class="yl-sol-panel" role="tabpanel" id="sol-p4" aria-labelledby="sol-t4" hidden>
-              <span class="yl-sol-big" aria-hidden="true">04</span>
-              <h3 class="ko-only">OEM·화이트라벨 개발</h3>
-              <p class="yl-sol-desc ko-only">NOX 코어를 파트너 제품에 임베드해 파트너 브랜드로 공급합니다.</p>
-              <ul class="yl-flow yl-flow--list">
-                <li><span class="yl-flow-k">EX 01</span><span class="ko-only">화이트라벨 빌드 · 브랜딩</span></li>
-                <li><span class="yl-flow-k">EX 02</span><span class="ko-only">맞춤 기능 · 외부 연동</span></li>
-                <li><span class="yl-flow-k">EX 03</span><span class="ko-only">현장별 자동화 시나리오</span></li>
-              </ul>
-              <a href="services/#oem" class="yl-panel-link"><span class="ko-only">자세히 보기</span><span aria-hidden="true">→</span></a>
+              <a href="services/#overview" class="yl-panel-link"><span class="ko-only">자세히 보기</span><span aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
