@@ -712,8 +712,8 @@ body.yl-home .yl-values h2 { margin-top: var(--space-2xs); font-size: var(--text
 }
 
 /* ============================================================
-   First-screen notice — centred modal carrying the trial (lead) and the
-   AI chat feature. Native <dialog>: focus trap, Esc and ::backdrop come free.
+   First-screen notice — centred modal carrying the CCTV redaction launch
+   (lead) and the AI chat feature. Native <dialog>: focus trap, Esc and ::backdrop come free.
    ============================================================ */
 html:has(.yl-notice[open]) { overflow: hidden; }
 .yl-notice {
@@ -842,6 +842,7 @@ body.yl .yl-notice:focus-visible { outline: none; }
   .yl-notice-items { grid-template-columns: minmax(0, 1fr); }
   .yl-notice-item + .yl-notice-item { border-left: 0; border-top: var(--rule-hair) solid var(--color-rule); }
   .yl-notice-media { aspect-ratio: 21 / 9; }
+  .yl-notice-media img { object-position: 50% 10%; }   /* 위쪽에 있는 얼굴이 잘리지 않게 */
   .yl-notice-item + .yl-notice-item .yl-notice-media { display: none; }
   .yl-notice-body { padding: var(--space-sm) var(--space-md); }
 }

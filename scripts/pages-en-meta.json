@@ -1,5 +1,7 @@
 {
   "_attrs": {
+    "모자이크 전 CCTV 화면 — 주차장을 걷는 행인 두 명의 얼굴과 주차된 차량의 번호판이 그대로 보인다": "CCTV view before redaction. The faces of two passers-by in the parking lot and the plate of a parked car are visible",
+    "모자이크 후 CCTV 화면 — 지정한 사람만 그대로 남고 행인 두 명의 얼굴과 차량 번호판은 가려졌다": "CCTV view after redaction. Only the chosen person stays visible; the faces of the two passers-by and the car's plate are masked",
     "YIYOL 위치 — 서울특별시 금천구 가산디지털1로 75-15 하우스디 와이즈타워": "YIYOL location — 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul",
     "이전 슬라이드": "Previous slide",
     "다음 슬라이드": "Next slide",
@@ -546,7 +548,7 @@
       "NOX"
     ],
     "social_description": "CCTV redaction that keeps only the people and vehicles you choose, and contract development on NOX.",
-    "image_alt": "Before and after CCTV redaction: the passer-by's face and the vehicle plate are masked in the result, and only the chosen person stays visible",
+    "image_alt": "Redacted CCTV view of a parking lot: only the chosen person stays visible, while the faces of passers-by and license plates are masked",
     "ld": [
       {
         "@context": "https://schema.org",
