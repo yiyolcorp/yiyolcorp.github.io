@@ -1,6 +1,6 @@
 ---
 title: "NOX NVR AI 채팅 추가: 말로 영상 찾기"
-description: "NOX NVR에 AI 채팅이 추가됐다. 카메라 이름과 시각을 문장으로 입력하면 녹화를 바로 재생한다. 현재는 Anthropic(Claude API)만 지원하며, 다른 LLM도 향후 지원할 예정이다."
+description: "NOX NVR에 AI 채팅이 추가됐다. 카메라 이름과 시각을 문장으로 입력하면 녹화를 바로 재생한다. OpenAI(GPT)와 Anthropic(Claude)을 모두 지원한다."
 date: 2026-10-27
 tags: [AI 채팅, 영상 재생, NVR 도입, NIS 보안]
 slug: "ai-chat-video-search"
@@ -22,7 +22,7 @@ NOX NVR에 AI 채팅 기능이 추가됐다. 카메라 이름과 시각을 문�
 
 ## 채팅 켜기: 관리자 설정
 
-관리자는 Settings > 서비스 > 채팅에서 채팅을 켠다. 공급자는 Anthropic(Claude API)으로 고르고, 고객 본인의 API 키를 입력한 뒤 모델 목록을 불러와 모델을 고른다. 키는 암호화해 저장하며, 저장한 뒤에는 다시 보이지 않는다.
+관리자는 Settings > 서비스 > 채팅에서 채팅을 켠다. 공급자를 OpenAI(GPT)와 Anthropic(Claude) 중에서 고르고, 고객 본인의 API 키를 입력한 뒤 모델 목록을 불러와 모델을 고른다. 키는 암호화해 저장하며, 저장한 뒤에는 다시 보이지 않는다.
 
 ![Settings > 서비스 > 채팅 화면. 채팅 사용 스위치, 공급자, 저장된 API 키 칸, 모델 선택, 외부 전송 동의 체크박스가 보인다](/img/blog/ai-chat-video-search/chat-settings-consent.png)
 
@@ -39,7 +39,7 @@ NOX NVR에 AI 채팅 기능이 추가됐다. 카메라 이름과 시각을 문�
 ## 현재 지원 범위
 
 - **에디션:** ENTERPRISE 에디션에서 쓸 수 있다.
-- **AI 공급자:** 현재는 Anthropic(Claude API)만 지원한다. 고객이 자신의 API 키를 넣어 쓴다. 다른 LLM도 향후 지원할 예정이다.
+- **AI 공급자:** OpenAI(GPT)와 Anthropic(Claude)을 모두 지원한다. 고객이 자신의 API 키를 넣어 쓴다.
 - **외부 전송:** 질문 문장과 카메라 이름 등이 공급자로 전송된다. 관리자가 동의해야 켜진다.
 - **보안 모드:** NIS 보안 모드에서는 쓸 수 없다.
 
