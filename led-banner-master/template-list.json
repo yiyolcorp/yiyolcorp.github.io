@@ -1,11 +1,4 @@
 [
-	"templates/template-025.esz",
-	"templates/template-026.esz",
-	"templates/template-027.esz",
-	"templates/template-028.emz",
-	"templates/template-029.esz",
-	"templates/template-030.esz",
-	"templates/template-016.emz",
 	"templates/template-018.emz",
 	"templates/template-009.esz",
 	"templates/template-010.esz",
@@ -20,5 +13,12 @@
 	"templates/template-021.esz",
 	"templates/template-022.emz",
 	"templates/template-023.esz",
-	"templates/template-024.esz"
+	"templates/template-024.esz",
+	"templates/template-025.esz",
+	"templates/template-026.esz",
+	"templates/template-027.esz",
+	"templates/template-028.emz",
+	"templates/template-029.esz",
+	"templates/template-030.esz",
+	"templates/template-016.emz"
 ]
