@@ -223,7 +223,7 @@
   <!-- Blog -->
   <url>
     <loc>https://yiyol.com/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/"/>
@@ -232,7 +232,7 @@
   </url>
   <url>
     <loc>https://yiyol.com/en/blog/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/"/>
@@ -364,6 +364,24 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/why-nvr-hardware-makers-need-software-partner.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/why-nvr-hardware-makers-need-software-partner.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/why-nvr-hardware-makers-need-software-partner.html"/>
+  </url>
+  <url>
+    <loc>https://yiyol.com/blog/cctv-mosaic-why-and-how.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/cctv-mosaic-why-and-how.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/cctv-mosaic-why-and-how.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/cctv-mosaic-why-and-how.html"/>
+  </url>
+  <url>
+    <loc>https://yiyol.com/en/blog/cctv-mosaic-why-and-how.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/cctv-mosaic-why-and-how.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/cctv-mosaic-why-and-how.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/cctv-mosaic-why-and-how.html"/>
   </url>
   <url>
     <loc>https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html</loc>

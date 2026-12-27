@@ -4,6 +4,18 @@
     "description": "Technical notes from YIYOL on NVR/VMS software, video security, and AI automation: development logs, integration guides, and calculators for NOX NVR.",
     "keywords": ["NVR", "VMS", "video security", "AI automation", "Agentic AI", "NOX NVR"]
   },
+  "cctv-mosaic-why-and-how": {
+    "title": "Why Is CCTV Footage Blurred, and How Is It Done?",
+    "description": "Ask for CCTV footage of yourself in Korea and other people in it must be masked. Why that is, how AI and people do it, how to ask, who pays, and what to do if refused.",
+    "keywords": ["CCTV redaction", "CCTV blurring", "video de-identification", "CCTV access request", "face blurring", "Korea privacy law"],
+    "faq": [
+      ["Do I have to report to the police before I can see CCTV footage?", "Not if you are in the footage. The PIPC says an operator cannot refuse because there is no police report or no officer present. If you need to find out who the other party is, though, reporting it to the police is the right step."],
+      ["Who pays for the masking?", "The operator may charge the person who asked, up to the actual cost. If the operator caused the reason for the request, the operator pays. The amount depends on the length of the video and how many people are in it, so ask before the work starts."],
+      ["Does masking destroy the original footage?", "No. Masking is done on a copy, so the operator's original does not change. The original is still erased when its retention period ends, so if you may need it later, ask the operator early to keep that section."],
+      ["Can masking be undone to show the original face?", "If the masking is done properly, the recipient cannot remove it to get the original picture back, because the masked picture is saved as a new video. A weakly masked face can still be guessed, so the mask has to be strong enough."],
+      ["Can I order the masking myself if I am in the footage?", "The operator is responsible for the original, which shows other people, so the operator has to mask it or hire someone to do it. If they are unsure how, telling them about a service can help. You can order masking yourself for video you recorded, such as your own dashcam."]
+    ]
+  },
   "apartment-cctv-relay-server-nvr-load": {
     "title": "Offloading an Apartment Control-Room NVR with NOX Relay Server",
     "description": "Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR.",
