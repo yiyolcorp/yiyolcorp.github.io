@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>yiyol.com 페이지 통계</title>
+<meta name="claude:search" content="웹사이트의 페이지별 방문 통계 보고서. 구역별 조회수 막대와 전체 페이지 표를 보여 주고, 구역 필터·검색·정렬로 원하는 페이지를 찾는다. 조회가 없는 페이지와 집계되지 않는 페이지 목록도 있다. 웹 분석 대시보드, 트래픽 리포트.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfcfe,#10161d);--ink:light-dark(#141d27,#e3e8ee);--soft:light-dark(#5b6672,#9aa6b3);
+--line:light-dark(#dfe4ea,#2b3540);--zone:light-dark(#eef3f7,#18212a);
+--band:light-dark(#006a94,#0a3f57);--accent:light-dark(#006a94,#35bfe6);--bar:light-dark(#8cc3da,#1f6f8d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,b.n{font-family:"Space Grotesk","Noto Sans KR",sans-serif;text-wrap:balance}
+h1{font-size:clamp(30px,4.2vw,48px);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:24px;line-height:1.25;margin:0 0 6px}h3{font-size:16px;margin:20px 0 6px}
+p{margin:0;max-width:66ch}.soft{color:var(--soft);font-size:14px}
+.top{background:var(--band);color:#fff}
+.top .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px 64px;align-items:end}
+.figs{display:flex;flex-wrap:wrap;gap:16px 36px;margin-top:28px}.figs span{display:block;font-size:14px}
+b.n{display:block;font-size:34px;line-height:1.1;font-weight:600}
+.g{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 3.5em;gap:12px;align-items:center;font-size:15px;padding:6px 0}
+.g i{display:block;height:18px;background:#fff;border-radius:0 4px 4px 0;min-width:2px}.g b{text-align:right;font-variant-numeric:tabular-nums}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px 48px;margin-top:18px}
+.notes h3{margin:0 0 4px}.zone{background:var(--zone)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}
+select,input{font:inherit;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+input{flex:1 1 220px}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;vertical-align:top}
+th{font-size:14px;padding:0;border-bottom:2px solid var(--ink)}th:first-child,td:first-child{text-align:left;width:46%;padding-left:0}
+th button{font:inherit;font-weight:700;color:inherit;background:none;border:0;min-height:44px;padding:0 8px;cursor:pointer}
+th:first-child button{padding-left:0}th[aria-sort=descending] button::after{content:" ↓"}th[aria-sort=ascending] button::after{content:" ↑"}
+td a,li a{color:inherit;text-decoration-color:var(--soft);text-underline-offset:3px}
+td small,li small{display:block;color:var(--soft);font-size:13px;overflow-wrap:anywhere}
+td i{display:block;height:6px;margin:6px 0 0 auto;background:var(--bar);border-radius:3px 0 0 3px;min-width:2px}
+ul{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:48px}li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line)}
+.two{display:grid;gap:40px}
+@media(max-width:600px){thead{display:none}tr{display:grid;grid-template-columns:1fr .8fr 1.5fr .8fr;column-gap:8px;border-bottom:1px solid var(--line);padding:12px 0}
+td,td:first-child{border:0;padding:0;width:auto;text-align:left}td:first-child{grid-column:1/-1;padding-bottom:8px}
+td:not(:first-child)::before{content:attr(data-l);display:block;color:var(--soft);font-size:13px}td i{margin-left:0;border-radius:0 3px 3px 0}
+.g{grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3em;font-size:14px}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+<div><h1 id="head"></h1><p id="period"></p><div class="figs" id="figs"></div></div>
+<div id="groups" role="img" aria-label="구역별 조회수"></div>
+</div></header>
+<section class="band" id="notes-sec"><div class="in"><h2>눈에 띄는 점</h2><div class="notes" id="notes"></div></div></section>
+<main class="band zone"><div class="in">
+<h2>전체 페이지</h2><p class="soft">제목을 누르면 페이지가 열리고, 표 머리를 누르면 정렬됩니다. 사용자 수는 페이지끼리 겹치므로 더해도 총 사용자 수가 되지 않습니다.</p>
+<div class="tools"><select id="group" aria-label="구역"></select><input id="q" type="search" placeholder="제목이나 주소로 찾기" aria-label="제목이나 주소로 찾기"></div>
+<p class="soft" id="count" aria-live="polite"></p>
+<table><thead><tr id="heads"></tr></thead><tbody id="rows"></tbody></table>
+</div></main>
+<section class="band"><div class="in two">
+<div><h2>조회가 한 번도 없는 페이지</h2><p class="soft">집계 태그는 있지만 이 기간에 기록이 없습니다.</p><div id="zero"></div></div>
+<div><h2>여기서 집계되지 않는 페이지</h2><p class="soft">이 GA4 속성의 태그가 없습니다. 태그가 아예 없거나 다른 속성으로 집계됩니다.</p><div id="untagged"></div></div>
+<p class="soft" id="src"></p>
+</div></section>
+<script>
+{
+const D=__DATA__;
+const $=i=>document.getElementById(i),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const N=n=>n.toLocaleString('ko-KR'),T=s=>s<60?s+'초':Math.floor(s/60)+'분 '+(s%60)+'초';
+const day=s=>{const[y,m,d]=s.split('-').map(Number);return`${y}년 ${m}월 ${d}일`};
+const link=r=>(r.exists===false?`<span>${E(r.path)}</span><small>사이트에 없는 경로</small>`:`<a href="${E(D.site+r.path)}" target="_blank" rel="noopener">${E(r.title||r.path)}</a><small>${E(r.path)}</small>`);
+$('head').textContent=D.headline;
+$('period').textContent=`${day(D.start)}부터 ${day(D.end)}까지 ${D.days}일`;
+$('figs').innerHTML=[['조회수',N(D.views)],['활성 사용자',N(D.users)],['사용자당 평균 참여',T(D.avgTime)],['조회된 경로',N(D.rows.length)]].map(([l,v])=>`<div><b class="n">${v}</b><span>${l}</span></div>`).join('');
+const gm=Math.max(...D.groups.map(g=>g.views));
+$('groups').innerHTML=D.groups.map(g=>`<div class="g"><span>${E(g.name)}</span><i style="width:${g.views/gm*100}%"></i><b>${N(g.views)}</b></div>`).join('');
+if(D.notes.length)$('notes').innerHTML=D.notes.map(n=>`<div><h3>${E(n.title)}</h3><p>${E(n.body)}</p></div>`).join('');else $('notes-sec').hidden=true;
+$('group').innerHTML='<option value="">모든 구역</option>'+D.groups.map(g=>`<option>${E(g.name)}</option>`).join('');
+const cols=[['path','페이지'],['views','조회수'],['users','사용자'],['time','평균 참여'],['events','이벤트']];
+let key='views',dir=-1;const vm=Math.max(...D.rows.map(r=>r.views));
+$('heads').innerHTML=cols.map(([k,l])=>`<th scope="col" data-k="${k}"><button type="button">${l}</button></th>`).join('');
+const draw=()=>{
+const g=$('group').value,q=$('q').value.trim().toLowerCase();
+const L=D.rows.filter(r=>(!g||r.group===g)&&(r.title+' '+r.path).toLowerCase().includes(q));
+L.sort((a,b)=>(key==='path'?a.path.localeCompare(b.path):a[key]-b[key])*dir||b.views-a.views);
+document.querySelectorAll('th').forEach(h=>h.dataset.k===key?h.setAttribute('aria-sort',dir<0?'descending':'ascending'):h.removeAttribute('aria-sort'));
+$('count').textContent=`${N(L.length)}개 경로, 조회수 ${N(L.reduce((s,r)=>s+r.views,0))}회`;
+$('rows').innerHTML=L.map(r=>`<tr><td>${link(r)}</td><td data-l="조회수">${N(r.views)}<i style="width:${r.views/vm*100}%"></i></td><td data-l="사용자">${N(r.users)}</td><td data-l="평균 참여">${T(r.time)}</td><td data-l="이벤트">${N(r.events)}</td></tr>`).join('');
+};
+$('heads').addEventListener('click',e=>{const k=e.target.closest('th')?.dataset.k;if(!k)return;if(k===key)dir=-dir;else{key=k;dir=k==='path'?1:-1}draw()});
+$('group').addEventListener('change',draw);$('q').addEventListener('input',draw);draw();
+const lists=(id,a)=>{const by={};a.forEach(r=>(by[r.group]??=[]).push(r));$(id).innerHTML=a.length?Object.entries(by).map(([g,l])=>`<h3>${E(g)} ${l.length}개</h3><ul>${l.map(r=>`<li>${link(r)}${r.new?'<small>기간이 끝난 뒤 게시됨</small>':''}</li>`).join('')}</ul>`).join(''):'<p>없습니다.</p>'};
+lists('zero',D.zero);lists('untagged',D.untagged);
+$('src').textContent=`출처: Google 애널리틱스 4 '페이지 및 화면' 보고서. ${day(D.made)}에 만든 고정본이라 저절로 갱신되지 않습니다.`;
+}
+</script>
+</body>
+</html>
