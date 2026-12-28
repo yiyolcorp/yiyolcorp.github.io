@@ -118,15 +118,15 @@
       "name": "NOX NVR은 어떻게 공급되나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "YIYOL이 현장 조건(카메라 수, 보존 기간, 분석 작업)에 맞춰 하드웨어를 산정하고, 소프트웨어 설치와 기동 확인까지 마친 어플라이언스로 납품합니다. 설치 이미지 배포나 평가판은 제공하지 않습니다."
+        "text": "두 가지로 공급합니다. NOX-A08 시리즈는 YIYOL이 현장 조건(카메라 수, 보존 기간, 분석 작업)에 맞춰 하드웨어를 산정하고, 소프트웨어 설치와 기동 확인까지 마친 어플라이언스로 납품합니다. NOX NVR Software는 준비한 서버에 설치하는 소프트웨어 패키지입니다. 평가판은 제공하지 않습니다."
       }
     },
     {
       "@type": "Question",
-      "name": "가지고 있는 서버에 직접 설치해서 쓸 수 있나요?",
+      "name": "가지고 있는 서버에 설치해서 쓸 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "아니요. 설치 이미지를 배포하지 않으며, YIYOL이 설치·검증한 어플라이언스로만 공급합니다. 하드웨어 제조사가 자사 장비에 NOX를 탑재하는 경우는 OEM·파트너십으로 상담해 주세요."
+        "text": "NOX NVR Software 패키지를 선택하면 됩니다. 32·64·128채널 라이선스가 있으며, 서버가 채널별 권장 사양을 충족해야 합니다. 하드웨어 제조사가 자사 장비에 NOX를 탑재하는 경우는 OEM·파트너십으로 상담해 주세요."
       }
     }
   ]
@@ -144,7 +144,7 @@
     <link rel="stylesheet" href="../../assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="../../assets/css/site.css?v=3" />
     <link rel="stylesheet" href="../../assets/css/page.css?v=14" />
-    <link rel="stylesheet" href="../../assets/css/products.css?v=14" />
+    <link rel="stylesheet" href="../../assets/css/products.css?v=15" />
   </head>
   <body class="yl">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -255,7 +255,7 @@
                 <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="3"><span class="ko-only">검색/재생</span><span class="en-only">Search & playback</span></th><th scope="row"><span class="ko-only">검색 모드</span><span class="en-only">Search</span></th><td colspan="2"><span class="ko-only">타임라인, 이벤트, 메타데이터 검색, 북마크. 자연어 영상 검색(Enterprise)</span><span class="en-only">Timeline, event and metadata search, bookmarks. Natural-language video search (Enterprise)</span></td></tr>
                 <tr><th scope="row"><span class="ko-only">재생 속도</span><span class="en-only">Speed</span></th><td colspan="2"><span class="ko-only">1/4x ~ 16x</span><span class="en-only">1/4x to 16x</span></td></tr>
                 <tr><th scope="row"><span class="ko-only">디지털 줌</span><span class="en-only">Digital zoom</span></th><td colspan="2"><span class="ko-only">최대 16배</span><span class="en-only">Up to 16x</span></td></tr>
-                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="ko-only">디스플레이</span><span class="en-only">Display</span></th><th scope="row"><span class="ko-only">분할 화면</span><span class="en-only">Layouts</span></th><td colspan="2"><span class="ko-only">1x1 ~ 10x10 균등 분할(최대 100분할), 비균등 분할, 자유 배치</span><span class="en-only">1x1 to 10x10 even splits (up to 100 tiles), uneven splits, free-form layouts</span></td></tr>
+                <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="2"><span class="ko-only">디스플레이</span><span class="en-only">Display</span></th><th scope="row"><span class="ko-only">분할 화면</span><span class="en-only">Layouts</span></th><td colspan="2"><span class="ko-only">1x1 ~ 12x12 균등 분할(최대 144분할), 비균등 분할, 자유 배치</span><span class="en-only">1x1 to 12x12 even splits (up to 144 tiles), uneven splits, free-form layouts</span></td></tr>
                 <tr><th scope="row"><span class="ko-only">관제</span><span class="en-only">Monitoring</span></th><td colspan="2"><span class="ko-only">WebRTC 저지연 라이브, 모니터별 역할 분리, E-map</span><span class="en-only">Low-latency WebRTC live view, a role per monitor, E-map</span></td></tr>
                 <tr class="pd-spec-first"><th scope="rowgroup" class="pd-spec-cat" rowspan="3"><span class="ko-only">네트워크</span><span class="en-only">Network</span></th><th scope="row"><span class="ko-only">인터페이스</span><span class="en-only">Interfaces</span></th><td colspan="2"><span class="ko-only">2.5GbE 2포트</span><span class="en-only">Two 2.5GbE ports</span></td></tr>
                 <tr><th scope="row"><span class="ko-only">운영 환경</span><span class="en-only">Environment</span></th><td colspan="2"><span class="ko-only">인터넷 연결 없이 폐쇄망에서 운영 가능</span><span class="en-only">Runs on air-gapped networks with no internet connection</span></td></tr>
@@ -402,13 +402,13 @@
             <div class="sv-faq-list">
               <details class="sv-faq-item">
                 <summary><span class="ko-only">NOX NVR은 어떻게 공급되나요?</span><span class="en-only">How is NOX NVR supplied?</span></summary>
-                <p class="ko-only">YIYOL이 현장 조건(카메라 수, 보존 기간, 분석 작업)에 맞춰 하드웨어를 산정하고, 소프트웨어 설치와 기동 확인까지 마친 어플라이언스로 납품합니다. 설치 이미지 배포나 평가판은 제공하지 않습니다.</p>
-                <p class="en-only">YIYOL sizes the hardware to your site (camera count, retention period, analytics workload) and delivers it as an appliance with the software installed and start-up checked. We do not distribute an installer image or offer a trial.</p>
+                <p class="ko-only">두 가지로 공급합니다. NOX-A08 시리즈는 YIYOL이 현장 조건(카메라 수, 보존 기간, 분석 작업)에 맞춰 하드웨어를 산정하고, 소프트웨어 설치와 기동 확인까지 마친 어플라이언스로 납품합니다. NOX NVR Software는 준비한 서버에 설치하는 소프트웨어 패키지입니다. 평가판은 제공하지 않습니다.</p>
+                <p class="en-only">In two ways. For the NOX-A08 Series, YIYOL sizes the hardware to your site (camera count, retention period, analytics workload) and delivers it as an appliance with the software installed and start-up checked. NOX NVR Software is a software package for a server you provide. We do not offer a trial.</p>
               </details>
               <details class="sv-faq-item">
-                <summary><span class="ko-only">가지고 있는 서버에 직접 설치해서 쓸 수 있나요?</span><span class="en-only">Can I install NOX on a server I already have?</span></summary>
-                <p class="ko-only">아니요. 설치 이미지를 배포하지 않으며, YIYOL이 설치·검증한 어플라이언스로만 공급합니다. 하드웨어 제조사가 자사 장비에 NOX를 탑재하는 경우는 OEM·파트너십으로 상담해 주세요.</p>
-                <p class="en-only">No. We do not distribute an installer image; NOX is supplied only as an appliance YIYOL has installed and verified. Hardware makers who want to build NOX into their own equipment can talk to us about OEM and partnership.</p>
+                <summary><span class="ko-only">가지고 있는 서버에 설치해서 쓸 수 있나요?</span><span class="en-only">Can I install NOX on a server I already have?</span></summary>
+                <p class="ko-only">NOX NVR Software 패키지를 선택하면 됩니다. 32·64·128채널 라이선스가 있으며, 서버가 채널별 권장 사양을 충족해야 합니다. 하드웨어 제조사가 자사 장비에 NOX를 탑재하는 경우는 OEM·파트너십으로 상담해 주세요.</p>
+                <p class="en-only">Yes, with the NOX NVR Software package. It is licensed for 32, 64 or 128 channels, and the server should meet the recommended specifications for the channel count. Hardware makers who want to build NOX into their own equipment can talk to us about OEM and partnership.</p>
               </details>
             </div>
           </div>
@@ -422,6 +422,7 @@
         <div class="sv-wrap">
           <h2 class="pd-related-title"><span class="ko-only">다른 NOX 제품</span><span class="en-only">Other NOX products</span></h2>
           <ul class="pd-related">
+            <li><a href="../nvr-software/"><span class="yl-label">Software · 32CH · 64CH · 128CH</span><strong>NOX NVR Software</strong></a></li>
             <li><a href="../relay/"><span class="yl-label">Media Relay Appliance</span><strong><span class="ko-only">NOX 릴레이 서버</span><span class="en-only">NOX Relay Server</span></strong></a></li>
             <li><a href="../export/"><span class="yl-label">Video Redaction Server</span><strong><span class="ko-only">NOX 반출 서버</span><span class="en-only">NOX Export Server</span></strong></a></li>
             <li><a href="../mobile/"><span class="yl-label">Android · iOS</span><strong><span class="ko-only">NOX 모바일</span><span class="en-only">NOX Mobile</span></strong></a></li>

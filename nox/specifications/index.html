@@ -716,8 +716,8 @@
           <span class="section-number">01</span>
           <span class="ko-only">시스템 요구사양</span><span class="en-only">System Requirements</span>
         </h2>
-        <p class="spec-section-desc ko-only">NOX 어플라이언스의 하드웨어·운영체제 기준입니다. NOX는 YIYOL이 이 기준 이상의 하드웨어에 설치·검증한 어플라이언스로 공급하며, 실제 사양은 채널 수와 보존 기간에 맞춰 산정합니다.</p>
-        <p class="spec-section-desc en-only">Hardware and OS baseline for the NOX appliance. YIYOL supplies NOX installed and verified on hardware that meets this baseline, sized to your channel count and retention period.</p>
+        <p class="spec-section-desc ko-only">NOX NVR Software를 설치할 서버의 하드웨어·운영체제 기준입니다. 실제 사양은 채널 수, 화질, 보존 기간에 맞춰 정합니다. NOX-A08 어플라이언스의 사양은 <a href="/products/nox-a08/#specs">제품 페이지</a>에서 확인할 수 있습니다.</p>
+        <p class="spec-section-desc en-only">Hardware and OS baseline for a server running NOX NVR Software. Size the actual server to your channel count, image quality and retention period. For the NOX-A08 appliances, see the <a href="/en/products/nox-a08/#specs">product page</a>.</p>
 
         <div class="subsection">
           <h3 class="subsection-title ko-only">최소 사양</h3>
@@ -741,32 +741,19 @@
           <h3 class="subsection-title en-only">Recommended</h3>
           <div class="table-wrapper">
             <table>
-              <thead><tr><th><span class="ko-only">항목</span><span class="en-only">Item</span></th><th><span class="ko-only">사양</span><span class="en-only">Spec</span></th></tr></thead>
+              <thead><tr><th><span class="ko-only">항목</span><span class="en-only">Item</span></th><th><span class="ko-only">32채널</span><span class="en-only">32 Channels</span></th><th><span class="ko-only">64채널</span><span class="en-only">64 Channels</span></th><th><span class="ko-only">128채널</span><span class="en-only">128 Channels</span></th></tr></thead>
               <tbody>
-                <tr><td>CPU</td><td><span class="ko-only">8 Core 이상 (x86_64)</span><span class="en-only">8 Core+ (x86_64)</span></td></tr>
-                <tr><td>RAM</td><td><span class="ko-only">16 GB 이상</span><span class="en-only">16 GB+</span></td></tr>
-                <tr><td><span class="ko-only">저장소</span><span class="en-only">Storage</span></td><td><span class="ko-only">SSD 500 GB 이상</span><span class="en-only">SSD 500 GB+</span></td></tr>
-                <tr><td><span class="ko-only">네트워크</span><span class="en-only">Network</span></td><td>10 Gbps</td></tr>
-                <tr><td>OS</td><td>Ubuntu 24.04 LTS</td></tr>
+                <tr><td>CPU</td><td><span class="ko-only">4 Core 이상 (x86_64)</span><span class="en-only">4 Core+ (x86_64)</span></td><td><span class="ko-only">8 Core 이상 (x86_64)</span><span class="en-only">8 Core+ (x86_64)</span></td><td><span class="ko-only">16 Core 이상 (x86_64)</span><span class="en-only">16 Core+ (x86_64)</span></td></tr>
+                <tr><td>RAM</td><td><span class="ko-only">16 GB 이상</span><span class="en-only">16 GB+</span></td><td><span class="ko-only">32 GB 이상</span><span class="en-only">32 GB+</span></td><td><span class="ko-only">64 GB 이상</span><span class="en-only">64 GB+</span></td></tr>
+                <tr><td><span class="ko-only">OS 디스크</span><span class="en-only">OS disk</span></td><td><span class="ko-only">SSD 100 GB 이상</span><span class="en-only">SSD 100 GB+</span></td><td><span class="ko-only">SSD 128 GB 이상</span><span class="en-only">SSD 128 GB+</span></td><td><span class="ko-only">SSD 256 GB 이상</span><span class="en-only">SSD 256 GB+</span></td></tr>
+                <tr><td><span class="ko-only">녹화 저장소 (RAID 구성)</span><span class="en-only">Recording storage (RAID)</span></td><td><span class="ko-only">약 42 TB</span><span class="en-only">About 42 TB</span></td><td><span class="ko-only">약 83 TB</span><span class="en-only">About 83 TB</span></td><td><span class="ko-only">약 166 TB</span><span class="en-only">About 166 TB</span></td></tr>
+                <tr><td><span class="ko-only">네트워크</span><span class="en-only">Network</span></td><td>1 Gbps</td><td>2.5 Gbps</td><td>5 Gbps</td></tr>
+                <tr><td>OS</td><td>Ubuntu 24.04 LTS</td><td>Ubuntu 24.04 LTS</td><td>Ubuntu 24.04 LTS</td></tr>
               </tbody>
             </table>
           </div>
-        </div>
-
-        <div class="subsection">
-          <h3 class="subsection-title ko-only">대규모 환경 (64채널 이상)</h3>
-          <h3 class="subsection-title en-only">Large Scale (64+ Channels)</h3>
-          <div class="table-wrapper">
-            <table>
-              <thead><tr><th><span class="ko-only">항목</span><span class="en-only">Item</span></th><th><span class="ko-only">사양</span><span class="en-only">Spec</span></th></tr></thead>
-              <tbody>
-                <tr><td>CPU</td><td><span class="ko-only">16 Core 이상</span><span class="en-only">16 Core+</span></td></tr>
-                <tr><td>RAM</td><td><span class="ko-only">32 GB 이상</span><span class="en-only">32 GB+</span></td></tr>
-                <tr><td><span class="ko-only">저장소</span><span class="en-only">Storage</span></td><td><span class="ko-only">RAID 구성 SSD/HDD</span><span class="en-only">RAID SSD/HDD</span></td></tr>
-                <tr><td><span class="ko-only">네트워크</span><span class="en-only">Network</span></td><td><span class="ko-only">10 Gbps 이상</span><span class="en-only">10 Gbps+</span></td></tr>
-              </tbody>
-            </table>
-          </div>
+          <p class="ko-only">녹화 저장소는 채널당 평균 4 Mbps(1080p H.264), 30일 보존 기준입니다.</p>
+          <p class="en-only">Recording storage assumes an average of 4 Mbps per channel (1080p H.264) and 30 days of retention.</p>
         </div>
       </section>
 
