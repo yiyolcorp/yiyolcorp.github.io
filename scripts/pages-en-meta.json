@@ -236,7 +236,7 @@
   },
   "products/nvr-software/index.html": {
     "title": "NOX NVR Software — 32, 64 and 128-Channel NVR Package | YIYOL",
-    "description": "NOX NVR Software is an NVR software package for your own x86_64 server. Choose a 32, 64 or 128-channel license and use recording, search, AI detection and encrypted backup from a web browser. See key features, recommended server specifications and the PDF brochure.",
+    "description": "NOX NVR Software is an NVR software package you install on your own x86_64 server. Choose a 32, 64 or 128-channel license and use recording, search, AI detection and encrypted backup from a web browser. See key features, recommended server specifications and the PDF brochure.",
     "keywords": [
       "NOX NVR Software",
       "NVR software",
@@ -285,7 +285,7 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "NOX NVR Software",
-        "description": "NOX NVR Software is an NVR software package for your own x86_64 server. Choose a 32, 64 or 128-channel license and use recording, search, AI detection and encrypted backup from a web browser. See key features, recommended server specifications and the PDF brochure.",
+        "description": "NOX NVR Software is an NVR software package you install on your own x86_64 server. Choose a 32, 64 or 128-channel license and use recording, search, AI detection and encrypted backup from a web browser. See key features, recommended server specifications and the PDF brochure.",
         "url": "https://yiyol.com/en/products/nvr-software/",
         "image": "https://yiyol.com/img/nox-nvr-software/package.jpg",
         "applicationCategory": "BusinessApplication",
