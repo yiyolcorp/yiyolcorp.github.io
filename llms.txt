@@ -37,7 +37,8 @@
 - [요청형 맞춤 자동화](https://yiyol.com/solutions/#custom): "어떤 상황이 문제인가 / 지금 어떤 데이터가 있는가 / 그때 무엇이 일어나야 하는가" 세 가지만 알려주면 나머지는 YIYOL이 설계·구축.
 
 ## 제품 ([전체](https://yiyol.com/products/))
-- [NOX NVR](https://yiyol.com/products/) (이전 표기 NOX NVR/VMS): 영상을 받아 저장하고 관리하는 NVR·VMS 어플라이언스(하드웨어 일체형). 녹화·보존 정책·시점 검색(NVR), 다지점 통합 뷰·WebRTC/WHIP 저지연 관제·사용자 권한(VMS), AI 영상 분석을 장비 한 대가 담당 — 별도 분석 서버가 필요 없음. YIYOL이 하드웨어에 설치·검증한 어플라이언스로 공급(하드웨어 제조사의 장비 탑재 OEM은 별도 파트너십). 설치 이미지 배포·평가판은 제공하지 않음. WebHook·REST API로 ERP·MES·CMMS·그룹웨어·메신저와 양방향 연동. 전 과정 on-prem 수행, 폐쇄망·망분리 환경 지원.
+- [NOX NVR](https://yiyol.com/products/) (이전 표기 NOX NVR/VMS): 영상을 받아 저장하고 관리하는 NVR·VMS. 준비한 서버에 설치하는 소프트웨어 패키지(NOX NVR Software)와 하드웨어 일체형 어플라이언스(NOX-A08 시리즈)로 공급. 녹화·보존 정책·시점 검색(NVR), 다지점 통합 뷰·WebRTC/WHIP 저지연 관제·사용자 권한(VMS), AI 영상 분석을 장비 한 대가 담당 — 별도 분석 서버가 필요 없음. 하드웨어 제조사의 장비 탑재 OEM은 별도 파트너십. 평가판은 제공하지 않음. WebHook·REST API로 ERP·MES·CMMS·그룹웨어·메신저와 양방향 연동. 전 과정 on-prem 수행, 폐쇄망·망분리 환경 지원.
+  - **소프트웨어 패키지**: [NOX NVR Software](https://yiyol.com/products/nvr-software/) — 32·64·128채널 라이선스, Standard 또는 Enterprise 에디션. x86_64 서버, Ubuntu 24.04 LTS. 권장 서버: 32채널 4 Core·RAM 16 GB, 64채널 8 Core·32 GB, 128채널 16 Core·64 GB 이상. [브로셔 PDF](https://yiyol.com/assets/docs/nox-nvr-software-brochure.pdf).
   - **어플라이언스 라인업**: [NOX-A08 시리즈](https://yiyol.com/products/nox-a08/) — NOX-A08032(IP 카메라 32채널), NOX-A08064(64채널). 시리즈 페이지에 두 모델을 한 표로 비교한 사양과 에디션 비교가 있음. 공통 2U 랙마운트, 8베이 SATA HDD(최대 240TB, HDD 별도 견적), 4K DisplayPort 1개 + 4K HDMI 1개, 2.5GbE LAN 2개, 2년 무상 보증. 모델마다 Standard 또는 Enterprise 에디션.
   - **에디션**: Standard — 녹화·재생, 실시간 AI 분석·LPR, 이벤트 룰·자동 액션, 백업·비식별 반출, ONVIF 서버·외부 API 키, E-map·원격 지원. Enterprise — Standard 전부 + 페더레이션, n:1 페일오버, AI 검색(자연어 영상 검색), AI 채팅, AI 에이전트(MCP), VLM 기능, 관제 Workspace. Standard 에도 관제 Workspace·VLM·MCP 는 개별 추가 가능.
   - **AI 영상 분석**: 침입·라인 통과·쓰러짐·보호구 미착용·방치물 등을 선언적 룰로 검출하고, 규칙으로 판정이 어려운 장면은 VLM 이 재판독. 모델 재학습 없이 문장으로 시나리오 추가. 번호판 인식(LPR), 이벤트 기반 자동 액션(WebHook·이메일·이벤트 녹화). VLM 은 온프레미스 구동 가능.
@@ -46,9 +47,9 @@
   - **운영**: 도면 기반 배치도(E-map), 규칙 기반 이벤트 팝업과 알람 모니터 창, 멀티 모니터 창 역할 분리, 브라우저만으로 전 기능 사용(전용 클라이언트 설치 불필요), 스마트폰을 WebRTC WHIP 카메라로 사용, NOX 자체가 ONVIF 장비로 동작해 상위 VMS 편입 가능.
   - **보안·반출**: 영상 백업 시 얼굴·인물·번호판 자동 비식별화, AES-256-GCM 암호화와 무결성 검증, 역할 기반 권한과 리소스 그룹, 감사 로그.
   - **자료 요청**: 제품 소개서·기능 상세·규격서는 [자료 요청 폼](https://forms.gle/bJ8oRfSpPoFPyTZy9)으로 신청하면 메일로 발송.
-  - **도입 방식** ([안내](https://yiyol.com/products/nox-a08/#buy)): 도입 문의 후 견적·계약을 거쳐 YIYOL이 설치·검증한 어플라이언스로 공급. 개인·매장 셀프서비스 구독(nox.yiyol.com)은 종료.
+  - **도입 방식** ([안내](https://yiyol.com/products/nox-a08/#buy)): 도입 문의 후 견적·계약을 거쳐 YIYOL이 설치·검증한 어플라이언스 또는 소프트웨어 패키지로 공급. 개인·매장 셀프서비스 구독(nox.yiyol.com)은 종료.
     - 기업·기관·폐쇄망: NOX-A08032·NOX-A08064 어플라이언스, Standard 또는 Enterprise 에디션. [도입 문의](https://yiyol.com/contact/).
-  - **공급 절차** ([FAQ](https://yiyol.com/products/nox-a08/#delivery-faq)): 설치 이미지(ISO) 배포와 평가판은 제공하지 않음. 고객이 가진 서버에 직접 설치하는 방식도 지원하지 않음.
+  - **공급 절차** ([FAQ](https://yiyol.com/products/nox-a08/#delivery-faq)): 평가판은 제공하지 않음. 고객이 가진 서버에 설치하려면 NOX NVR Software 패키지를 선택. 아래는 어플라이언스 공급 절차.
     1. [도입 문의](https://yiyol.com/contact/?type=platform)로 카메라 수·보존 기간·분석 기능·폐쇄망 여부를 알리면 장비 사양과 견적을 회신.
     2. 계약 후 YIYOL이 하드웨어에 소프트웨어 설치·기동 확인까지 마쳐 출고.
     3. 현장은 전원·네트워크 연결 후 카메라 등록.
@@ -116,7 +117,8 @@ NOX NVR/VMS의 REST API 를 공개 문서로 제공합니다. 서비스 15개 ·
 English editions of the main pages, each at its own URL (/en/). Korean originals are at the same path without /en/.
 
 - [NOX NVR/VMS Appliances and AI Automation | YIYOL](https://yiyol.com/en/) — YIYOL builds two things: NOX NVR/VMS, appliances that record and manage video, and AI automation, system integration and site-specific features built on NOX. Video and data always stay on your own hardware (on-prem).
-- [NOX Products — NVR Appliances and Video Servers | YIYOL](https://yiyol.com/en/products/) — NOX NVR puts recording (NVR), unified monitoring (VMS) and AI video analytics in one appliance, alongside NOX Relay Server, Export Server and Mobile. NOX NVR ships on the 32-channel NOX-A08032 and 64-channel NOX-A08064 appliances, in Standard or Enterprise editions. Video stays on-prem.
+- [NOX NVR Software — 32, 64 and 128-Channel NVR Package | YIYOL](https://yiyol.com/en/products/nvr-software/) — NOX NVR Software is an NVR software package for your own x86_64 server. Choose a 32, 64 or 128-channel license and use recording, search, AI detection and encrypted backup from a web browser. See key features, recommended server specifications and the PDF brochure.
+- [NOX Products — NVR Software, Appliances and Video Servers | YIYOL](https://yiyol.com/en/products/) — NOX NVR brings together recording (NVR), unified monitoring (VMS) and AI video analytics, alongside NOX Relay Server, Export Server and Mobile. It comes as NOX NVR Software for your own server (32, 64 or 128 channels) or as a NOX-A08 Series appliance (32 or 64 channels). Video stays on-prem.
 - [Services — CCTV Redaction and Contract Development | YIYOL](https://yiyol.com/en/services/) — YIYOL services: CCTV redaction that masks everyone except the people and vehicles you choose, and contract development on NOX NVR/VMS covering AI analytics, system integration, site-specific UI and OEM.
 - [AI Solutions — From Process Anomaly Detection to Automated Follow-up | YIYOL](https://yiyol.com/en/solutions/) — Process anomaly detection and response, unstructured sensor data analysis, video-based safety and security automation, and custom automation. AI judges and carries out follow-up actions on the video and data NOX NVR/VMS stores and manages.
 - [About YIYOL — NOX NVR/VMS and the AI Automation Built on It](https://yiyol.com/en/company/) — YIYOL builds two things: NOX NVR/VMS, which records and manages video, and automation solutions in which AI judges and carries out follow-up actions on top of it. We develop both ourselves, and data stays on the customer's hardware.

@@ -37,7 +37,8 @@
     "민원인 영상 요청 처리 예 — ① 올린 원본에는 민원인, 지나가던 사람, 다른 차량 번호판이 모두 보인다. ② 검수 화면에서 서버가 찾은 대상에 박스가 쳐지고, 민원인은 남김으로 바꾼다. ③ 결과 영상에서는 지나가던 사람의 얼굴과 번호판이 가려지고 민원인만 보인다. 결과는 비밀번호를 건 암호화 파일로 내보내고, 처리 증명서와 관리대장 기록이 함께 남는다": "Handling a requester's video request — ① the uploaded original shows the requester, a passer-by and another vehicle's license plate. ② On the review screen the server boxes the targets it found, and the requester is set to keep. ③ In the result, the passer-by's face and the plate are masked and only the requester is visible. The result is exported as a password-protected encrypted file, with a processing certificate and an access log entry.",
     "NOX-A08 어플라이언스 — 전면에 SATA 베이 8개를 갖춘 2U 랙마운트 장비": "NOX-A08 appliance — a 2U rackmount unit with eight SATA bays on the front",
     "NOX 반출 서버 처리 흐름 — 올린 영상에서 얼굴·번호판을 찾아 검수한 뒤, 가린 영상을 비밀번호를 건 NOXV 파일로 내보낸다": "NOX Export Server processing flow — faces and plates are found in the uploaded video and reviewed, and the masked video is exported as a password-locked NOXV file",
-    "CCTV 모자이크 전후 — 원본에 보이던 행인의 얼굴과 차량 번호판이 결과 영상에서는 가려지고, 지정한 사람만 그대로 보인다": "Before and after CCTV redaction: the passer-by's face and the vehicle plate are masked in the result, and only the chosen person stays visible"
+    "CCTV 모자이크 전후 — 원본에 보이던 행인의 얼굴과 차량 번호판이 결과 영상에서는 가려지고, 지정한 사람만 그대로 보인다": "Before and after CCTV redaction: the passer-by's face and the vehicle plate are masked in the result, and only the chosen person stays visible",
+    "NOX NVR Software 패키지 박스 — 남색 상자 앞면에 NOX 렌즈 아이콘과 다채널 라이브 화면, 32/64/128CH 표기": "NOX NVR Software package box — a navy box with the NOX lens icon, a multi-channel live view and the 32/64/128CH mark"
   },
   "index.html": {
     "title": "NOX NVR/VMS Appliances and AI Automation | YIYOL",
@@ -139,10 +140,13 @@
     ]
   },
   "products/index.html": {
-    "title": "NOX Products — NVR Appliances and Video Servers | YIYOL",
-    "description": "NOX NVR puts recording (NVR), unified monitoring (VMS) and AI video analytics in one appliance, alongside NOX Relay Server, Export Server and Mobile. NOX NVR ships on the NOX-A08 Series appliances (32-channel NOX-A08032 and 64-channel NOX-A08064), in Standard or Enterprise editions. Video stays on-prem.",
+    "title": "NOX Products — NVR Software, Appliances and Video Servers | YIYOL",
+    "description": "NOX NVR brings together recording (NVR), unified monitoring (VMS) and AI video analytics, alongside NOX Relay Server, Export Server and Mobile. It comes as NOX NVR Software for your own server (32, 64 or 128 channels) or as a NOX-A08 Series appliance (32 or 64 channels). Video stays on-prem.",
     "keywords": [
       "NOX NVR",
+      "NOX NVR Software",
+      "NVR software",
+      "128-channel NVR",
       "VMS",
       "AI NVR",
       "AI video analytics",
@@ -170,7 +174,7 @@
       "rackmount NVR",
       "YIYOL"
     ],
-    "social_description": "Recording, unified monitoring and AI video analytics in one appliance, plus a relay appliance, a video redaction server and a mobile app — all delivered installed and verified.",
+    "social_description": "NOX NVR Software for your own server, NOX-A08 appliances, a media relay server, a video redaction server and a mobile app.",
     "image_alt": "NOX Control Center screen with a four-way live view and recording timeline",
     "ld": [
       {
@@ -199,28 +203,98 @@
           {
             "@type": "ListItem",
             "position": 1,
+            "name": "NOX NVR Software — NVR software package for 32, 64 or 128 channels",
+            "url": "https://yiyol.com/en/products/nvr-software/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
             "name": "NOX-A08 Series — NOX-A08032 (32-channel) and NOX-A08064 (64-channel) NVR appliances (NVR recording and storage, VMS unified monitoring, AI video analytics)",
             "url": "https://yiyol.com/en/products/nox-a08/"
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 3,
             "name": "NOX Relay Server (media relay appliance)",
             "url": "https://yiyol.com/en/products/relay/"
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 4,
             "name": "NOX Export Server (video redaction and encrypted export)",
             "url": "https://yiyol.com/en/products/export/"
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 5,
             "name": "NOX Mobile (Android and iOS)",
             "url": "https://yiyol.com/en/products/mobile/"
           }
         ]
+      }
+    ]
+  },
+  "products/nvr-software/index.html": {
+    "title": "NOX NVR Software — 32, 64 and 128-Channel NVR Package | YIYOL",
+    "description": "NOX NVR Software is an NVR software package for your own x86_64 server. Choose a 32, 64 or 128-channel license and use recording, search, AI detection and encrypted backup from a web browser. See key features, recommended server specifications and the PDF brochure.",
+    "keywords": [
+      "NOX NVR Software",
+      "NVR software",
+      "VMS",
+      "32-channel NVR",
+      "64-channel NVR",
+      "128-channel NVR",
+      "ONVIF",
+      "RTSP",
+      "H.265",
+      "AI video analytics",
+      "license plate recognition",
+      "failover",
+      "Ubuntu 24.04",
+      "on-premises",
+      "YIYOL"
+    ],
+    "social_description": "NVR software licensed for 32, 64 or 128 channels. Key features, recommended server specifications and the PDF brochure.",
+    "image_alt": "NOX NVR Software package box — a navy box with the NOX lens icon, a multi-channel live view and the 32/64/128CH mark",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Products",
+            "item": "https://yiyol.com/en/products/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "NOX NVR Software",
+            "item": "https://yiyol.com/en/products/nvr-software/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "NOX NVR Software",
+        "description": "NOX NVR Software is an NVR software package for your own x86_64 server. Choose a 32, 64 or 128-channel license and use recording, search, AI detection and encrypted backup from a web browser. See key features, recommended server specifications and the PDF brochure.",
+        "url": "https://yiyol.com/en/products/nvr-software/",
+        "image": "https://yiyol.com/img/nox-nvr-software/package.jpg",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Ubuntu 24.04 LTS (x86_64)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "YIYOL",
+          "url": "https://yiyol.com/"
+        }
       }
     ]
   },

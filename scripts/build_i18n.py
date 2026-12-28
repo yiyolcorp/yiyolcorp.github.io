@@ -33,6 +33,7 @@ ATTR_EN = PAGE_META.pop("_attrs", {})
 PAGES = {
     "index.html": "/",
     "products/index.html": "/products/",
+    "products/nvr-software/index.html": "/products/nvr-software/",
     "products/nox-a08/index.html": "/products/nox-a08/",
     "products/relay/index.html": "/products/relay/",
     "products/export/index.html": "/products/export/",
