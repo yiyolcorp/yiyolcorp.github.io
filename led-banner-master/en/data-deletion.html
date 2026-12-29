@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEDream data deletion request</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff4f8,#1f1017);--card:light-dark(#fff,#32202a);--ink:light-dark(#3a1628,#ffeaf2);--muted:light-dark(#80586a,#cfabbb);--hero:light-dark(#e0266a,#57263b);--link:light-dark(#a8124a,#ffc4d8);--soft:light-dark(#ffe0eb,#57263b);--line:light-dark(#f6d9e4,#4b303d);--mark:#ffe66b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",Roboto,"Segoe UI",sans-serif;word-break:keep-all;overflow-wrap:break-word}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+header{background:var(--hero);color:#fff;padding:20px 0 44px}
+nav{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:36px}
+nav a,header a{color:#fff}nav a{display:inline-block;padding:10px 0}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+header p{margin:0;max-width:36em}
+main section{padding:36px 0;border-bottom:1px solid var(--line)}
+main section:last-child{border:0}
+h2{font-size:24px;line-height:1.3;margin:0 0 14px}h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:42em}a{color:var(--link)}
+.how{display:grid;gap:32px;align-items:center}
+ol{margin:0;padding-left:1.4em}ol li{padding-left:6px;margin-bottom:16px}ol li::marker{font-weight:700;color:var(--link)}
+.mail{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0;font-size:14px;line-height:1.7}
+.mail div{border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:12px;color:var(--muted)}
+.mail mark{background:var(--mark);color:#3a2a00;border-radius:5px;padding:2px 6px;font-weight:700}
+.mail code{display:block;margin-top:12px;font:13px/1.8 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;word-break:normal}
+.mail figcaption{margin-top:12px;font-size:13px;color:var(--muted)}
+dl{margin:0;display:grid;gap:18px}dt{font-weight:700}dd{margin:2px 0 0;max-width:42em}
+.note{background:var(--soft);border-radius:18px;padding:20px;margin-top:28px}.note p:last-child{margin:0}
+footer{padding:24px 0 48px;color:var(--muted);font-size:14px}
+@media(min-width:760px){.how{grid-template-columns:1fr 1fr}dl{grid-template-columns:1fr 1fr;gap:24px 40px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><span>LEDream</span><a href="../ko/data-deletion.html" hreflang="ko">한국어</a></nav>
+<h1>LEDream data deletion request</h1>
+<p>LEDream (formerly LED Banner Master) is made by YIYOL. The app has no accounts, so we find and delete your records using a random user ID created by the app.</p>
+</div></header>
+<main class="wrap">
+<section>
+<h2>Send the request from the app</h2>
+<div class="how"><ol>
+<li>In the app, tap Settings &gt; Customer Support to open a new email. The user ID we need to find your records is already filled in.</li>
+<li>Write “Data deletion request” at the top and send it. Please leave the details below it as they are.</li>
+<li>We complete the request within 10 days of receiving it and reply with the result.</li>
+</ol>
+<figure class="mail"><div>To: yiyol@yiyol.com</div><mark>Data deletion request</mark>
+<code>-----<br><mark>User ID: $RCAnonymousID:1a2b3c…</mark><br>OS: Android<br>App Name: LEDream<br>-----</code>
+<figcaption>Example email, with your user ID on the marked line.</figcaption></figure></div>
+<p style="margin-top:20px">If you only want some of it deleted, such as usage statistics or support emails, tell us which.</p>
+<div class="note"><h3>If you already deleted the app</h3>
+<p>Email <a href="mailto:yiyol@yiyol.com?subject=LEDream%20data%20deletion%20request">yiyol@yiyol.com</a>. If you ever bought something, include the order number from your store receipt so we can look for your records.</p>
+<p>Without a user ID or an order number, we may not be able to tell which records are yours. Even then, usage statistics are deleted automatically two months after you last used the app.</p></div>
+</section>
+<section>
+<h2>What we delete when you ask</h2>
+<dl>
+<div><dt>Usage statistics</dt><dd>Screen and feature usage linked to your app installation ID. We ask Google Analytics to delete it. Removal from Google’s servers can take up to two months.</dd></div>
+<div><dt>Purchase verification records</dt><dd>Your user ID and your purchase and subscription history in RevenueCat.</dd></div>
+<div><dt>Support emails</dt><dd>Your email address and our messages. We keep the deletion request itself for one month as a record of the result, then delete it.</dd></div>
+</dl>
+</section>
+<section>
+<h2>What is kept</h2>
+<dl>
+<div><dt>Order and payment records</dt><dd>Kept for five years, as Korean law requires. Apple and Google handle payments, and YIYOL never receives your card number.</dd></div>
+<div><dt>Combined statistics</dt><dd>Totals such as the number of daily users, which cannot be traced to a person.</dd></div>
+</dl>
+</section>
+<section>
+<h2>What you can delete yourself</h2>
+<dl>
+<div><dt>Banners, added photos and videos, nickname and credits</dt><dd>These are stored only on your device, not on YIYOL servers. Deleting the app deletes them, and this can’t be undone. If device backup is on, a copy may remain in your iCloud or Google backup. Photos and videos you saved to your album stay there.</dd></div>
+<div><dt>Advertising ID</dt><dd>On Android, delete it in Settings &gt; Privacy &gt; Ads. On some devices it is in Settings &gt; Google &gt; Ads. On iPhone, turn off LEDream in Settings &gt; Privacy &amp; Security &gt; Tracking.</dd></div>
+<div><dt>Records held by ad companies</dt><dd>These companies manage their own records, so YIYOL can’t delete them for you. Please ask each one: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://unity.com/legal/privacy-policy">Unity</a>, <a href="https://liftoff.ai/privacy-policy/">Liftoff</a>, Pangle (<a href="mailto:pangle_support@bytedance.com">pangle_support@bytedance.com</a>).</dd></div>
+<div><dt>Consent to usage statistics (EEA, UK and Switzerland)</dt><dd>You can withdraw it anytime in the app, in Settings &gt; Privacy Options.</dd></div>
+</dl>
+</section>
+<section>
+<h2>Before you send a request</h2>
+<dl>
+<div><dt>Your subscription is not canceled</dt><dd>If you no longer want it, cancel it first in your App Store or Google Play subscriptions.</dd></div>
+<div><dt>Features you bought may lock</dt><dd>Tap Restore Purchase on the subscription screen to get them back. This creates a new purchase verification record.</dd></div>
+<div><dt>Using the app creates new records</dt><dd>To stop that, delete the app after you send the email.</dd></div>
+</dl>
+</section></main>
+<footer class="wrap">YIYOL · yiyol@yiyol.com · <a href="privacy-policy.html">Privacy Policy</a></footer>
+</body>
+</html>
