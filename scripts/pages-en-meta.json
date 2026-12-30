@@ -38,7 +38,8 @@
     "NOX-A08 어플라이언스 — 전면에 SATA 베이 8개를 갖춘 2U 랙마운트 장비": "NOX-A08 appliance — a 2U rackmount unit with eight SATA bays on the front",
     "NOX 반출 서버 처리 흐름 — 올린 영상에서 얼굴·번호판을 찾아 검수한 뒤, 가린 영상을 비밀번호를 건 NOXV 파일로 내보낸다": "NOX Export Server processing flow — faces and plates are found in the uploaded video and reviewed, and the masked video is exported as a password-locked NOXV file",
     "CCTV 모자이크 전후 — 원본에 보이던 행인의 얼굴과 차량 번호판이 결과 영상에서는 가려지고, 지정한 사람만 그대로 보인다": "Before and after CCTV redaction: the passer-by's face and the vehicle plate are masked in the result, and only the chosen person stays visible",
-    "NOX NVR Software 패키지 박스 — 남색 상자 앞면에 NOX 렌즈 아이콘과 다채널 라이브 화면, 32/64/128CH 표기": "NOX NVR Software package box — a navy box with the NOX lens icon, a multi-channel live view and the 32/64/128CH mark"
+    "NOX NVR Software 패키지 박스 — 남색 상자 앞면에 NOX 렌즈 아이콘과 다채널 라이브 화면, 32/64/128CH 표기": "NOX NVR Software package box — a navy box with the NOX lens icon, a multi-channel live view and the 32/64/128CH mark",
+    "NOX 릴레이 서버 어플라이언스 — 2U 랙마운트 장비": "NOX Relay Server appliance — a 2U rackmount unit"
   },
   "index.html": {
     "title": "NOX NVR/VMS Appliances and AI Automation | YIYOL",

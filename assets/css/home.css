@@ -852,3 +852,6 @@ body.yl .yl-notice:focus-visible { outline: none; }
   .yl-notice[open],
   .yl-notice[open]::backdrop { animation: yl-notice-fade var(--dur-fast) linear; }
 }
+/* 패키지 상자 사진은 흰 배경이라 곱하기 혼합으로 카드 바탕에 녹이고, 상자가 작아 보이지 않게 폭을 넘겨 키운다 */
+.yl-card-media--package { padding: 0; }
+.yl-card-media--package img { width: 150%; max-width: none; }
