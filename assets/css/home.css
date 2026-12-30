@@ -131,6 +131,7 @@ body.yl-home .yl-slide-title {
               border-color var(--dur-fast) var(--ease-out),
               color var(--dur-fast) var(--ease-out);
 }
+.yl-slide-actions { display: flex; flex-wrap: wrap; column-gap: var(--space-sm); }
 .yl-slide-btn span[aria-hidden] { transition: transform var(--dur-short) var(--ease-out); }
 .yl-slide-btn:hover { background: var(--color-accent-bright); border-color: var(--color-accent-bright); color: var(--color-graphite); }
 .yl-slide-btn:hover span[aria-hidden] { transform: translateX(3px); }

@@ -124,6 +124,11 @@
    제품 목록 — 제품마다 카드 하나. 카드를 누르면 상세 페이지로 간다.
    ============================================================ */
 .pl-section { padding-top: 0; }
+/* 온라인 데모 안내 띠 — 제품 카드 위에 한 줄 */
+.pl-demo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md) var(--space-lg); margin-bottom: var(--space-lg); padding: var(--space-md) var(--space-lg); border: var(--rule-hair) solid var(--color-accent-hair); border-radius: var(--radius-card); background: var(--color-paper); }
+.pl-demo > div { flex: 1 1 22rem; }
+.pl-demo h2 { font-size: var(--text-lg); font-weight: 600; color: var(--color-ink); }
+.pl-demo p { margin-top: var(--space-3xs); font-size: var(--text-base); line-height: 1.6; color: var(--color-ink-2); }
 /* 제품 카드는 모두 같은 크기로 두 열에 놓는다 */
 .pl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg); margin: 0; padding: 0; list-style: none; }
 .pl-grid > li { display: flex; }
