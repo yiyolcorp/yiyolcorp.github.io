@@ -42,6 +42,7 @@ PAGES = {
     "solutions/index.html": "/solutions/",
     "company/index.html": "/company/",
     "contact/index.html": "/contact/",
+    "pricing/index.html": "/pricing/",
 }
 SPLIT_PATHS = set(PAGES.values())
 

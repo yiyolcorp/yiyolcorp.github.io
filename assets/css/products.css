@@ -302,3 +302,11 @@
 .pd-spec4 thead th{font-family:inherit;font-size:var(--text-base);font-weight:700;letter-spacing:0;text-transform:none;color:var(--color-ink);padding-top:var(--space-sm);padding-bottom:var(--space-sm)}
 /* 히어로에 사진이 없으면 본문이 한 열을 다 쓴다 */
 .pd-hero-grid:has(> :only-child){grid-template-columns:minmax(0,1fr)}
+
+/* ============================================================
+   가격 안내(/pricing/) — 제품별 표는 글이 긴 칸이라 왼쪽 정렬·균등 폭으로 둔다
+   ============================================================ */
+.pr-table .ed-table thead th:not(:first-child), .pr-table .ed-table td { width: 26%; text-align: left; }
+.pr-table .ed-table tbody th { width: 22%; }
+.pr-table .ed-table a, .pd-sec .pd-lede a { color: var(--color-accent); border-bottom: var(--rule-hair) solid var(--color-accent-hair); }
+@media (max-width: 760px) { .pr-table { overflow-x: auto; } .pr-table .ed-table { min-width: 40rem; } }

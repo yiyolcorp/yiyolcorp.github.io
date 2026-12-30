@@ -936,5 +936,43 @@
         }
       }
     ]
+  },
+  "pricing/index.html": {
+    "title": "NOX NVR Pricing — Quoted by Channel Count and Edition | YIYOL",
+    "description": "How NOX NVR Software and the NOX-A08 are priced. The price depends on the channel count (32, 64 or 128), the edition (Standard or Enterprise) and the number of units, and is provided as a quote for your configuration. See what a quote needs, how to request one and how to try NOX NVR before you buy.",
+    "keywords": [
+      "NOX NVR pricing",
+      "NVR software price",
+      "NVR quote",
+      "NVR license",
+      "32-channel NVR",
+      "64-channel NVR",
+      "128-channel NVR",
+      "NOX NVR Software",
+      "NOX-A08",
+      "YIYOL"
+    ],
+    "social_description": "NOX NVR is priced by channel count and edition. What a quote needs and how to request one.",
+    "ld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://yiyol.com/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://yiyol.com/en/pricing/"
+          }
+        ]
+      },
+      "faq-from-body"
+    ]
   }
 }

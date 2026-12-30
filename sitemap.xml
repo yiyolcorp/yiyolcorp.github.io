@@ -81,6 +81,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/products/"/>
   </url>
   <url>
+    <loc>https://yiyol.com/pricing/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yiyol.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/pricing/"/>
+  </url>
+  <url>
+    <loc>https://yiyol.com/en/pricing/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yiyol.com/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yiyol.com/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yiyol.com/pricing/"/>
+  </url>
+  <url>
     <loc>https://yiyol.com/products/nvr-software/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
