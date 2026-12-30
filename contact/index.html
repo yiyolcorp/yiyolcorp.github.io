@@ -105,7 +105,7 @@
     />
     <link rel="stylesheet" href="../assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="../assets/css/site.css?v=3" />
-    <link rel="stylesheet" href="../assets/css/page.css?v=12" />
+    <link rel="stylesheet" href="../assets/css/page.css?v=15" />
   </head>
   <body class="yl">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -146,21 +146,31 @@
     <!-- Sub-navigation -->
     <nav class="sv-subnav" aria-label="Contact sub navigation">
       <div class="sv-subnav-inner">
-        <button class="sv-subnav-tab" data-tab="inquiry"><span class="ko-only">상담 문의</span></button>
+        <button class="sv-subnav-tab" data-tab="product"><span class="ko-only">제품 도입</span></button>
+        <button class="sv-subnav-tab" data-tab="loan"><span class="ko-only">평가 장비 대여</span></button>
+        <button class="sv-subnav-tab" data-tab="quote"><span class="ko-only">견적 · 자료</span></button>
+        <button class="sv-subnav-tab" data-tab="dev"><span class="ko-only">개발 · 파트너십</span></button>
         <button class="sv-subnav-tab" data-tab="location"><span class="ko-only">오시는 길</span></button>
       </div>
     </nav>
 
     <main id="main-content">
 
-      <!-- Inquiry -->
-      <section class="sv-tabpanel sv-section" data-tab="inquiry">
+      <!-- Inquiry — 문의 탭 네 개(제품 도입·평가 장비 대여·견적·자료·개발·파트너십)가 폼 하나를 같이 쓴다.
+           탭에 따라 제목·문의 유형 목록·입력 칸이 바뀐다(data-when 에 보일 탭을 적는다). -->
+      <section class="sv-tabpanel sv-section" id="inquiryPanel" data-tab="product loan quote dev">
         <div class="sv-wrap">
           <div class="sv-head">
             <div class="sv-eyebrow">Inquiry</div>
-            <h2 class="ko-only">문의하기</h2>
+            <h2 class="ko-only"><span data-when="product">제품 도입 문의</span><span data-when="loan" hidden>평가 장비 대여 신청</span><span data-when="quote" hidden>견적 · 자료 요청</span><span data-when="dev" hidden>개발 용역 · 파트너십 문의</span></h2>
             
-            <p class="ko-only">제품 도입, 개발 용역, 파트너십, 견적 등 어떤 내용이든 편하게 남겨 주세요. 아래 항목을 작성해 보내 주시면 바로 접수되며, 검토 후 입력하신 이메일로 회신드립니다.</p>
+            <p class="ko-only" data-when="product">NOX NVR Software, NOX NVR, 릴레이 서버, 반출 서버의 도입을 검토하고 계시면 궁금한 점을 남겨 주세요. 접수 후 입력하신 이메일로 회신드립니다.</p>
+            
+            <p class="ko-only" data-when="loan" hidden>NOX NVR이 설치된 평가용 장비를 빌려 드립니다. 아래 항목을 보내 주시면 바로 접수되며, 대여 일정과 조건을 입력하신 이메일로 안내드립니다.</p>
+            
+            <p class="ko-only" data-when="quote" hidden>견적이 필요하거나 제품 소개서·기능 상세·규격서를 받고 싶으시면 아래 항목을 보내 주세요. 입력하신 이메일로 보내 드립니다.</p>
+            
+            <p class="ko-only" data-when="dev" hidden>NOX 위에 올리는 맞춤 개발, 외부 시스템 연동, 장비 탑재(OEM)와 유통 파트너십을 상담합니다. 접수 후 입력하신 이메일로 회신드립니다.</p>
             
           </div>
 
@@ -189,37 +199,75 @@
               </div>
             </div>
 
-            <div class="sv-field">
-              <label for="f-type"><span class="ko-only">문의 유형</span></label>
+            <div class="sv-field" id="typeField">
+              <label for="f-type"><span data-when="product"><span class="ko-only">문의할 제품</span></span><span data-when="quote" hidden><span class="ko-only">요청 종류</span></span><span data-when="dev" hidden><span class="ko-only">상담 종류</span></span></label>
               <select id="f-type" name="type">
-                <option value="platform" data-ko="제품 문의 (NOX NVR/VMS · NOX 모바일)" data-en="Products (NOX NVR/VMS / NOX Mobile)">제품 문의 (NOX NVR/VMS · NOX 모바일)</option>
-                <option value="relay" data-ko="NOX 릴레이 서버 도입 상담 (미디어 릴레이 어플라이언스)" data-en="NOX Relay Server (media relay appliance)">NOX 릴레이 서버 도입 상담 (미디어 릴레이 어플라이언스)</option>
-                <option value="redact" data-ko="NOX 반출 서버 도입 상담 (영상 비식별·암호화 반출)" data-en="NOX Export Server (redaction &amp; encrypted export)">NOX 반출 서버 도입 상담 (영상 비식별·암호화 반출)</option>
-                <option value="brochure" data-ko="소개 자료 요청 (제품 소개서 · 기능 상세 · 규격서)" data-en="Product materials (overview, feature list, spec sheet)">소개 자료 요청 (제품 소개서 · 기능 상세 · 규격서)</option>
-                <option value="service" data-ko="개발 용역" data-en="Contract development">개발 용역</option>
-                <option value="oem" data-ko="OEM · 파트너십" data-en="OEM / partnership">OEM · 파트너십</option>
-                <option value="quote" data-ko="견적 · 구매" data-en="Quote / purchase">견적 · 구매</option>
-                <option value="etc" data-ko="기타" data-en="Something else">기타</option>
+                <option value="software" data-cat="product" data-ko="NOX NVR Software" data-en="NOX NVR Software">NOX NVR Software</option>
+                <option value="platform" data-cat="product" data-ko="NOX NVR" data-en="NOX NVR">NOX NVR</option>
+                <option value="relay" data-cat="product" data-ko="NOX 릴레이 서버 (미디어 릴레이 어플라이언스)" data-en="NOX Relay Server (media relay appliance)">NOX 릴레이 서버 (미디어 릴레이 어플라이언스)</option>
+                <option value="redact" data-cat="product" data-ko="NOX 반출 서버 (영상 비식별·암호화 반출)" data-en="NOX Export Server (redaction &amp; encrypted export)">NOX 반출 서버 (영상 비식별·암호화 반출)</option>
+                <option value="etc" data-cat="product" data-ko="기타" data-en="Something else">기타</option>
+                <option value="loan" data-cat="loan" data-ko="평가 장비 대여 신청 (NOX NVR)" data-en="Evaluation unit loan (NOX NVR)">평가 장비 대여 신청 (NOX NVR)</option>
+                <option value="quote" data-cat="quote" data-ko="견적 · 구매" data-en="Quote / purchase">견적 · 구매</option>
+                <option value="brochure" data-cat="quote" data-ko="소개 자료 요청 (제품 소개서 · 기능 상세 · 규격서)" data-en="Product materials (overview, feature list, spec sheet)">소개 자료 요청 (제품 소개서 · 기능 상세 · 규격서)</option>
+                <option value="service" data-cat="dev" data-ko="개발 용역 (맞춤 개발 · 시스템 연동)" data-en="Contract development (custom work, integration)">개발 용역 (맞춤 개발 · 시스템 연동)</option>
+                <option value="oem" data-cat="dev" data-ko="OEM · 파트너십" data-en="OEM / partnership">OEM · 파트너십</option>
               </select>
             </div>
 
 
 
-            <div class="sv-field">
-              <label for="f-problem"><span class="ko-only">문의 내용</span><span class="req">*</span></label>
-              <textarea id="f-problem" name="problem" required></textarea>
-              <div class="sv-field-hint ko-only">예) NOX NVR/VMS 도입을 검토하고 있습니다 / 기존 출입 통제 시스템과 연동이 가능한지 궁금합니다 / 야간에 위험구역에 사람이 들어오면 자동으로 방송하고 싶습니다.</div>
-              
+            <!-- 평가 장비 대여 신청(type=loan)을 고르면 보이는 칸. 대여 기간·비용은 페이지에 적지 않고 신청 뒤 메일로 안내한다 -->
+            <div id="loanFields" hidden>
+              <div class="sv-form-note">
+                <h4 class="ko-only">평가 장비 대여 안내</h4>
+                
+                <ul>
+                  <li><span class="ko-only">NOX NVR이 설치된 평가용 장비를 보내 드립니다. 사무실이나 현장의 카메라에 연결해 직접 써 볼 수 있습니다.</span></li>
+                  <li><span class="ko-only">CCTV 시공사, SI, 유통사 등 사업자를 대상으로 합니다.</span></li>
+                  <li><span class="ko-only">신청하시면 대여 일정과 조건을 입력하신 이메일로 안내드립니다. 장비 수량이 한정되어 순서대로 보내 드립니다.</span></li>
+                </ul>
+              </div>
+              <div class="sv-field">
+                <label for="f-cameras"><span class="ko-only">연결해 볼 카메라 수</span></label>
+                <select id="f-cameras" name="cameras">
+                  <option value="1-4" data-ko="1~4대" data-en="1 to 4">1~4대</option>
+                  <option value="5-16" data-ko="5~16대" data-en="5 to 16">5~16대</option>
+                  <option value="17+" data-ko="17대 이상" data-en="17 or more">17대 이상</option>
+                  <option value="unknown" data-ko="아직 정하지 않음" data-en="Not decided yet">아직 정하지 않음</option>
+                </select>
+              </div>
             </div>
 
             <div class="sv-field">
+              <label for="f-problem"><span data-when="product quote dev"><span class="ko-only">문의 내용</span><span class="req">*</span></span><span data-when="loan" hidden><span class="ko-only">평가하려는 내용</span></span></label>
+              <textarea id="f-problem" name="problem" required></textarea>
+              <div data-when="loan" hidden>
+                <div class="sv-field-hint ko-only">선택 항목입니다. 예) 아파트 단지 녹화기 교체를 검토하고 있습니다 / 사용 중인 카메라와 호환되는지 확인하고 싶습니다.</div>
+                
+              </div>
+              <div data-when="product">
+                <div class="sv-field-hint ko-only">예) NOX NVR 도입을 검토하고 있습니다 / 쓰고 있는 카메라를 그대로 연결할 수 있는지 궁금합니다 / 여러 지점의 영상을 한곳에서 보고 싶습니다.</div>
+                
+              </div>
+              <div data-when="quote" hidden>
+                <div class="sv-field-hint ko-only">예) 64채널 2대 견적을 요청합니다 / 제품 소개서와 규격서를 보내 주세요.</div>
+                
+              </div>
+              <div data-when="dev" hidden>
+                <div class="sv-field-hint ko-only">예) 기존 출입 통제 시스템과 연동하고 싶습니다 / 야간에 위험구역에 사람이 들어오면 자동으로 방송하고 싶습니다 / 자사 장비에 NOX를 탑재하고 싶습니다.</div>
+                
+              </div>
+            </div>
+
+            <div class="sv-field" data-when="product quote dev">
               <label for="f-assets"><span class="ko-only">참고 정보</span></label>
               <textarea id="f-assets" name="assets" style="min-height:110px"></textarea>
               <div class="sv-field-hint ko-only">선택 항목입니다. 현장 규모, 카메라 대수, 사용 중인 NVR·VMS, 연동 대상 시스템 등 참고할 내용이 있으면 적어 주십시오.</div>
               
             </div>
 
-            <div class="sv-form-note">
+            <div class="sv-form-note" data-when="product quote dev">
               <h4 class="ko-only">알려주시면 검토가 빨라지는 항목</h4>
               
               <ul>
@@ -248,7 +296,7 @@
 
             <div class="sv-form-submit">
               <button type="submit" class="sv-btn sv-btn-primary">
-                <span class="ko-only">문의 보내기</span>
+                <span data-when="product quote dev"><span class="ko-only">문의 보내기</span></span><span data-when="loan" hidden><span class="ko-only">대여 신청하기</span></span>
               </button>
             </div>
 
@@ -339,7 +387,7 @@
     </footer>
 
     <script src="../assets/js/i18n.js?v=6"></script>
-    <script src="../assets/js/yiyol-tabs.js?v=2"></script>
+    <script src="../assets/js/yiyol-tabs.js?v=3"></script>
 
     <!-- 문의 접수: Apps Script 웹 앱(scripts/apps-script/contact-form)으로 보내고, 접수되면 감사 페이지로 넘어간다.
          감사 페이지가 GA4·Google Ads 전환을 보낸다. ENDPOINT 가 비었거나 전송에 실패하면 메일 앱으로 보내는 길을 남긴다. -->
@@ -364,6 +412,8 @@
             type: "문의 유형",
             problem: "문의 내용",
             assets: "참고 정보",
+            cameras: "연결해 볼 카메라 수",
+            loanHead: "평가 장비 대여 신청",
             empty: "(미기재)",
             required: "필수 항목을 모두 입력해 주세요.",
             badEmail: "이메일 주소를 확인해 주세요.",
@@ -381,6 +431,8 @@
             type: "Inquiry type",
             problem: "Inquiry",
             assets: "Reference details",
+            cameras: "Cameras to connect",
+            loanHead: "Evaluation unit loan request",
             empty: "(not provided)",
             required: "Please fill in all required fields.",
             badEmail: "Please check your email address.",
@@ -398,7 +450,7 @@
         // 폼의 select 들은 ko/en 두 문구를 data 속성으로 들고 있다. 언어에 맞춰 표시를 바꾼다.
         function syncTypeOptions() {
           var lang = currentLang();
-          form.querySelectorAll("select option").forEach(function (opt) {
+          Array.prototype.slice.call(form.querySelectorAll("select option")).concat(allOptions || []).forEach(function (opt) {
             var text = opt.getAttribute("data-" + lang);
             if (text) opt.textContent = text;
           });
@@ -407,13 +459,56 @@
 
         var params = new URLSearchParams(location.search);
 
-        // 제품 페이지의 「도입 문의」·「자료 요청」 등이 ?type=brochure 처럼 문의 유형을 미리 고른다.
-        var presetType = params.get("type");
-        if (presetType) {
-          var typeEl = document.getElementById("f-type");
-          if (typeEl.querySelector('option[value="' + presetType.replace(/[^a-z]/g, "") + '"]')) {
-            typeEl.value = presetType;
-          }
+        // ── 문의 탭 ─────────────────────────────────────────────
+        // 탭(product·loan·quote·dev)마다 문의 유형 목록과 보이는 칸이 다르다. 유형 option 의 data-cat 이 소속 탭이다.
+        var typeEl = document.getElementById("f-type");
+        var allOptions = Array.prototype.slice.call(typeEl.options);
+        var CATS = ["product", "loan", "quote", "dev"];
+        var category = "";
+
+        function isLoan() { return category === "loan"; }
+
+        function setCategory(cat, presetType) {
+          if (CATS.indexOf(cat) < 0) return;
+          category = cat;
+          // 이 탭의 유형만 목록에 남긴다(option 을 숨기는 방식은 Safari 에서 듣지 않아 다시 채운다).
+          while (typeEl.firstChild) typeEl.removeChild(typeEl.firstChild);
+          var mine = allOptions.filter(function (o) { return o.getAttribute("data-cat") === cat; });
+          mine.forEach(function (o) { typeEl.appendChild(o); });
+          typeEl.value = presetType || mine[0].value;
+          document.getElementById("typeField").hidden = mine.length < 2;
+          document.getElementById("loanFields").hidden = cat !== "loan";
+          document.querySelectorAll("#inquiryPanel [data-when]").forEach(function (el) {
+            el.hidden = el.getAttribute("data-when").split(" ").indexOf(cat) < 0;
+          });
+          document.getElementById("f-problem").required = cat !== "loan";
+          setStatus("", false);
+        }
+
+        // 들어온 주소로 첫 탭을 정한다: ?type=brochure 같은 유형 지정(제품 페이지의 버튼들) → 그 유형의 탭,
+        // 없으면 #loan 같은 탭 해시. 예전 주소 #inquiry 는 첫 탭으로 간다. 탭 표시는 yiyol-tabs.js 가
+        // 해시를 보고 하므로, 유형으로 정한 탭은 해시에 적어 둔다.
+        var presetType = (params.get("type") || "").replace(/[^a-z]/g, "");
+        var presetOpt = allOptions.filter(function (o) { return o.value === presetType; })[0];
+        var hashKey = (location.hash || "").replace("#", "");
+        var startCat = presetOpt ? presetOpt.getAttribute("data-cat") : (CATS.indexOf(hashKey) >= 0 ? hashKey : "product");
+        if (hashKey !== "location" && hashKey !== startCat && history.replaceState) {
+          history.replaceState(null, "", location.pathname + location.search + "#" + startCat);
+        }
+        setCategory(startCat, presetOpt ? presetType : "");
+
+        document.querySelectorAll(".sv-subnav-tab").forEach(function (tab) {
+          tab.addEventListener("click", function () { setCategory(tab.getAttribute("data-tab")); });
+        });
+
+        // 대여 신청은 「문의 내용」이 선택 항목이라, 접수기가 받는 problem 칸에 신청 요약을 채워 보낸다.
+        function problemText() {
+          if (!isLoan()) return val("f-problem");
+          var L = LABELS[currentLang()];
+          var cam = document.getElementById("f-cameras");
+          var lines = [L.loanHead, L.cameras + ": " + cam.options[cam.selectedIndex].textContent];
+          if (val("f-problem")) lines.push("", val("f-problem"));
+          return lines.join("\n");
         }
 
         // i18n.js가 <html lang>을 바꾼 뒤에 동기화해야 한다. 클릭 리스너로는 등록 순서에 따라
@@ -457,7 +552,7 @@
             L.type + ": " + typeLabel(),
             "",
             "── " + L.problem + " ──",
-            val("f-problem"),
+            problemText(),
             "",
             "── " + L.assets + " ──",
             val("f-assets") || L.empty,
@@ -491,7 +586,7 @@
           e.preventDefault();
           var L = LABELS[currentLang()];
 
-          var required = ["f-company", "f-name", "f-email", "f-problem"];
+          var required = isLoan() ? ["f-company", "f-name", "f-email"] : ["f-company", "f-name", "f-email", "f-problem"];
           for (var i = 0; i < required.length; i++) {
             if (!val(required[i])) {
               setStatus(L.required, true);
@@ -524,8 +619,8 @@
             name: val("f-name"),
             email: val("f-email"),
             phone: val("f-phone"),
-            problem: val("f-problem"),
-            assets: val("f-assets"),
+            problem: problemText(),
+            assets: isLoan() ? "" : val("f-assets"),
             website: val("f-website"),
             lang: lang,
             page: location.href,

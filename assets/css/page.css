@@ -595,6 +595,8 @@ a.sv-case-card:hover, a.sv-product-card:hover { background: var(--color-paper-2)
   gap: var(--space-md);
   margin-bottom: var(--space-md);
 }
+/* 문의 유형에 따라 숨기는 칸 — .sv-field 의 display 가 hidden 속성을 덮지 않게 한다 */
+.sv-tabpanel [hidden] { display: none !important; }
 .sv-field { display: flex; flex-direction: column; gap: var(--space-2xs); margin-bottom: var(--space-md); }
 .sv-field label {
   font-family: var(--font-mono);

@@ -106,7 +106,7 @@
     />
     <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="/assets/css/site.css?v=3" />
-    <link rel="stylesheet" href="/assets/css/page.css?v=12" />
+    <link rel="stylesheet" href="/assets/css/page.css?v=15" />
   </head>
   <body class="yl">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -147,22 +147,32 @@
     <!-- Sub-navigation -->
     <nav class="sv-subnav" aria-label="Contact sub navigation">
       <div class="sv-subnav-inner">
-        <button class="sv-subnav-tab" data-tab="inquiry"><span class="en-only">Send an inquiry</span></button>
+        <button class="sv-subnav-tab" data-tab="product"><span class="en-only">Products</span></button>
+        <button class="sv-subnav-tab" data-tab="loan"><span class="en-only">Loan unit</span></button>
+        <button class="sv-subnav-tab" data-tab="quote"><span class="en-only">Quote &amp; materials</span></button>
+        <button class="sv-subnav-tab" data-tab="dev"><span class="en-only">Development &amp; partnership</span></button>
         <button class="sv-subnav-tab" data-tab="location"><span class="en-only">Location</span></button>
       </div>
     </nav>
 
     <main id="main-content">
 
-      <!-- Inquiry -->
-      <section class="sv-tabpanel sv-section" data-tab="inquiry">
+      <!-- Inquiry — 문의 탭 네 개(제품 도입·평가 장비 대여·견적·자료·개발·파트너십)가 폼 하나를 같이 쓴다.
+           탭에 따라 제목·문의 유형 목록·입력 칸이 바뀐다(data-when 에 보일 탭을 적는다). -->
+      <section class="sv-tabpanel sv-section" id="inquiryPanel" data-tab="product loan quote dev">
         <div class="sv-wrap">
           <div class="sv-head">
             <div class="sv-eyebrow">Inquiry</div>
             
-            <h2 class="en-only">Send us an inquiry</h2>
+            <h2 class="en-only"><span data-when="product">Ask about our products</span><span data-when="loan" hidden>Request an evaluation unit</span><span data-when="quote" hidden>Request a quote or materials</span><span data-when="dev" hidden>Development and partnership</span></h2>
             
-            <p class="en-only">Products, contract development, partnerships, quotes: ask us anything. Send the form below and it reaches us right away; we reply to the email address you give.</p>
+            <p class="en-only" data-when="product">Considering NOX NVR Software, NOX NVR, the Relay Server or the Export Server? Tell us what you would like to know and we reply to the email address you give.</p>
+            
+            <p class="en-only" data-when="loan" hidden>We lend you an evaluation unit with NOX NVR installed. Send the form below and it reaches us right away; we email you the loan schedule and terms.</p>
+            
+            <p class="en-only" data-when="quote" hidden>Need a quote, or the product overview, feature list or spec sheet? Send the form below and we email it to you.</p>
+            
+            <p class="en-only" data-when="dev" hidden>Custom development on NOX, integration with other systems, OEM bundling and distribution partnerships. We reply to the email address you give.</p>
           </div>
 
           <form class="sv-form" id="inquiryForm" novalidate>
@@ -190,37 +200,75 @@
               </div>
             </div>
 
-            <div class="sv-field">
-              <label for="f-type"><span class="en-only">Inquiry type</span></label>
+            <div class="sv-field" id="typeField">
+              <label for="f-type"><span data-when="product"><span class="en-only">Product</span></span><span data-when="quote" hidden><span class="en-only">Request</span></span><span data-when="dev" hidden><span class="en-only">Topic</span></span></label>
               <select id="f-type" name="type">
-                <option value="platform" data-ko="제품 문의 (NOX NVR/VMS · NOX 모바일)" data-en="Products (NOX NVR/VMS / NOX Mobile)">Products (NOX NVR/VMS / NOX Mobile)</option>
-                <option value="relay" data-ko="NOX 릴레이 서버 도입 상담 (미디어 릴레이 어플라이언스)" data-en="NOX Relay Server (media relay appliance)">NOX Relay Server (media relay appliance)</option>
-                <option value="redact" data-ko="NOX 반출 서버 도입 상담 (영상 비식별·암호화 반출)" data-en="NOX Export Server (redaction &amp; encrypted export)">NOX Export Server (redaction &amp; encrypted export)</option>
-                <option value="brochure" data-ko="소개 자료 요청 (제품 소개서 · 기능 상세 · 규격서)" data-en="Product materials (overview, feature list, spec sheet)">Product materials (overview, feature list, spec sheet)</option>
-                <option value="service" data-ko="개발 용역" data-en="Contract development">Contract development</option>
-                <option value="oem" data-ko="OEM · 파트너십" data-en="OEM / partnership">OEM / partnership</option>
-                <option value="quote" data-ko="견적 · 구매" data-en="Quote / purchase">Quote / purchase</option>
-                <option value="etc" data-ko="기타" data-en="Something else">Something else</option>
+                <option value="software" data-cat="product" data-ko="NOX NVR Software" data-en="NOX NVR Software">NOX NVR Software</option>
+                <option value="platform" data-cat="product" data-ko="NOX NVR" data-en="NOX NVR">NOX NVR</option>
+                <option value="relay" data-cat="product" data-ko="NOX 릴레이 서버 (미디어 릴레이 어플라이언스)" data-en="NOX Relay Server (media relay appliance)">NOX Relay Server (media relay appliance)</option>
+                <option value="redact" data-cat="product" data-ko="NOX 반출 서버 (영상 비식별·암호화 반출)" data-en="NOX Export Server (redaction &amp; encrypted export)">NOX Export Server (redaction &amp; encrypted export)</option>
+                <option value="etc" data-cat="product" data-ko="기타" data-en="Something else">Something else</option>
+                <option value="loan" data-cat="loan" data-ko="평가 장비 대여 신청 (NOX NVR)" data-en="Evaluation unit loan (NOX NVR)">Evaluation unit loan (NOX NVR)</option>
+                <option value="quote" data-cat="quote" data-ko="견적 · 구매" data-en="Quote / purchase">Quote / purchase</option>
+                <option value="brochure" data-cat="quote" data-ko="소개 자료 요청 (제품 소개서 · 기능 상세 · 규격서)" data-en="Product materials (overview, feature list, spec sheet)">Product materials (overview, feature list, spec sheet)</option>
+                <option value="service" data-cat="dev" data-ko="개발 용역 (맞춤 개발 · 시스템 연동)" data-en="Contract development (custom work, integration)">Contract development (custom work, integration)</option>
+                <option value="oem" data-cat="dev" data-ko="OEM · 파트너십" data-en="OEM / partnership">OEM / partnership</option>
               </select>
             </div>
 
 
 
-            <div class="sv-field">
-              <label for="f-problem"><span class="en-only">Your inquiry</span><span class="req">*</span></label>
-              <textarea id="f-problem" name="problem" required></textarea>
-              
-              <div class="sv-field-hint en-only">e.g. "We are evaluating NOX NVR/VMS" / "Can NOX integrate with our access-control system?" / "Announce automatically when someone enters a restricted zone at night."</div>
+            <!-- 평가 장비 대여 신청(type=loan)을 고르면 보이는 칸. 대여 기간·비용은 페이지에 적지 않고 신청 뒤 메일로 안내한다 -->
+            <div id="loanFields" hidden>
+              <div class="sv-form-note">
+                
+                <h4 class="en-only">About the evaluation unit loan</h4>
+                <ul>
+                  <li><span class="en-only">We send you an evaluation unit with NOX NVR installed, so you can connect your own cameras and try it.</span></li>
+                  <li><span class="en-only">The loan is for businesses such as CCTV installers, system integrators and distributors.</span></li>
+                  <li><span class="en-only">After you apply, we email you the loan schedule and terms. Units are limited and are sent in the order requests arrive.</span></li>
+                </ul>
+              </div>
+              <div class="sv-field">
+                <label for="f-cameras"><span class="en-only">Cameras you plan to connect</span></label>
+                <select id="f-cameras" name="cameras">
+                  <option value="1-4" data-ko="1~4대" data-en="1 to 4">1 to 4</option>
+                  <option value="5-16" data-ko="5~16대" data-en="5 to 16">5 to 16</option>
+                  <option value="17+" data-ko="17대 이상" data-en="17 or more">17 or more</option>
+                  <option value="unknown" data-ko="아직 정하지 않음" data-en="Not decided yet">Not decided yet</option>
+                </select>
+              </div>
             </div>
 
             <div class="sv-field">
+              <label for="f-problem"><span data-when="product quote dev"><span class="en-only">Your inquiry</span><span class="req">*</span></span><span data-when="loan" hidden><span class="en-only">What you want to evaluate</span></span></label>
+              <textarea id="f-problem" name="problem" required></textarea>
+              <div data-when="loan" hidden>
+                
+                <div class="sv-field-hint en-only">Optional. e.g. "We are considering replacing recorders at an apartment complex" / "We want to check compatibility with the cameras we use."</div>
+              </div>
+              <div data-when="product">
+                
+                <div class="sv-field-hint en-only">e.g. "We are evaluating NOX NVR" / "Can we keep the cameras we already have?" / "We want to watch several sites from one place."</div>
+              </div>
+              <div data-when="quote" hidden>
+                
+                <div class="sv-field-hint en-only">e.g. "Please quote two 64-channel units" / "Please send the product overview and spec sheet."</div>
+              </div>
+              <div data-when="dev" hidden>
+                
+                <div class="sv-field-hint en-only">e.g. "Integrate NOX with our access-control system" / "Announce automatically when someone enters a restricted zone at night" / "We want to ship NOX on our own hardware."</div>
+              </div>
+            </div>
+
+            <div class="sv-field" data-when="product quote dev">
               <label for="f-assets"><span class="en-only">Reference details</span></label>
               <textarea id="f-assets" name="assets" style="min-height:110px"></textarea>
               
               <div class="sv-field-hint en-only">Optional. Site scale, camera count, the NVR/VMS you use today, systems to integrate with, or anything else useful.</div>
             </div>
 
-            <div class="sv-form-note">
+            <div class="sv-form-note" data-when="product quote dev">
               
               <h4 class="en-only">Details that speed up our review</h4>
               <ul>
@@ -249,7 +297,7 @@
 
             <div class="sv-form-submit">
               <button type="submit" class="sv-btn sv-btn-primary">
-                <span class="en-only">Send inquiry</span>
+                <span data-when="product quote dev"><span class="en-only">Send inquiry</span></span><span data-when="loan" hidden><span class="en-only">Request a loan unit</span></span>
               </button>
             </div>
 
@@ -340,7 +388,7 @@
     </footer>
 
     <script src="/assets/js/i18n.js?v=6"></script>
-    <script src="/assets/js/yiyol-tabs.js?v=2"></script>
+    <script src="/assets/js/yiyol-tabs.js?v=3"></script>
 
     <!-- 문의 접수: Apps Script 웹 앱(scripts/apps-script/contact-form)으로 보내고, 접수되면 감사 페이지로 넘어간다.
          감사 페이지가 GA4·Google Ads 전환을 보낸다. ENDPOINT 가 비었거나 전송에 실패하면 메일 앱으로 보내는 길을 남긴다. -->
@@ -365,6 +413,8 @@
             type: "문의 유형",
             problem: "문의 내용",
             assets: "참고 정보",
+            cameras: "연결해 볼 카메라 수",
+            loanHead: "평가 장비 대여 신청",
             empty: "(미기재)",
             required: "필수 항목을 모두 입력해 주세요.",
             badEmail: "이메일 주소를 확인해 주세요.",
@@ -382,6 +432,8 @@
             type: "Inquiry type",
             problem: "Inquiry",
             assets: "Reference details",
+            cameras: "Cameras to connect",
+            loanHead: "Evaluation unit loan request",
             empty: "(not provided)",
             required: "Please fill in all required fields.",
             badEmail: "Please check your email address.",
@@ -399,7 +451,7 @@
         // 폼의 select 들은 ko/en 두 문구를 data 속성으로 들고 있다. 언어에 맞춰 표시를 바꾼다.
         function syncTypeOptions() {
           var lang = currentLang();
-          form.querySelectorAll("select option").forEach(function (opt) {
+          Array.prototype.slice.call(form.querySelectorAll("select option")).concat(allOptions || []).forEach(function (opt) {
             var text = opt.getAttribute("data-" + lang);
             if (text) opt.textContent = text;
           });
@@ -408,13 +460,56 @@
 
         var params = new URLSearchParams(location.search);
 
-        // 제품 페이지의 「도입 문의」·「자료 요청」 등이 ?type=brochure 처럼 문의 유형을 미리 고른다.
-        var presetType = params.get("type");
-        if (presetType) {
-          var typeEl = document.getElementById("f-type");
-          if (typeEl.querySelector('option[value="' + presetType.replace(/[^a-z]/g, "") + '"]')) {
-            typeEl.value = presetType;
-          }
+        // ── 문의 탭 ─────────────────────────────────────────────
+        // 탭(product·loan·quote·dev)마다 문의 유형 목록과 보이는 칸이 다르다. 유형 option 의 data-cat 이 소속 탭이다.
+        var typeEl = document.getElementById("f-type");
+        var allOptions = Array.prototype.slice.call(typeEl.options);
+        var CATS = ["product", "loan", "quote", "dev"];
+        var category = "";
+
+        function isLoan() { return category === "loan"; }
+
+        function setCategory(cat, presetType) {
+          if (CATS.indexOf(cat) < 0) return;
+          category = cat;
+          // 이 탭의 유형만 목록에 남긴다(option 을 숨기는 방식은 Safari 에서 듣지 않아 다시 채운다).
+          while (typeEl.firstChild) typeEl.removeChild(typeEl.firstChild);
+          var mine = allOptions.filter(function (o) { return o.getAttribute("data-cat") === cat; });
+          mine.forEach(function (o) { typeEl.appendChild(o); });
+          typeEl.value = presetType || mine[0].value;
+          document.getElementById("typeField").hidden = mine.length < 2;
+          document.getElementById("loanFields").hidden = cat !== "loan";
+          document.querySelectorAll("#inquiryPanel [data-when]").forEach(function (el) {
+            el.hidden = el.getAttribute("data-when").split(" ").indexOf(cat) < 0;
+          });
+          document.getElementById("f-problem").required = cat !== "loan";
+          setStatus("", false);
+        }
+
+        // 들어온 주소로 첫 탭을 정한다: ?type=brochure 같은 유형 지정(제품 페이지의 버튼들) → 그 유형의 탭,
+        // 없으면 #loan 같은 탭 해시. 예전 주소 #inquiry 는 첫 탭으로 간다. 탭 표시는 yiyol-tabs.js 가
+        // 해시를 보고 하므로, 유형으로 정한 탭은 해시에 적어 둔다.
+        var presetType = (params.get("type") || "").replace(/[^a-z]/g, "");
+        var presetOpt = allOptions.filter(function (o) { return o.value === presetType; })[0];
+        var hashKey = (location.hash || "").replace("#", "");
+        var startCat = presetOpt ? presetOpt.getAttribute("data-cat") : (CATS.indexOf(hashKey) >= 0 ? hashKey : "product");
+        if (hashKey !== "location" && hashKey !== startCat && history.replaceState) {
+          history.replaceState(null, "", location.pathname + location.search + "#" + startCat);
+        }
+        setCategory(startCat, presetOpt ? presetType : "");
+
+        document.querySelectorAll(".sv-subnav-tab").forEach(function (tab) {
+          tab.addEventListener("click", function () { setCategory(tab.getAttribute("data-tab")); });
+        });
+
+        // 대여 신청은 「문의 내용」이 선택 항목이라, 접수기가 받는 problem 칸에 신청 요약을 채워 보낸다.
+        function problemText() {
+          if (!isLoan()) return val("f-problem");
+          var L = LABELS[currentLang()];
+          var cam = document.getElementById("f-cameras");
+          var lines = [L.loanHead, L.cameras + ": " + cam.options[cam.selectedIndex].textContent];
+          if (val("f-problem")) lines.push("", val("f-problem"));
+          return lines.join("\n");
         }
 
         // i18n.js가 <html lang>을 바꾼 뒤에 동기화해야 한다. 클릭 리스너로는 등록 순서에 따라
@@ -458,7 +553,7 @@
             L.type + ": " + typeLabel(),
             "",
             "── " + L.problem + " ──",
-            val("f-problem"),
+            problemText(),
             "",
             "── " + L.assets + " ──",
             val("f-assets") || L.empty,
@@ -492,7 +587,7 @@
           e.preventDefault();
           var L = LABELS[currentLang()];
 
-          var required = ["f-company", "f-name", "f-email", "f-problem"];
+          var required = isLoan() ? ["f-company", "f-name", "f-email"] : ["f-company", "f-name", "f-email", "f-problem"];
           for (var i = 0; i < required.length; i++) {
             if (!val(required[i])) {
               setStatus(L.required, true);
@@ -525,8 +620,8 @@
             name: val("f-name"),
             email: val("f-email"),
             phone: val("f-phone"),
-            problem: val("f-problem"),
-            assets: val("f-assets"),
+            problem: problemText(),
+            assets: isLoan() ? "" : val("f-assets"),
             website: val("f-website"),
             lang: lang,
             page: location.href,

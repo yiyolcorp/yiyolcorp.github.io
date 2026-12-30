@@ -11,7 +11,8 @@
       if (on) matched = true;
     });
     panels.forEach(function (p) {
-      p.classList.toggle('active', p.dataset.tab === key);
+      // 패널 하나를 여러 탭이 같이 쓸 수 있다: data-tab="product loan" 처럼 띄어 적는다
+      p.classList.toggle('active', (p.dataset.tab || '').split(' ').indexOf(key) >= 0);
     });
     return matched;
   }
