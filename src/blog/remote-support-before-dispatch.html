@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang-fixed="ko">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKJ4GX2KHS"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CKJ4GX2KHS');
+    gtag('config', 'AW-348183685');
+  </script>
+
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex" data-src-only /><!-- 원본(src/): 직접 색인하지 않는다. make i18n 이 지운다 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일 - YIYOL Blog</title>
+
+  <meta name="description" content="CCTV 유지보수 출동 비용을 직접 계산해 보고, 출동 전에 원격으로 확인할 일과 현장에 가야 하는 일, 고객에게 설명할 접속 조건을 정리했습니다." />
+  <meta name="keywords" content="CCTV 유지보수,출동 비용,NVR 원격 지원,CCTV 설치업체,원격 점검" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://yiyol.com/blog/remote-support-before-dispatch.html" />
+  <meta property="og:title" content="출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일 — YIYOL" />
+  <meta property="og:description" content="CCTV 유지보수 출동 비용을 직접 계산해 보고, 출동 전에 원격으로 확인할 일과 현장에 가야 하는 일, 고객에게 설명할 접속 조건을 정리했습니다." />
+  <meta property="og:image" content="https://yiyol.com/img/og/nox-nvr-software.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일 — YIYOL" />
+  <meta property="og:site_name" content="YIYOL" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="article:published_time" content="2026-12-31" />
+  <meta property="article:modified_time" content="2026-12-31" />
+  <meta property="article:publisher" content="https://yiyol.com/" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일 — YIYOL" />
+  <meta name="twitter:description" content="CCTV 유지보수 출동 비용을 직접 계산해 보고, 출동 전에 원격으로 확인할 일과 현장에 가야 하는 일, 고객에게 설명할 접속 조건을 정리했습니다." />
+  <meta name="twitter:image" content="https://yiyol.com/img/og/nox-nvr-software.jpg" />
+
+  <!-- hreflang:start -->
+  <link rel="alternate" hreflang="ko" href="https://yiyol.com/blog/remote-support-before-dispatch.html" />
+  <link rel="alternate" hreflang="en" href="https://yiyol.com/en/blog/remote-support-before-dispatch.html" />
+  <link rel="alternate" hreflang="x-default" href="https://yiyol.com/blog/remote-support-before-dispatch.html" />
+  <!-- hreflang:end -->
+  <link rel="canonical" href="https://yiyol.com/blog/remote-support-before-dispatch.html" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일",
+  "description": "CCTV 유지보수 출동 비용을 직접 계산해 보고, 출동 전에 원격으로 확인할 일과 현장에 가야 하는 일, 고객에게 설명할 접속 조건을 정리했습니다.",
+  "url": "https://yiyol.com/blog/remote-support-before-dispatch.html",
+  "image": "https://yiyol.com/img/og/nox-nvr-software.jpg",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "author": {
+    "@type": "Organization",
+    "name": "YIYOL",
+    "url": "https://yiyol.com/company/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "YIYOL",
+    "url": "https://yiyol.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://yiyol.com/assets/yiyol-logo.png",
+      "width": 1024,
+      "height": 1024
+    }
+  },
+  "keywords": [
+    "CCTV 유지보수",
+    "출동 비용",
+    "NVR 원격 지원",
+    "CCTV 설치업체",
+    "원격 점검"
+  ],
+  "inLanguage": "ko",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://yiyol.com/blog/remote-support-before-dispatch.html"
+  }
+}
+  </script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "YIYOL",
+      "item": "https://yiyol.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "블로그",
+      "item": "https://yiyol.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일",
+      "item": "https://yiyol.com/blog/remote-support-before-dispatch.html"
+    }
+  ]
+}
+  </script>
+
+  <!-- Fonts & CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
+    <link rel="stylesheet" href="/assets/css/site.css?v=3" />
+    <link rel="stylesheet" href="/assets/css/blog.css?v=4" />
+</head>
+<body class="yl">
+
+  <!-- Header -->
+  <nav class="site-nav" role="navigation" aria-label="Main navigation">
+      <div class="site-nav-inner">
+        <a href="/" class="site-nav-brand">
+          <img class="site-nav-mark" src="/assets/yiyol-mark.png" alt="" width="33" height="24" /><span class="site-nav-logo">YIYOL<span>.</span></span>
+        </a>
+        <div class="site-nav-right">
+          <ul class="site-nav-links">
+            <li><a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a></li>
+            <li><a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a></li>
+            <li><a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a></li>
+            <li><a href="/blog/" class="nav-active"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a></li>
+            <li><a href="/contact/" class="nav-cta"><span class="ko-only">문의</span><span class="en-only">Contact</span></a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-selector" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="lang-current">한국어</span>
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
+            </button>
+            <div class="lang-dropdown">
+              <a href="#" class="lang-option" data-lang="ko">한국어</a>
+              <a href="#" class="lang-option" data-lang="en">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+  <!-- Hero -->
+  <section class="post-hero">
+    <div class="post-hero-content">
+      <nav class="post-breadcrumb">
+        <a href="/">YIYOL</a><span>›</span><a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a><span>›</span> <span class="ko-only">현재 글</span><span class="en-only">Current post</span>
+      </nav>
+      <h1><span class="ko-only">출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일</span><span class="en-only">What Does One Site Visit Cost? What to Check Remotely First, and When to Go</span></h1>
+      <div class="post-meta">
+        <span class="post-meta-date">2026.12.31</span>
+        <span class="post-meta-author"><span class="ko-only">글 </span><span class="en-only">By </span><a href="/company/">YIYOL</a></span>
+        <div class="post-tags">
+          <span class="post-tag">NOX</span>
+          <span class="post-tag"><span class="ko-only">원격 지원</span><span class="en-only">Remote Support</span></span>
+          <span class="post-tag"><span class="ko-only">유지보수</span><span class="en-only">Maintenance</span></span>
+          <span class="post-tag"><span class="ko-only">설치업체</span><span class="en-only">Installers</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main -->
+  <main class="post-container">
+    <article class="post-article">
+      <div class="ko-only">
+      <aside class="post-summary" aria-label="핵심 요약">
+        <p class="post-summary-label">핵심 요약</p>
+        <ul>
+          <li>출동 비용은 업체마다 다릅니다. 현장 수, 출동 건수, 1회 비용을 넣어 직접 계산해 보세요.</li>
+          <li>장비 관리자가 원격 지원을 켜면 YIYOL 기술지원팀이 접속해 설정과 로그, 카메라 연결 상태를 확인합니다. 설치업체가 직접 접속하는 기능은 아닙니다.</li>
+          <li>장비가 켜지지 않거나, 현장 인터넷이 끊겼거나, 부품을 바꿔야 하면 가야 합니다. NIS 보안 모드 장비에는 원격 지원을 제공하지 않습니다.</li>
+        </ul>
+      </aside>
+
+      <p>설치업체에서 일하는 B씨에게 관리사무소 전화가 왔습니다. "주차장 카메라가 녹화가 안 된 것 같아요." 전화로는 상태를 알 수 없어 차를 몰고 갔습니다. 관리 화면을 열어 보니 녹화 설정만 확인하면 되는 일이었습니다. 확인은 금방 끝났지만 오가는 데 시간을 썼고, 그날 하려던 작업은 미뤄졌습니다. 설명을 위해 만든 가상의 장면입니다.</p>
+      <p>이 글은 출동 한 번의 비용을 계산하는 식에서 시작합니다. 이어서 원격으로 먼저 볼 수 있는 일과 가야 하는 일을 나누고, NOX NVR의 원격 지원을 고객에게 설명하는 방법을 정리합니다.</p>
+
+      <h2>출동 한 번에는 얼마가 들까?</h2>
+      <p>출동 비용에는 인건비와 이동 비용, 그날 하지 못한 일이 들어갑니다. 거리와 인력 구성에 따라 달라지므로 이 글에서는 단가를 정하지 않습니다. 아래 식에 우리 회사의 값을 넣어 보세요.</p>
+      <pre><code>연 원격 확인 횟수 = 현장 수 × 현장당 연 출동 건수 × 원격으로 볼 수 있는 비율
+      금액             = 연 원격 확인 횟수 × 1회 출동 비용
+      </code></pre>
+      <p>유지보수하는 현장이 20곳이고, 현장마다 한 해에 3건씩 출동하며, 그중 절반을 원격으로 먼저 볼 수 있다고 가정하면 이렇게 됩니다.</p>
+      <pre><code>20곳 × 3건 × 0.5 = 30회
+      </code></pre>
+      <p>20곳, 3건, 절반은 모두 계산 방법을 보여 주려고 넣은 예시이며 실측이 아닙니다.</p>
+      <p>30회가 곧 없어지는 출동 30번을 뜻하지도 않습니다. 원격으로 보고 나서 가야 한다고 판단하는 건도 있습니다. 계산한 금액은 절감액이 아니라 "가기 전에 먼저 확인해 볼 수 있는 출동에 드는 비용"으로 읽어야 합니다.</p>
+      <h3>비율은 지난 출동 기록에서 찾습니다</h3>
+      <p>지난 몇 달의 출동 기록을 "가서 무엇을 했는가"로 나눠 보세요.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>가서 한 일</th>
+      <th>예</th>
+      <th>계산에서</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>확인과 설정 조정</td>
+      <td>녹화 설정, 카메라 연결 설정, 네트워크·시간 설정</td>
+      <td>원격으로 먼저 볼 수 있음</td>
+      </tr>
+      <tr>
+      <td>원인 파악 뒤 작업</td>
+      <td>로그를 보고 디스크나 카메라 교체를 결정</td>
+      <td>원인은 좁힐 수 있지만 방문 필요</td>
+      </tr>
+      <tr>
+      <td>처음부터 현장 작업</td>
+      <td>전원 복구, 배선 공사, 인터넷 복구</td>
+      <td>원격 대상이 아님</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>식의 비율에는 첫째 줄의 비중만 넣으세요. 둘째 줄은 원인을 미리 알아도 방문 횟수가 그대로일 수 있습니다. 기록이 없다면 다음 출동부터 한 줄씩 남기면 됩니다.</p>
+      <h2>가기 전에 원격으로 무엇을 확인할 수 있을까?</h2>
+      <p>NOX NVR에는 원격 지원 기능이 있습니다. 장비 관리자가 켜면 YIYOL 기술지원팀이 정해진 시간 동안 관리 화면에 접속합니다. 현장 공유기나 방화벽에서 외부 접속용 포트를 열 필요는 없습니다. 대신 장비가 인터넷에 연결돼 있고, 밖으로 나가는 연결이 허용돼 있어야 합니다.</p>
+      <p>지원 엔지니어는 관리 화면에서 다음 항목을 확인합니다.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>확인하는 것</th>
+      <th>이런 문의가 왔을 때</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>카메라 등록·연결 설정</td>
+      <td>특정 카메라 화면이 안 나온다</td>
+      </tr>
+      <tr>
+      <td>녹화 설정</td>
+      <td>녹화가 안 된 것 같다</td>
+      </tr>
+      <tr>
+      <td>네트워크·시간 설정</td>
+      <td>영상 시각이 맞지 않는다</td>
+      </tr>
+      <tr>
+      <td>저장소 상태</td>
+      <td>지난 영상이 생각보다 빨리 없어진다</td>
+      </tr>
+      <tr>
+      <td>서비스 상태와 로그, 감사 로그</td>
+      <td>언제부터 그랬는지 모른다</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>관리자 권한으로 접속하게 했다면 설정을 고치는 것까지 할 수 있습니다. 조회 전용으로 켰다면 관리 화면에서의 변경이 거부됩니다. 원격 관리 화면에서는 장비 전원을 끌 수 없습니다. 조회 전용이 아니라면 재시작은 할 수 있지만, 재시작하면 원격 지원이 닫히므로 이어서 지원받으려면 관리자가 다시 켜야 합니다.</p>
+      <p>특정 사용자에게만 생기는 문제라면 그 사용자의 권한으로 접속하게 할 수 있습니다. 지원 엔지니어가 그 사용자와 같은 화면을 보며 확인합니다. 로그인 화면에 NOX-L로 시작하는 코드가 보이면 그대로 알려 주세요. 원인을 찾는 데 씁니다.</p>
+      <p>원격으로 해결되지 않더라도 원인을 좁히면 무엇을 챙겨 갈지 미리 정할 수 있습니다.</p>
+      <h2>어떤 일은 가야 할까?</h2>
+      <p>다음은 원격 지원으로 해결할 수 없습니다.</p>
+      <ul>
+      <li><strong>전원이 안 들어오거나 부팅이 안 되는 장비.</strong> 장비가 켜지고 관리자가 로그인할 수 있어야 원격 지원을 켤 수 있습니다.</li>
+      <li><strong>인터넷이 끊긴 현장.</strong> 폐쇄망이나 밖으로 나가는 연결을 막은 망에서도 쓸 수 없습니다.</li>
+      <li><strong>디스크, 카메라, 배선, 스위치의 고장.</strong> 원인을 좁힐 수는 있어도 교체와 배선 작업은 현장에서 해야 합니다.</li>
+      <li><strong>NIS 보안 모드 장비.</strong> 원격 지원을 제공하지 않으므로 현장 지원이 필요합니다.</li>
+      </ul>
+      <p>문의 전화를 받으면 세 가지를 먼저 물어보세요. 장비가 켜져 있는지, 관리자가 관리 화면에 로그인할 수 있는지, 현장 인터넷이 되는지입니다. 하나라도 안 되면 원격 지원을 켤 수 없습니다.</p>
+      <h2>누가 접속하고, 설치업체는 무엇을 하나?</h2>
+      <p>원격으로 접속하는 사람은 YIYOL 기술지원팀입니다. 설치업체는 원격 지원을 켜고 지원팀에 확인을 요청합니다. 고객 장비의 관리자 계정을 맡고 있다면 현장에서 직접 켤 수 있습니다. 그렇지 않다면 고객 쪽 관리자에게 켜 달라고 안내합니다.</p>
+      <ol>
+      <li>관리자가 <strong>설정 &gt; 시스템 &gt; 원격 지원</strong>에서 유지 시간, 접속 계정, 조회 전용 여부를 고르고 켭니다. 유지 시간은 30분, 1시간, 2시간, 4시간 중에서 고르며 기본은 1시간입니다.</li>
+      <li>화면에 나온 접속 주소와 6자리 일회용 비밀번호를 YIYOL 기술지원팀에 전달합니다. 비밀번호는 2분 동안만 유효하므로 통화하면서 진행하세요. 시간이 지나면 다시 발급하면 됩니다.</li>
+      <li>지원 엔지니어가 접속해 확인합니다. 관리자의 접속은 끊기지 않으므로 각자 같은 장비에 접속한 채 통화할 수 있습니다.</li>
+      <li>끝나면 관리자가 끕니다.</li>
+      </ol>
+      <h3>앞의 주차장 문의라면</h3>
+      <p>역시 가상의 예시입니다. B씨는 관리사무소에 장비가 켜져 있는지, 관리 화면에 로그인되는지, 인터넷이 되는지 묻습니다. 모두 된다고 하면 YIYOL 기술지원팀에 확인을 요청하고, 관리사무소의 장비 관리자에게 원격 지원을 켜 달라고 합니다. 진단이 목적이므로 유지 시간은 30분, 접속은 조회 전용으로 고릅니다. 지원 엔지니어는 녹화 설정과 저장소 상태, 로그를 확인합니다.</p>
+      <p>설정이 원인이라면 관리자가 직접 바꾸거나, 조회 전용이 아닌 상태로 다시 켜서 조치를 맡깁니다. 디스크 고장이 의심되면 B씨가 교체할 디스크를 챙겨 방문합니다.</p>
+      <h2>고객이 "밖에서 아무 때나 들어오는 것 아니냐"고 물으면?</h2>
+      <p>아래 내용을 그대로 설명하면 됩니다.</p>
+      <p><strong>"평소에는 닫혀 있습니다."</strong> 장비 관리자가 켤 때만 열립니다. 켜고 끄는 것은 관리자만 할 수 있습니다.</p>
+      <p><strong>"정한 시간이 지나면 닫힙니다."</strong> 끄는 것을 잊어도 계속 열려 있지 않습니다. 관리자가 도중에 끌 수도 있습니다. 두 경우 모두 지원 엔지니어의 로그인도 함께 끝납니다. 장비를 재시작해도 닫힙니다.</p>
+      <p><strong>"관리자 비밀번호를 알려 주지 않아도 됩니다."</strong> 관리 화면에는 6자리 일회용 비밀번호로 로그인합니다. 2분 동안 한 번만 쓸 수 있고, 5번 틀리면 폐기됩니다.</p>
+      <p><strong>"관리 화면을 조회 전용으로 열 수 있습니다."</strong> 조회 전용을 선택하면 관리 화면에서의 변경이 거부됩니다. 기본값이 아니므로, 진단만 필요하다면 켤 때 선택하세요.</p>
+      <p><strong>"켜고 끈 기록이 남습니다."</strong> 누가 언제 켜고 껐는지, 자동 종료와 일회용 비밀번호 발급, 지원 엔지니어의 로그인이 감사 로그에 남습니다. 지원 엔지니어의 로그인은 관리자의 로그인과 구분됩니다.</p>
+      <p><strong>"켜져 있는지 확인할 수 있습니다."</strong> 켜져 있는 동안 설정 화면에 켠 사람, 접속 권한, 남은 시간이 표시됩니다.</p>
+      <p>영상에 관해서도 미리 말해 두세요. 지원 엔지니어는 조회 전용에서도 라이브와 녹화 영상을 볼 수 있습니다. 고객이 걱정한다면 볼 수 있는 카메라가 제한된 사용자의 권한으로 접속하게 하면 됩니다.</p>
+      <h2>쓰기 전에 확인할 조건은 무엇인가?</h2>
+      <ul>
+      <li><strong>유지보수 기간에 포함됩니다.</strong> 원격 지원은 유지보수 기간 안에서 제공합니다.</li>
+      <li><strong>유효한 라이선스가 필요합니다.</strong> 라이선스가 없거나 만료된 장비, 라이선스를 확인할 수 없는 장비에서는 새로 켤 수 없습니다. 이미 켠 것을 끄는 것은 언제나 됩니다.</li>
+      <li><strong>인터넷 연결이 필요합니다.</strong> 장비에서 밖으로 나가는 연결이 허용돼 있어야 합니다.</li>
+      <li><strong>NIS 보안 모드 장비에는 제공하지 않습니다.</strong> 이 모드로 운영하는 현장은 방문 지원을 전제로 계획하세요.</li>
+      </ul>
+      <h2>설치 파트너 상담 신청</h2>
+      <p>지난 출동 기록으로 위의 식을 먼저 채워 보세요. 유지보수하는 현장에 맞는지 상담하려면 <strong><a href="/contact/?type=oem">설치 파트너 상담을 신청</a></strong>해 주세요. 현장 수, 인터넷 연결 조건, NIS 보안 모드 여부를 함께 적어 주시면 됩니다. 제품 정보는 <a href="/products/nvr-software/#remote-support">NOX NVR Software</a>에 있습니다.</p>
+
+      <hr />
+
+      <h2>관련 글</h2>
+
+      <ul>
+        <li><a href="/blog/nox-remote-support.html">출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일</a></li>
+        <li><a href="/blog/mcp-maintenance-check.html">유지보수 점검, 말로 묻고 기록으로 남기는 법 — NOX MCP로 녹화 누락·디스크·오프라인 카메라 확인하기</a></li>
+      </ul>
+
+      </div>
+
+      <div class="en-only">
+      <aside class="post-summary" aria-label="Key takeaways">
+        <p class="post-summary-label">Key takeaways</p>
+        <ul>
+          <li>Every company's visit cost is different. Work out yours from your number of sites, visits per site, and cost per visit.</li>
+          <li>When the device administrator turns on Remote Support, the YIYOL support team connects and checks settings, logs, and camera connections. It does not let installers connect to the device themselves.</li>
+          <li>You still have to go if the device won't power on, the site has no internet, or a part needs replacing. Remote Support is not available on devices running in NIS (Korea's National Intelligence Service) security mode.</li>
+        </ul>
+      </aside>
+
+      <p>A technician at an installation company gets a call from a building management office: "I don't think the parking lot camera has been recording." There is no way to tell over the phone, so the technician drives out. Once the management screen is open, the job turns out to be a check of the recording settings. The check is quick. The drive is not, and the work planned for that day has to wait. This is a hypothetical scene, written to illustrate the point.</p>
+      <p>This article starts with a formula for what a site visit costs you. It then separates what can be checked remotely from what needs a visit, and covers how to explain NOX NVR's Remote Support to your customers.</p>
+
+      <h2>What does one site visit cost?</h2>
+      <p>A visit costs you labor, travel, and the work you couldn't do that day. The total depends on distance and crew, so this article doesn't quote a figure. Put your own numbers into this formula.</p>
+      <pre><code>Remote checks per year = sites × visits per site per year × share that can be checked remotely
+      Amount                 = remote checks per year × cost per visit
+      </code></pre>
+      <p>Say you maintain 20 sites, visit each one 3 times a year, and could check half of those cases remotely first.</p>
+      <pre><code>20 sites × 3 visits × 0.5 = 30
+      </code></pre>
+      <p>All three inputs, including the half, are examples to show how the formula works. They are not measured data.</p>
+      <p>Nor does 30 mean 30 fewer visits. In some cases, the remote check will tell you that you need to go. Read the amount as the cost of visits you could check on before leaving, not as money saved.</p>
+      <h3>Find your share in past service records</h3>
+      <p>Take the last few months of visits and sort them by what was done on site.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>Work done on site</th>
+      <th>Examples</th>
+      <th>In the formula</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Checking and adjusting settings</td>
+      <td>Recording, camera connection, network, and time settings</td>
+      <td>Can be checked remotely first</td>
+      </tr>
+      <tr>
+      <td>Finding the cause, then doing the work</td>
+      <td>Reading logs, then deciding to replace a disk or camera</td>
+      <td>Cause can be narrowed down, but a visit is needed</td>
+      </tr>
+      <tr>
+      <td>Physical work from the start</td>
+      <td>Restoring power, cabling, restoring internet</td>
+      <td>Not a case for remote support</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>Count just the first row toward your share. For the second row, knowing the cause in advance may not change the number of visits. If you have no records, start adding one line per visit from the next one.</p>
+      <h2>What can be checked remotely before you go?</h2>
+      <p>NOX NVR includes a Remote Support feature. When the device administrator turns it on, the YIYOL support team can connect to the management screen for a set period. You don't need to open an inbound port on the site's router or firewall. The device does need an internet connection, and the network must allow outbound connections.</p>
+      <p>From the management screen, the support engineer checks the following.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>What is checked</th>
+      <th>When the customer says</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Camera registration and connection settings</td>
+      <td>"One camera isn't showing."</td>
+      </tr>
+      <tr>
+      <td>Recording settings</td>
+      <td>"I don't think it's been recording."</td>
+      </tr>
+      <tr>
+      <td>Network and time settings</td>
+      <td>"The time on the video is wrong."</td>
+      </tr>
+      <tr>
+      <td>Storage status</td>
+      <td>"Older footage disappears sooner than I expected."</td>
+      </tr>
+      <tr>
+      <td>Service status, logs, and audit log</td>
+      <td>"I don't know when it started."</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>If the engineer was given administrator access, they can also correct settings. If Remote Support was turned on as View only, changes made from the management screen are refused. The device cannot be shut down from the remote management screen. It can be restarted unless View only is selected, but a restart closes Remote Support, so the administrator has to turn it on again to continue.</p>
+      <p>If a problem affects one particular user, you can have the engineer connect with that user's permissions and see the same screens that user sees. If the login screen shows a code beginning with NOX-L, pass it on exactly as it appears. It helps the team find the cause.</p>
+      <p>Even when a problem can't be fixed remotely, narrowing down the cause helps you decide what to bring.</p>
+      <h2>When do you have to go?</h2>
+      <p>Remote Support cannot solve these cases.</p>
+      <ul>
+      <li><strong>The device won't power on or boot.</strong> The device must be running, and the administrator must be able to log in, before Remote Support can be turned on.</li>
+      <li><strong>The site has no internet.</strong> It also won't work on an isolated network or one that blocks outbound connections.</li>
+      <li><strong>A disk, camera, cable, or switch has failed.</strong> The cause can be narrowed down remotely, but replacement and cabling are done on site.</li>
+      <li><strong>The device runs in NIS security mode.</strong> Remote Support is not provided on these devices, so they need on-site support.</li>
+      </ul>
+      <p>When a call comes in, ask three questions first. Is the device on? Can the administrator log in to the management screen? Is the site's internet working? If any answer is no, Remote Support can't be turned on.</p>
+      <h2>Who connects, and what does the installer do?</h2>
+      <p>The YIYOL support team makes the remote connection. The installer's part is to get Remote Support turned on and ask the support team to check the device. If you hold the administrator account for the customer's device, you can turn it on yourself while on site. If not, ask the customer's administrator to do it.</p>
+      <ol>
+      <li>The administrator goes to <strong>Settings &gt; System &gt; Remote Support</strong>, chooses the duration, the access account, and whether to use View only, and turns it on. The duration can be 30 minutes, 1 hour, 2 hours, or 4 hours. The default is 1 hour.</li>
+      <li>The administrator gives the YIYOL support team the access address and the 6-digit one-time password shown on screen. The password is valid for 2 minutes, so do this while on the phone. If it expires, issue a new one.</li>
+      <li>The support engineer connects and checks the device. The administrator stays logged in, so both can be connected to the same device while they talk.</li>
+      <li>When the work is done, the administrator turns Remote Support off.</li>
+      </ol>
+      <h3>Back to the parking lot call</h3>
+      <p>This is also hypothetical. The technician asks the management office whether the device is on, whether they can log in, and whether the internet is working. All three are fine, so the technician asks the YIYOL support team to check and asks the office's device administrator to turn on Remote Support. The goal is diagnosis, so they choose 30 minutes and View only. The support engineer checks the recording settings, storage status, and logs.</p>
+      <p>If a setting is the cause, the administrator can change it, or turn Remote Support on again without View only and have the engineer make the change. If a disk looks faulty, the technician visits with a replacement disk.</p>
+      <h2>What if a customer asks, "Can someone get in from outside at any time?"</h2>
+      <p>You can explain it in these words.</p>
+      <p><strong>"It's normally closed."</strong> It opens only when the device administrator turns it on. No one but an administrator can turn it on or off.</p>
+      <p><strong>"It closes when the set time is up."</strong> It won't stay open because someone forgot to turn it off. The administrator can also turn it off early. Either way, the support engineer's login ends too. Restarting the device also closes it.</p>
+      <p><strong>"You don't have to share your administrator password."</strong> The engineer logs in to the management screen with a 6-digit one-time password. It works once, within 2 minutes, and is discarded after 5 wrong attempts.</p>
+      <p><strong>"You can open the management screen as View only."</strong> With View only selected, changes made from the management screen are refused. It is not the default, so select it when you turn on Remote Support if all you need is a diagnosis.</p>
+      <p><strong>"There's a record of it being turned on and off."</strong> The audit log shows who turned it on or off and when, automatic closing, one-time passwords issued, and the support engineer's logins. Those logins can be told apart from the administrator's own.</p>
+      <p><strong>"You can check whether it's on."</strong> While it is on, the settings screen shows who turned it on, the access level, and the time remaining.</p>
+      <p>Tell customers about video up front, too. The support engineer can see live and recorded video, even with View only. If that worries a customer, have the engineer connect with the permissions of a user who has access to a limited set of cameras.</p>
+      <h2>What conditions should you check first?</h2>
+      <ul>
+      <li><strong>It is included in the maintenance period.</strong> Remote Support is provided while the maintenance period is in effect.</li>
+      <li><strong>A valid license is required.</strong> Remote Support can't be turned on if the device has no license, the license has expired, or the license can't be verified. If it is already on, it can always be turned off.</li>
+      <li><strong>An internet connection is required.</strong> The network must allow outbound connections from the device.</li>
+      <li><strong>It is not available in NIS security mode.</strong> Plan on-site support for sites that run in this mode.</li>
+      </ul>
+      <h2>Talk to us about becoming an installation partner</h2>
+      <p>Start by filling in the formula from your own service records. To discuss whether this fits the sites you maintain, <strong><a href="/contact/?type=oem">request an installation partner consultation</a></strong>. Include your number of sites, their internet conditions, and whether any run in NIS security mode. Product information is on the <a href="/products/nvr-software/#remote-support">NOX NVR Software</a> page.</p>
+
+      <hr />
+
+      <h2>Related Posts</h2>
+
+      <ul>
+        <li><a href="/blog/nox-remote-support.html">What Does One Site Visit Cost? What to Check Remotely First, and When to Go</a></li>
+        <li><a href="/blog/mcp-maintenance-check.html">Maintenance Checks You Ask For in Plain Language and Keep on Record — Using NOX MCP to Find Recording Gaps, Disk Issues, and Offline Cameras</a></li>
+      </ul>
+
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="yl-foot" role="contentinfo">
+      <div class="yl-shell">
+        <div class="yl-foot-mast">
+          <div>
+            <div class="yl-foot-word"><img class="yl-foot-mark" src="/assets/yiyol-mark.png" alt="" width="36" height="26" />YIYOL<span>.</span></div>
+            <p class="yl-foot-tag ko-only">영상을 저장하고 관리하는 NVR·VMS,<br />그 위에서 판단하고 실행하는 AI 자동화</p>
+            <p class="yl-foot-tag en-only">NVR and VMS that store and manage your video — and the AI automation built on top of it.</p>
+          </div>
+          <nav class="yl-foot-links" aria-label="Footer navigation">
+            <a href="/company/"><span class="ko-only">회사</span><span class="en-only">Company</span></a>
+            <a href="/products/"><span class="ko-only">제품</span><span class="en-only">Products</span></a>
+            <a href="/services/"><span class="ko-only">서비스</span><span class="en-only">Services</span></a>
+            <a href="/api/"><span class="ko-only">API 문서</span><span class="en-only">API Docs</span></a>
+            <a href="/blog/"><span class="ko-only">블로그</span><span class="en-only">Blog</span></a>
+            <a href="/contact/"><span class="ko-only">문의</span><span class="en-only">Contact</span></a>
+          </nav>
+        </div>
+        <div class="yl-foot-meta">
+          <span class="ko-only">서울특별시 금천구 가산디지털1로 75-15, 하우스디 와이즈타워 326호</span>
+          <span class="en-only">#326, 75-15 Gasan Digital 1-ro, Geumcheon-gu, Seoul</span>
+          <a href="mailto:yiyol@yiyol.com">yiyol@yiyol.com</a>
+          <span class="ko-only">사업자등록번호 186-34-01502</span>
+          <span class="en-only">Business Registration 186-34-01502</span>
+          <span class="ko-only">통신판매업 제2024-서울금천-1806호</span>
+          <span class="en-only">Mail-order License 2024-Seoul Geumcheon-1806</span>
+        </div>
+        <p class="yl-foot-copy">&copy; 2026 YIYOL. All rights reserved.</p>
+      </div>
+    </footer>
+
+  <script src="/assets/js/i18n.js?v=6"></script>
+</body>
+</html>

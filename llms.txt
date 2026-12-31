@@ -95,6 +95,7 @@ NOX NVR/VMS의 REST API 를 공개 문서로 제공합니다. 서비스 15개 ·
 ## 기술 블로그 — 글 목록
 답변 엔진이 개별 글을 직접 인용할 수 있도록 전체 목록을 둔다. 전 글 한국어 원문이며, 영어판은 아래 "Technical blog — English editions" 에 별도 URL 로 있다.
 
+- [출동 한 번에 얼마가 드나: 원격으로 먼저 확인할 일과 가야 하는 일](https://yiyol.com/blog/remote-support-before-dispatch.html) (2026-12-31) — CCTV 유지보수 출동 비용을 직접 계산해 보고, 출동 전에 원격으로 확인할 일과 현장에 가야 하는 일, 고객에게 설명할 접속 조건을 정리했습니다.
 - [CCTV 영상을 요청하면 왜 다른 사람을 가릴까요? — 모자이크하는 이유와 방법](https://yiyol.com/blog/cctv-mosaic-why-and-how.html) (2026-12-27) — 내가 찍힌 CCTV 영상을 요청하면 함께 찍힌 다른 사람은 모자이크로 가려야 합니다. 왜 가리는지, AI와 사람이 어떻게 가리는지, 영상을 요청하는 순서와 비용, 거절당했을 때 할 일을 쉽게 설명합니다.
 - [아파트 관제센터 NVR이 버거울 때 — 초소·입주민 라이브를 NOX 릴레이 서버로 나누는 법](https://yiyol.com/blog/apartment-cctv-relay-server-nvr-load.html) (2026-12-02) — 아파트 경비 초소와 입주민 앱이 관제센터 NVR/VMS에서 라이브를 끌어갈 때의 부하를 카메라 160대 단지 예시로 계산하고, NOX 릴레이 서버로 라이브만 떼어 내 녹화·관제와 장애 범위를 나누는 구성, 입주민 공개 권한 관리, 도입 절차를 정리했습니다.
 - [기존 IP 카메라는 그대로 두고 NVR만 바꾸는 교체 제안 방법](https://yiyol.com/blog/onvif-camera-retain-nvr-swap.html) (2026-12-01) — 기존 ONVIF 카메라를 그대로 두고 NVR만 교체하자고 제안할 때의 현장 절차. 카메라 조건 확인, 자동·IP 검색, 채널과 스트림 등록, 발주처 설명 문장과 막히는 지점의 해결 방법을 담았습니다.
@@ -128,6 +129,7 @@ English editions of the main pages, each at its own URL (/en/). Korean originals
 ## Technical blog — English editions
 English translations of every post, each at its own URL (/en/blog/). Index: https://yiyol.com/en/blog/
 
+- [What Does One Site Visit Cost? What to Check Remotely First, and When to Go](https://yiyol.com/en/blog/remote-support-before-dispatch.html) (2026-12-31) — Work out what your CCTV service calls cost, see what can be checked remotely before you drive out, and explain remote access to customers.
 - [Why Is CCTV Footage Blurred, and How Is It Done?](https://yiyol.com/en/blog/cctv-mosaic-why-and-how.html) (2026-12-27) — Ask for CCTV footage of yourself in Korea and other people in it must be masked. Why that is, how AI and people do it, how to ask, who pays, and what to do if refused.
 - [Offloading an Apartment Control-Room NVR with NOX Relay Server](https://yiyol.com/en/blog/apartment-cctv-relay-server-nvr-load.html) (2026-12-02) — Guard posts and resident apps pulling live video from the control-room NVR/VMS pile streaming onto the recorder. Using a 160-camera complex, we size the load and show how NOX Relay Server takes live viewing off the NVR.
 - [Keep Your IP Cameras and Replace Only the NVR: How to Make the Proposal](https://yiyol.com/en/blog/onvif-camera-retain-nvr-swap.html) (2026-12-01) — Keep existing ONVIF cameras and replace only the NVR: camera checks, auto and IP discovery, channel and stream setup, client wording, and common fixes.

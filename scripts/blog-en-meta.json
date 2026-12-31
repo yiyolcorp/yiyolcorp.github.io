@@ -4,6 +4,11 @@
     "description": "Technical notes from YIYOL on NVR/VMS software, video security, and AI automation: development logs, integration guides, and calculators for NOX NVR.",
     "keywords": ["NVR", "VMS", "video security", "AI automation", "Agentic AI", "NOX NVR"]
   },
+  "remote-support-before-dispatch": {
+    "title": "What Does One Site Visit Cost? What to Check Remotely First, and When to Go",
+    "description": "Work out what your CCTV service calls cost, see what can be checked remotely before you drive out, and explain remote access to customers.",
+    "keywords": ["CCTV maintenance", "service call cost", "NVR remote support", "CCTV installer", "remote diagnostics"]
+  },
   "cctv-mosaic-why-and-how": {
     "title": "Why Is CCTV Footage Blurred, and How Is It Done?",
     "description": "Ask for CCTV footage of yourself in Korea and other people in it must be masked. Why that is, how AI and people do it, how to ask, who pays, and what to do if refused.",
