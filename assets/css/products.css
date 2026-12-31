@@ -248,6 +248,8 @@
 .pd-sec .sv-head { margin-bottom: var(--space-md); }
 .pd-sec .sv-faq, .pd-sec .relay-spec-wrap, .pd-sec .ed-wrap { margin-top: 0; }
 .pd-sec .nox-shots { margin-top: 0; }
+/* 원격 지원 구역의 화면 그림 — 리드 문단 아래, 항목 목록 위에 놓여 위아래 간격이 따로 필요하다 */
+.pd-sec .pd-remote-shots { margin-top: var(--space-lg); margin-bottom: var(--space-xl); }
 .pd-sec .relay-usecase-fig { margin-top: 0; }
 
 .pd-feats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--space-xl); margin: 0; padding: 0; list-style: none; }

@@ -98,7 +98,7 @@
     <link rel="stylesheet" href="/assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="/assets/css/site.css?v=3" />
     <link rel="stylesheet" href="/assets/css/page.css?v=14" />
-    <link rel="stylesheet" href="/assets/css/products.css?v=16" />
+    <link rel="stylesheet" href="/assets/css/products.css?v=18" />
   </head>
   <body class="yl">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -220,19 +220,53 @@
             </ul>
           </section>
 
-          <!-- 원격 지원 — 조건(유지보수 기간·라이선스·인터넷 연결·NIS 보안 모드)은 제품 매뉴얼의 원격 지원 절과 맞춘다 -->
+          <!-- 원격 지원 — 보는 주체는 파트너사 지원팀이나 YIYOL 본사이고, 가장 큰 이점은 파트너사의 출동이 줄어드는 것이다. 조건(유지보수 기간·라이선스·인터넷 연결·NIS 보안 모드)과 화면 공유 동작(모든 모니터·빨간 테두리와 안내 문구·조회 전용이면 보기만)은 제품 매뉴얼의 원격 지원 절과 맞춘다.
+               그림 세 장은 demo.yiyol.com 장비에서 원격 지원을 실제로 켜고 접속해 찍은 것이다. 지원 코드와 접속 포트는 가렸다 -->
           <section class="pd-sec sv-anchor" id="remote-support">
             <h2 class="pd-sec-title"><span class="en-only">Remote support</span></h2>
             
-            <p class="pd-lede en-only">Remote support opens only when you turn it on. The YIYOL support team connects to check settings and logs, so you can look into a problem before sending someone out.</p>
+            <p class="pd-lede en-only">Remote support opens only when you turn it on. The partner’s support team or YIYOL headquarters sees exactly what is on the monitors connected to the device and checks settings and logs. A problem can be looked into without going on site, so the partner makes fewer site visits.</p>
+
+            <div class="nox-shots pd-remote-shots sv-fade">
+              <figure class="nox-shot nox-shot--wide">
+                <img src="/img/nox/remote-support-screen.jpg" alt="A NOX NVR device screen seen remotely (Korean UI) — live video from eight cameras, with a red border around the screen and a “Remote support screen sharing” notice at the top" width="1920" height="1080" loading="lazy" />
+                <figcaption>
+                  
+                  <h4 class="en-only">The device screen, as it is</h4>
+                  
+                  <p class="en-only">This is the device monitor as the partner’s support team or YIYOL headquarters sees it remotely. They check problems that can only be diagnosed by looking, such as tile layout or a multi-monitor setup, and operate the screen with mouse and keyboard when needed. While the screen is shared, every monitor on the device shows a red border and a notice.</p>
+                </figcaption>
+              </figure>
+              <figure class="nox-shot">
+                <img src="/img/nox/remote-support-enable.jpg" alt="NOX remote support settings (Korean UI) — duration, access account, the View only option and the Enable remote support button" width="1600" height="900" loading="lazy" />
+                <figcaption>
+                  
+                  <h4 class="en-only">Open only when you turn it on</h4>
+                  
+                  <p class="en-only">Your device administrator sets the duration and the access account, then turns it on. With View only selected, the person giving support can look at the screen and settings but change nothing.</p>
+                </figcaption>
+              </figure>
+              <figure class="nox-shot">
+                <img src="/img/nox/remote-support-active.jpg" alt="Remote support active (Korean UI) — support code, delivery status, web and SSH addresses and the time remaining. The support code and ports are blurred" width="1600" height="900" loading="lazy" />
+                <figcaption>
+                  
+                  <h4 class="en-only">Just read out the support code</h4>
+                  
+                  <p class="en-only">Turning it on shows a support code; read it out over the phone. There is no administrator password or address to send, and access closes automatically when the remaining time runs out.</p>
+                </figcaption>
+              </figure>
+            </div>
+
             <ul class="pd-feats sv-fade">
+              <li><span class="en-only">Every monitor connected to the device is visible remotely as it is, and can be operated with mouse and keyboard when needed</span></li>
+              <li><span class="en-only">While the screen is shared, every monitor shows a red border and a notice</span></li>
               <li><span class="en-only">Stays closed until your device administrator turns it on; a one-time password is used instead of the administrator password</span></li>
               <li><span class="en-only">Closes automatically when the set time is up, and also when the device restarts</span></li>
               <li><span class="en-only">The audit log shows who turned it on or off, and when</span></li>
-              <li><span class="en-only">With View only selected, changes made from the management screen are refused</span></li>
+              <li><span class="en-only">With View only selected, changes made from the management screen are refused and the device screen can only be viewed</span></li>
             </ul>
             
-            <p class="sv-note en-only">※ Included in the maintenance period. Requires a valid license and an internet connection. Not available on devices running in NIS (Korea’s National Intelligence Service) security mode.</p>
+            <p class="sv-note en-only">※ Included in the maintenance period. Requires a valid license and an internet connection. Not available on devices running in NIS (Korea’s National Intelligence Service) security mode. The images are captures of the shipping product (Korean UI).</p>
             <div class="pd-actions">
               <a href="/en/contact/?type=oem" class="sv-btn sv-btn-primary"><span class="en-only">Talk to us about partnering</span></a>
             </div>

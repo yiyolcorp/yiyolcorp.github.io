@@ -92,7 +92,7 @@
     <link rel="stylesheet" href="../../assets/css/tokens.css?v=4" />
     <link rel="stylesheet" href="../../assets/css/site.css?v=3" />
     <link rel="stylesheet" href="../../assets/css/page.css?v=14" />
-    <link rel="stylesheet" href="../../assets/css/products.css?v=16" />
+    <link rel="stylesheet" href="../../assets/css/products.css?v=18" />
   </head>
   <body class="yl">
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -214,19 +214,53 @@
             </ul>
           </section>
 
-          <!-- 원격 지원 — 조건(유지보수 기간·라이선스·인터넷 연결·NIS 보안 모드)은 제품 매뉴얼의 원격 지원 절과 맞춘다 -->
+          <!-- 원격 지원 — 보는 주체는 파트너사 지원팀이나 YIYOL 본사이고, 가장 큰 이점은 파트너사의 출동이 줄어드는 것이다. 조건(유지보수 기간·라이선스·인터넷 연결·NIS 보안 모드)과 화면 공유 동작(모든 모니터·빨간 테두리와 안내 문구·조회 전용이면 보기만)은 제품 매뉴얼의 원격 지원 절과 맞춘다.
+               그림 세 장은 demo.yiyol.com 장비에서 원격 지원을 실제로 켜고 접속해 찍은 것이다. 지원 코드와 접속 포트는 가렸다 -->
           <section class="pd-sec sv-anchor" id="remote-support">
             <h2 class="pd-sec-title"><span class="ko-only">원격 지원</span><span class="en-only">Remote support</span></h2>
-            <p class="pd-lede ko-only">원격 지원은 고객이 켤 때만 열립니다. YIYOL 기술지원팀이 접속해 설정과 로그를 확인하므로, 출동하기 전에 먼저 살펴볼 수 있습니다.</p>
-            <p class="pd-lede en-only">Remote support opens only when you turn it on. The YIYOL support team connects to check settings and logs, so you can look into a problem before sending someone out.</p>
+            <p class="pd-lede ko-only">원격 지원은 고객이 켤 때만 열립니다. 파트너사 지원팀이나 YIYOL 본사가 장비에 연결된 모니터 화면을 그대로 보면서 설정과 로그를 확인합니다. 현장에 가지 않고 먼저 살펴볼 수 있어 파트너사의 출동이 줄어듭니다.</p>
+            <p class="pd-lede en-only">Remote support opens only when you turn it on. The partner’s support team or YIYOL headquarters sees exactly what is on the monitors connected to the device and checks settings and logs. A problem can be looked into without going on site, so the partner makes fewer site visits.</p>
+
+            <div class="nox-shots pd-remote-shots sv-fade">
+              <figure class="nox-shot nox-shot--wide">
+                <img src="../../img/nox/remote-support-screen.jpg" alt="원격에서 본 NOX NVR 장비 화면 — 카메라 여덟 대의 라이브 영상이 떠 있고, 화면 가장자리의 빨간 테두리와 위쪽의 ‘원격 지원 화면 공유 중’ 문구가 공유 중임을 알린다" width="1920" height="1080" loading="lazy" />
+                <figcaption>
+                  <h4 class="ko-only">장비 화면을 그대로 봅니다</h4>
+                  <h4 class="en-only">The device screen, as it is</h4>
+                  <p class="ko-only">파트너사 지원팀이나 YIYOL 본사가 원격에서 보는 장비 모니터 화면입니다. 화면 배치나 여러 모니터 구성처럼 직접 봐야 알 수 있는 문제를 확인하고, 필요하면 마우스와 키보드로 조작합니다. 공유하는 동안 장비의 모든 모니터에는 빨간 테두리와 안내 문구가 표시됩니다.</p>
+                  <p class="en-only">This is the device monitor as the partner’s support team or YIYOL headquarters sees it remotely. They check problems that can only be diagnosed by looking, such as tile layout or a multi-monitor setup, and operate the screen with mouse and keyboard when needed. While the screen is shared, every monitor on the device shows a red border and a notice.</p>
+                </figcaption>
+              </figure>
+              <figure class="nox-shot">
+                <img src="../../img/nox/remote-support-enable.jpg" alt="NOX 원격 지원 설정 화면 — 유지 시간, 접속 계정, 조회 전용 선택과 원격 지원 활성화 버튼" width="1600" height="900" loading="lazy" />
+                <figcaption>
+                  <h4 class="ko-only">고객이 켤 때만 열립니다</h4>
+                  <h4 class="en-only">Open only when you turn it on</h4>
+                  <p class="ko-only">장비 관리자가 유지 시간과 접속 계정을 정해 직접 켭니다. 조회 전용을 선택하면 지원 담당자는 화면과 설정을 보기만 합니다.</p>
+                  <p class="en-only">Your device administrator sets the duration and the access account, then turns it on. With View only selected, the person giving support can look at the screen and settings but change nothing.</p>
+                </figcaption>
+              </figure>
+              <figure class="nox-shot">
+                <img src="../../img/nox/remote-support-active.jpg" alt="원격 지원 활성 화면 — 지원 코드, 본사 전달됨 표시, 웹·SSH 접속 주소와 만료까지 남은 시간. 지원 코드와 접속 포트는 가렸습니다" width="1600" height="900" loading="lazy" />
+                <figcaption>
+                  <h4 class="ko-only">지원 코드만 알려 주면 됩니다</h4>
+                  <h4 class="en-only">Just read out the support code</h4>
+                  <p class="ko-only">켜면 화면에 뜨는 지원 코드를 전화로 불러 주면 됩니다. 관리자 비밀번호나 접속 주소를 따로 보낼 필요가 없고, 남은 시간이 지나면 자동으로 닫힙니다.</p>
+                  <p class="en-only">Turning it on shows a support code; read it out over the phone. There is no administrator password or address to send, and access closes automatically when the remaining time runs out.</p>
+                </figcaption>
+              </figure>
+            </div>
+
             <ul class="pd-feats sv-fade">
+              <li><span class="ko-only">장비에 연결된 모든 모니터 화면을 원격에서 그대로 보고, 필요하면 마우스와 키보드로 조작합니다</span><span class="en-only">Every monitor connected to the device is visible remotely as it is, and can be operated with mouse and keyboard when needed</span></li>
+              <li><span class="ko-only">화면을 공유하는 동안 모든 모니터에 빨간 테두리와 안내 문구가 표시됩니다</span><span class="en-only">While the screen is shared, every monitor shows a red border and a notice</span></li>
               <li><span class="ko-only">장비 관리자가 켤 때만 열리고, 관리자 비밀번호 대신 일회용 비밀번호를 씁니다</span><span class="en-only">Stays closed until your device administrator turns it on; a one-time password is used instead of the administrator password</span></li>
               <li><span class="ko-only">정한 시간이 지나면 자동으로 닫히고, 장비를 재시작해도 닫힙니다</span><span class="en-only">Closes automatically when the set time is up, and also when the device restarts</span></li>
               <li><span class="ko-only">누가 언제 켜고 껐는지 감사 로그에 남습니다</span><span class="en-only">The audit log shows who turned it on or off, and when</span></li>
-              <li><span class="ko-only">조회 전용을 선택하면 관리 화면에서의 변경이 거부됩니다</span><span class="en-only">With View only selected, changes made from the management screen are refused</span></li>
+              <li><span class="ko-only">조회 전용을 선택하면 관리 화면에서의 변경이 거부되고, 장비 화면도 보기만 합니다</span><span class="en-only">With View only selected, changes made from the management screen are refused and the device screen can only be viewed</span></li>
             </ul>
-            <p class="sv-note ko-only">※ 유지보수 기간에 포함됩니다. 유효한 라이선스와 인터넷 연결이 필요하며, NIS 보안 모드 장비에는 제공하지 않습니다.</p>
-            <p class="sv-note en-only">※ Included in the maintenance period. Requires a valid license and an internet connection. Not available on devices running in NIS (Korea’s National Intelligence Service) security mode.</p>
+            <p class="sv-note ko-only">※ 유지보수 기간에 포함됩니다. 유효한 라이선스와 인터넷 연결이 필요하며, NIS 보안 모드 장비에는 제공하지 않습니다. 그림은 실제 제품 화면을 캡처한 것입니다.</p>
+            <p class="sv-note en-only">※ Included in the maintenance period. Requires a valid license and an internet connection. Not available on devices running in NIS (Korea’s National Intelligence Service) security mode. The images are captures of the shipping product (Korean UI).</p>
             <div class="pd-actions">
               <a href="../../contact/?type=oem" class="sv-btn sv-btn-primary"><span class="ko-only">설치 파트너 상담하기</span><span class="en-only">Talk to us about partnering</span></a>
             </div>
